@@ -27,9 +27,9 @@ users to query relational datasets using natural language.
 - [x] Configure Python environment
 - [x] Create project structure
 - [x] Configure VS Code
-- [ ] Configure Docker Compose
-- [ ] Verify PostgreSQL and Qdrant
-- [ ] Initial Git commit and push
+- [x] Configure Docker Compose
+- [x] Verify PostgreSQL and Qdrant
+- [x] Initial Git commit and push
 
 ## Phase 2 — Database
 
