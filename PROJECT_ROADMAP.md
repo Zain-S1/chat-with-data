@@ -33,11 +33,11 @@ users to query relational datasets using natural language.
 
 ## Phase 2 — Database
 
-- [ ] Design PostgreSQL database architecture
-- [ ] Create retail schema
-- [ ] Create e-commerce schema
-- [ ] Create HR schema
-- [ ] Define primary and foreign keys
+- [x] Design PostgreSQL database architecture
+- [x] Create retail schema
+- [x] Create e-commerce schema
+- [x] Create HR schema
+- [x] Define primary and foreign keys
 - [ ] Define constraints and indexes
 - [ ] Generate sample datasets
 - [ ] Load data into PostgreSQL
