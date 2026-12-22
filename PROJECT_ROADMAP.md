@@ -38,10 +38,10 @@ users to query relational datasets using natural language.
 - [x] Create e-commerce schema
 - [x] Create HR schema
 - [x] Define primary and foreign keys
-- [ ] Define constraints and indexes
-- [ ] Generate sample datasets
-- [ ] Load data into PostgreSQL
-- [ ] Verify relationships and queries
+- [x] Define constraints and indexes
+- [x] Generate sample datasets
+- [x] Load data into PostgreSQL
+- [x] Verify relationships and queries
 
 ## Phase 3 — Metadata Layer
 
