@@ -1,0 +1,2001 @@
+employee_id,department_id,first_name,last_name,gender,job_title,employment_type,hire_date,termination_date,employment_status
+1,10,Danielle,Johnson,female,Operations Manager,full_time,2022-12-10,,active
+2,7,Joshua,Walker,female,Marketing Specialist,full_time,2020-07-06,,active
+3,10,Jill,Rhodes,male,Sales Executive,full_time,2021-08-10,,active
+4,11,Patricia,Miller,female,Data Analyst,full_time,2020-11-27,,active
+5,10,Robert,Johnson,male,Software Engineer,contract,2020-08-29,,active
+6,9,Jeffery,Wagner,male,Quality Analyst,full_time,2023-11-19,,active
+7,1,Anthony,Gonzalez,male,Quality Analyst,full_time,2021-12-28,,active
+8,5,Debra,Gardner,male,Department Manager,full_time,2022-09-24,,active
+9,6,Jeffrey,Lawrence,male,Sales Executive,full_time,2020-04-21,,active
+10,4,Lisa,Smith,female,HR Specialist,full_time,2020-07-08,,active
+11,10,Linda,Wolfe,female,Software Engineer,part_time,2020-08-22,,active
+12,6,Matthew,Moore,male,IT Support Specialist,full_time,2021-04-01,,active
+13,9,Susan,Rogers,male,IT Support Specialist,full_time,2020-12-15,,active
+14,10,Christopher,Davis,female,Quality Analyst,full_time,2020-10-19,,active
+15,10,Melanie,Munoz,male,Operations Manager,full_time,2021-02-08,,active
+16,3,Lindsay,Blair,female,Software Engineer,full_time,2022-04-10,,active
+17,7,Amanda,Dudley,female,Project Manager,full_time,2023-06-03,,active
+18,2,Nicholas,Arnold,male,Project Manager,full_time,2022-07-16,,active
+19,6,Maria,Montgomery,male,Accountant,contract,2021-05-22,,active
+20,1,Michelle,Ray,male,HR Specialist,full_time,2021-08-19,,active
+21,4,Janet,Williams,female,Software Engineer,part_time,2023-09-02,,active
+22,12,Jeremy,Roberts,male,Data Engineer,part_time,2022-03-24,,active
+23,3,Christopher,Hall,male,Software Engineer,full_time,2021-04-14,,active
+24,9,Craig,Ramirez,male,Sales Executive,full_time,2020-05-11,,active
+25,2,Cynthia,Diaz,female,Operations Manager,full_time,2023-10-02,,active
+26,3,Mitchell,Clark,female,Accountant,full_time,2021-10-13,,active
+27,2,Joseph,Zuniga,male,Marketing Specialist,contract,2023-11-03,,active
+28,6,Deborah,Lynch,male,Financial Analyst,contract,2023-11-06,,active
+29,10,George,Daniel,female,Quality Analyst,full_time,2021-01-20,,active
+30,1,Frank,Gray,female,Software Engineer,full_time,2021-10-18,,active
+31,3,Veronica,Bowman,male,IT Support Specialist,full_time,2022-10-25,,active
+32,6,Angela,Cohen,female,IT Support Specialist,full_time,2022-04-26,,active
+33,6,Megan,Parsons,female,Business Analyst,full_time,2022-08-27,,active
+34,8,Jeremy,Johnson,male,Software Engineer,full_time,2022-05-03,,active
+35,6,Leslie,Adams,male,Data Engineer,full_time,2020-09-19,,active
+36,3,Jason,Hahn,male,Project Manager,contract,2020-07-30,,active
+37,7,Nancy,Edwards,male,Data Engineer,full_time,2023-12-16,,active
+38,2,Diana,Foster,female,Department Manager,part_time,2022-05-13,,active
+39,1,Robin,Ellis,female,Financial Analyst,contract,2020-04-04,,active
+40,2,Joseph,Wright,male,Project Manager,full_time,2021-12-17,,active
+41,4,Anna,Baker,female,IT Support Specialist,full_time,2023-10-25,,active
+42,5,Brenda,Hurst,female,IT Support Specialist,full_time,2021-10-03,,active
+43,7,Reginald,Robinson,male,Data Engineer,full_time,2021-03-17,,active
+44,3,Whitney,Hicks,female,Data Engineer,part_time,2022-09-09,,active
+45,2,Christopher,Williams,female,Department Manager,full_time,2021-04-13,,active
+46,2,Daniel,Burton,male,Project Manager,part_time,2020-12-02,,active
+47,10,Laura,Henderson,male,HR Specialist,full_time,2021-11-03,,active
+48,8,Bryan,James,male,Operations Manager,contract,2023-10-24,,active
+49,2,Wendy,Rice,male,Accountant,contract,2020-09-21,,active
+50,2,Tasha,Valencia,female,Product Manager,contract,2021-09-27,,active
+51,11,Alexander,Le,female,Operations Manager,part_time,2020-11-22,,active
+52,5,Erin,Herrera,male,Data Engineer,full_time,2021-04-06,,active
+53,9,Joseph,Davidson,male,Data Analyst,full_time,2022-12-12,,active
+54,1,Daniel,Graham,female,Software Engineer,full_time,2023-09-30,,active
+55,3,Shawn,Mckay,female,Financial Analyst,full_time,2022-12-26,,active
+56,4,Nancy,Baker,female,Accountant,contract,2023-07-01,,active
+57,7,Vincent,White,male,Department Manager,full_time,2021-12-30,,active
+58,4,Rita,Harrell,female,Software Engineer,full_time,2020-01-21,,active
+59,7,Kenneth,Fowler,female,Quality Analyst,full_time,2021-03-09,,active
+60,11,Chelsea,Hernandez,female,IT Support Specialist,full_time,2022-04-29,,active
+61,2,Kathryn,Ryan,male,Project Manager,full_time,2023-04-21,,active
+62,12,Kimberly,Moreno,female,Accountant,full_time,2023-09-17,,active
+63,12,Aaron,Nguyen,male,Department Manager,full_time,2021-04-03,,active
+64,8,Andrew,Hickman,female,Project Manager,full_time,2023-09-13,,active
+65,2,Natasha,Decker,male,Data Analyst,full_time,2022-11-22,,active
+66,3,Kyle,Brown,female,Product Manager,full_time,2023-11-12,,active
+67,10,Natalie,Arroyo,male,Data Engineer,part_time,2022-07-15,,active
+68,4,Christopher,Tucker,male,Quality Analyst,full_time,2020-06-08,,active
+69,8,Chad,Hodges,female,Quality Analyst,full_time,2023-01-22,,active
+70,2,Katie,Anderson,male,Marketing Specialist,full_time,2022-05-31,,active
+71,11,Thomas,Pierce,male,Operations Manager,full_time,2023-11-07,,active
+72,12,Joseph,Brennan,female,Quality Analyst,full_time,2020-12-28,,active
+73,1,Rodney,Lewis,female,Marketing Specialist,part_time,2023-07-12,,active
+74,4,Amber,Blair,male,Accountant,contract,2020-08-01,,active
+75,2,James,Collins,male,Project Manager,full_time,2022-05-24,,active
+76,7,Wanda,Santos,male,Data Analyst,full_time,2020-08-12,,active
+77,1,Samuel,Holmes,female,Operations Manager,full_time,2023-04-29,,active
+78,10,David,Walker,female,Accountant,contract,2022-09-21,,active
+79,11,Matthew,Chapman,male,Operations Manager,full_time,2023-03-04,,active
+80,3,Jerry,Robinson,female,HR Specialist,full_time,2020-09-22,,active
+81,1,Chad,Welch,male,Product Manager,full_time,2021-02-16,,active
+82,2,Jeremy,Whitehead,male,IT Support Specialist,contract,2022-02-04,,active
+83,2,Michele,Jones,female,IT Support Specialist,contract,2022-10-04,,active
+84,4,John,Caldwell,female,IT Support Specialist,full_time,2023-08-11,,active
+85,10,Jason,Anderson,male,IT Support Specialist,full_time,2022-06-19,,active
+86,12,Selena,Duncan,male,IT Support Specialist,full_time,2022-02-22,,active
+87,8,Thomas,Mueller,male,Data Analyst,full_time,2022-09-29,,active
+88,2,Lindsey,Lee,male,Sales Executive,full_time,2020-07-23,,active
+89,5,Collin,Jordan,male,Sales Executive,full_time,2022-01-07,,active
+90,3,Rodney,Owens,female,Accountant,contract,2021-07-08,,active
+91,6,Jessica,Nunez,male,Sales Executive,part_time,2023-06-01,,active
+92,6,Tracey,Garcia,female,Data Engineer,full_time,2022-02-21,,active
+93,8,Richard,Morgan,male,Business Analyst,full_time,2023-01-24,,active
+94,8,Michelle,Wright,female,Financial Analyst,full_time,2022-12-09,,active
+95,8,James,West,male,Data Engineer,full_time,2023-10-23,,active
+96,7,Robert,Ramirez,male,Department Manager,contract,2022-11-26,,active
+97,10,John,Leblanc,female,Sales Executive,part_time,2020-09-04,,active
+98,12,Scott,Callahan,male,Department Manager,full_time,2023-02-17,,active
+99,2,Andrea,Williams,female,Business Analyst,full_time,2020-03-14,,active
+100,1,Yvette,Huff,male,Project Manager,full_time,2020-09-07,,active
+101,10,Tanya,House,female,Operations Manager,full_time,2022-11-29,,active
+102,2,Melinda,Martin,male,Product Manager,full_time,2021-12-20,,active
+103,2,Todd,Lewis,female,Financial Analyst,part_time,2022-11-19,,active
+104,3,Richard,Brown,male,Financial Analyst,contract,2021-09-03,,active
+105,10,Nicholas,Galloway,male,Quality Analyst,full_time,2023-04-08,,active
+106,4,Joseph,Bowers,male,Business Analyst,contract,2021-06-16,,active
+107,6,Spencer,Henderson,male,Software Engineer,full_time,2022-03-21,,active
+108,12,Susan,Cowan,female,Department Manager,full_time,2022-12-02,,active
+109,5,Angela,Higgins,other,Data Analyst,contract,2020-07-23,,active
+110,6,Eric,Phillips,female,Software Engineer,full_time,2022-11-14,,active
+111,2,Tanya,Riley,female,Data Analyst,full_time,2020-06-28,,active
+112,2,Amy,Adkins,female,Sales Executive,full_time,2022-09-29,,active
+113,6,Brian,Silva,male,Data Analyst,contract,2023-11-15,,active
+114,9,Wesley,Farrell,male,Quality Analyst,contract,2021-03-17,,active
+115,11,Eric,Yu,male,Quality Analyst,full_time,2020-03-05,,active
+116,8,Christopher,Lopez,female,Department Manager,full_time,2023-05-07,,active
+117,2,Brooke,Leonard,female,IT Support Specialist,full_time,2022-06-29,,active
+118,6,Joe,Wilson,female,Business Analyst,full_time,2020-02-12,,active
+119,11,Pamela,Sanchez,female,Product Manager,full_time,2020-01-22,,active
+120,2,Brooke,Harvey,female,Data Analyst,part_time,2020-02-22,,active
+121,3,Robert,Silva,female,HR Specialist,part_time,2023-11-08,,active
+122,12,Alexandra,Donovan,female,Product Manager,full_time,2020-03-24,,active
+123,11,James,Moran,male,Sales Executive,full_time,2023-04-12,,active
+124,9,John,Foster,female,Operations Manager,full_time,2020-10-21,,active
+125,11,Emily,Evans,male,IT Support Specialist,full_time,2020-05-05,,active
+126,1,Leslie,Walton,female,Accountant,contract,2022-12-09,,active
+127,8,Charles,Ellis,male,Software Engineer,full_time,2022-12-30,,active
+128,3,Yolanda,Ferrell,female,Product Manager,full_time,2022-06-19,,active
+129,2,Charles,Lewis,male,Marketing Specialist,full_time,2021-06-26,,active
+130,7,Joseph,Mahoney,female,Quality Analyst,full_time,2023-12-02,,active
+131,2,Nicole,Suarez,female,Project Manager,full_time,2021-10-14,,active
+132,7,Mike,Moore,female,Financial Analyst,contract,2021-03-16,,active
+133,2,Martha,Warner,female,Financial Analyst,full_time,2020-08-18,,active
+134,2,Cheryl,Archer,male,Software Engineer,full_time,2021-08-13,,active
+135,4,Destiny,Smith,male,Quality Analyst,full_time,2020-05-16,,active
+136,12,Lisa,Evans,male,Sales Executive,full_time,2022-06-11,,active
+137,8,Elizabeth,Mcmillan,male,Product Manager,full_time,2023-10-18,,active
+138,6,Dennis,Wilson,male,Operations Manager,full_time,2020-02-22,,active
+139,7,Daniel,Tran,female,Project Manager,full_time,2021-05-27,,active
+140,8,Joseph,Jacobs,female,Accountant,full_time,2022-08-04,,active
+141,6,Jennifer,Harris,female,Operations Manager,full_time,2020-10-14,,active
+142,10,Cynthia,Baker,female,Quality Analyst,contract,2021-06-10,,active
+143,7,Tracy,Whitehead,female,Accountant,full_time,2023-05-27,,active
+144,7,Meghan,Davis,female,IT Support Specialist,full_time,2023-03-14,,active
+145,1,Rodney,Hill,female,IT Support Specialist,full_time,2020-03-22,,active
+146,7,Adam,Wise,male,Marketing Specialist,full_time,2020-03-22,,active
+147,9,Dana,Green,male,Sales Executive,contract,2020-04-07,,active
+148,5,Joyce,Arnold,male,Marketing Specialist,full_time,2023-04-23,,active
+149,2,Ronald,Smith,male,Operations Manager,contract,2022-09-03,,active
+150,6,Charles,Ware,male,Quality Analyst,full_time,2023-11-01,,active
+151,9,Rebecca,Gardner,male,Product Manager,full_time,2020-07-29,,active
+152,9,Mary,Aguilar,female,HR Specialist,full_time,2022-07-25,,active
+153,2,Earl,Anderson,female,Product Manager,full_time,2022-11-05,,active
+154,3,Kyle,Nolan,other,IT Support Specialist,full_time,2023-12-16,,active
+155,6,Laura,Valencia,male,Accountant,part_time,2022-01-04,,active
+156,1,Rachel,Clark,male,Sales Executive,full_time,2020-04-26,,active
+157,3,John,Garcia,female,Department Manager,full_time,2021-03-23,,active
+158,3,Kimberly,Henson,female,Accountant,full_time,2020-03-06,,active
+159,6,Richard,Oliver,male,Accountant,part_time,2022-11-22,,active
+160,11,Eric,Spears,female,Data Engineer,full_time,2020-12-21,,active
+161,10,Michelle,Cherry,male,Financial Analyst,full_time,2023-03-06,,active
+162,11,Lisa,Keith,female,Marketing Specialist,full_time,2021-06-19,,active
+163,10,Angel,Doyle,female,Marketing Specialist,contract,2022-02-15,,active
+164,4,Martin,Galvan,female,Project Manager,full_time,2022-01-07,,active
+165,6,Leah,Shields,female,Operations Manager,full_time,2022-05-01,,active
+166,12,Lisa,Adams,female,Product Manager,full_time,2020-06-02,,active
+167,5,Kristin,Rodriguez,male,HR Specialist,contract,2020-01-13,,active
+168,9,Monica,Garrison,male,Sales Executive,full_time,2020-02-06,,active
+169,1,Jeffrey,Velasquez,male,Business Analyst,full_time,2022-04-07,,active
+170,9,Steven,Torres,female,Department Manager,full_time,2022-10-24,,active
+171,10,Laura,Perez,female,Operations Manager,contract,2023-12-09,,active
+172,8,Andrew,Lee,female,Quality Analyst,full_time,2022-11-18,,active
+173,9,Mark,Lin,male,Data Engineer,full_time,2022-01-10,,active
+174,6,Tammy,Ramirez,other,Department Manager,full_time,2022-03-19,,active
+175,9,Darlene,Ross,female,Data Engineer,full_time,2023-04-15,,active
+176,4,Tina,Herrera,female,Data Analyst,full_time,2021-05-21,,active
+177,12,Sheila,Wilson,male,Accountant,full_time,2023-07-02,,active
+178,1,Tara,White,male,Quality Analyst,full_time,2023-11-29,,active
+179,10,Sydney,Baker,female,Sales Executive,full_time,2022-02-28,,active
+180,1,Daniel,Hamilton,male,Marketing Specialist,full_time,2023-04-16,,active
+181,9,Jessica,Edwards,female,Data Engineer,contract,2023-09-23,,active
+182,9,Catherine,Dixon,female,Quality Analyst,full_time,2023-02-04,,active
+183,3,Paul,Ray,female,HR Specialist,full_time,2023-08-19,,active
+184,12,Jonathan,Fletcher,female,Operations Manager,full_time,2023-06-07,,active
+185,5,Aaron,Frost,female,Data Engineer,full_time,2023-01-14,,active
+186,5,Amanda,Ball,male,IT Support Specialist,contract,2022-09-08,,active
+187,4,Judy,Lambert,female,Sales Executive,full_time,2023-08-11,,active
+188,7,Michael,Jones,male,Product Manager,full_time,2021-08-02,,active
+189,5,Elizabeth,Rivera,female,Sales Executive,contract,2022-09-13,,active
+190,8,Lee,Charles,male,Accountant,full_time,2023-03-25,,active
+191,7,Jennifer,Evans,other,IT Support Specialist,full_time,2020-06-23,,active
+192,1,Kyle,Ortiz,female,Marketing Specialist,full_time,2022-10-20,,active
+193,2,Richard,Phillips,male,Software Engineer,full_time,2021-05-17,,active
+194,7,David,Fisher,male,Data Analyst,full_time,2020-04-08,,active
+195,5,Shelby,Byrd,male,Product Manager,part_time,2023-07-10,,active
+196,7,Raven,Gilbert,male,Project Manager,contract,2023-11-02,,active
+197,3,Kevin,Kelley,male,Product Manager,full_time,2021-07-18,,active
+198,12,Aaron,Mitchell,female,Quality Analyst,full_time,2023-08-21,,active
+199,4,Russell,Carpenter,male,Accountant,full_time,2020-02-06,,active
+200,5,Diana,Marshall,male,Product Manager,full_time,2021-04-16,,active
+201,10,Scott,Lewis,female,Data Engineer,full_time,2021-01-01,,active
+202,12,Thomas,Santana,female,Department Manager,part_time,2021-10-02,,active
+203,11,Laura,Jackson,female,Operations Manager,full_time,2022-09-08,,active
+204,4,Christopher,Robertson,female,Software Engineer,contract,2020-09-27,,active
+205,7,Cynthia,Rogers,male,Business Analyst,contract,2023-02-12,,active
+206,9,Loretta,Potter,male,Software Engineer,full_time,2020-02-22,,active
+207,1,Emily,Walker,male,HR Specialist,full_time,2022-04-15,,active
+208,1,James,Johnson,male,Data Analyst,full_time,2022-01-24,,active
+209,1,John,Alvarez,female,Sales Executive,full_time,2023-02-09,,active
+210,6,Melissa,Jones,male,Marketing Specialist,full_time,2020-10-29,,active
+211,2,Robert,Soto,female,Business Analyst,full_time,2021-02-27,,active
+212,4,James,Horton,male,Operations Manager,full_time,2020-01-02,,active
+213,10,Troy,Sanchez,female,Operations Manager,full_time,2022-03-16,,active
+214,8,Diana,Smith,male,HR Specialist,full_time,2021-01-15,,active
+215,3,Karen,Carrillo,male,HR Specialist,full_time,2021-05-02,,active
+216,6,Daniel,Coleman,female,Sales Executive,full_time,2023-09-21,,active
+217,1,Gregory,Rubio,male,Data Analyst,full_time,2022-05-31,,active
+218,12,April,Williams,male,Business Analyst,full_time,2023-09-04,,active
+219,8,John,Charles,male,Software Engineer,full_time,2022-10-28,,active
+220,9,Stephen,Solis,male,IT Support Specialist,contract,2022-04-11,,active
+221,8,Elizabeth,Travis,male,Product Manager,contract,2022-02-18,,active
+222,4,Caitlin,Dodson,female,HR Specialist,full_time,2023-02-03,,active
+223,8,Patricia,Salazar,other,Software Engineer,part_time,2023-11-15,,active
+224,2,Jennifer,Wagner,female,Accountant,full_time,2021-06-12,,active
+225,3,Maria,Kelley,male,Data Engineer,full_time,2021-03-09,,active
+226,11,Phyllis,Manning,male,Data Analyst,full_time,2021-04-09,,active
+227,2,Thomas,Green,female,IT Support Specialist,full_time,2022-10-22,,active
+228,10,John,Walsh,female,Accountant,full_time,2022-10-31,,active
+229,2,Katie,Boyd,male,Financial Analyst,full_time,2020-12-11,,active
+230,10,Courtney,Hill,other,Operations Manager,full_time,2022-10-09,,active
+231,1,Chris,Mitchell,other,Project Manager,full_time,2023-09-12,,active
+232,7,Joseph,Flores,female,Product Manager,full_time,2022-05-04,,active
+233,8,Amber,Taylor,male,Financial Analyst,full_time,2020-08-29,,active
+234,2,Jesse,Benson,female,Accountant,part_time,2020-03-14,,active
+235,1,Jasmine,Brown,female,Business Analyst,contract,2020-10-04,,active
+236,11,Rick,Daniels,female,HR Specialist,full_time,2020-12-03,,active
+237,5,Robert,Clark,female,Operations Manager,full_time,2022-02-06,,active
+238,4,Robert,Stein,other,Quality Analyst,full_time,2022-11-26,,active
+239,7,Brandy,Dominguez,male,Data Analyst,full_time,2023-09-12,,active
+240,6,Melissa,Cannon,male,Sales Executive,contract,2023-03-08,,active
+241,5,Omar,Smith,female,Operations Manager,contract,2022-08-18,,active
+242,4,Michael,Molina,male,Business Analyst,contract,2020-08-06,,active
+243,11,Melissa,Ashley,male,Marketing Specialist,full_time,2023-12-07,,active
+244,8,Robert,Adkins,male,Product Manager,full_time,2021-11-17,,active
+245,9,Amy,Morrison,female,Project Manager,full_time,2020-05-09,,active
+246,6,Jeffrey,Robinson,female,Software Engineer,contract,2023-02-17,,active
+247,10,Ryan,Johnson,male,Data Analyst,full_time,2023-06-12,,active
+248,6,Matthew,Shelton,other,Data Analyst,full_time,2020-10-25,,active
+249,9,Richard,Martin,female,Data Engineer,full_time,2023-03-22,,active
+250,5,Tanner,Anderson,female,Data Engineer,full_time,2021-07-30,,active
+251,8,Cindy,Johnson,female,Operations Manager,full_time,2020-01-15,,active
+252,5,Phillip,Elliott,male,Marketing Specialist,full_time,2021-11-14,,active
+253,2,Anthony,Day,female,Data Analyst,contract,2021-04-30,,active
+254,9,Derek,Murray,male,HR Specialist,part_time,2021-05-10,,active
+255,11,Brent,Gray,male,Operations Manager,full_time,2022-05-03,,active
+256,6,Jason,Murphy,male,Operations Manager,full_time,2020-10-22,,active
+257,1,Kathleen,Gray,female,Software Engineer,full_time,2020-07-05,,active
+258,9,Karen,Decker,male,Operations Manager,full_time,2023-11-02,,active
+259,4,Johnny,Miller,female,Accountant,contract,2020-07-16,,active
+260,2,Andrew,Ryan,other,Department Manager,contract,2023-07-04,,active
+261,1,Zoe,Bell,male,Department Manager,full_time,2022-05-09,,active
+262,6,Debra,Harrington,female,Software Engineer,full_time,2021-03-20,,active
+263,7,Denise,Webster,male,Software Engineer,full_time,2021-08-11,,active
+264,2,Stefanie,Gonzalez,female,IT Support Specialist,full_time,2021-01-05,,active
+265,4,Andrew,Hernandez,male,IT Support Specialist,part_time,2022-12-16,,active
+266,1,David,Caldwell,male,Quality Analyst,contract,2021-08-14,,active
+267,2,Anne,Robinson,female,Financial Analyst,full_time,2021-08-19,,active
+268,3,Holly,Wang,male,IT Support Specialist,full_time,2020-05-26,,active
+269,6,Gary,Lawson,male,Product Manager,contract,2020-03-30,,active
+270,7,Julie,Wilson,male,Product Manager,full_time,2022-11-03,,active
+271,3,Lori,Oconnell,male,Accountant,contract,2022-11-17,,active
+272,1,Daniel,Johnson,female,Product Manager,full_time,2020-08-23,,active
+273,6,Larry,Byrd,female,Marketing Specialist,full_time,2021-02-16,,active
+274,5,Susan,Sanders,male,Software Engineer,contract,2022-02-22,,active
+275,6,Jennifer,Jones,female,Business Analyst,full_time,2020-05-10,,active
+276,12,Hannah,Burton,male,HR Specialist,full_time,2020-08-26,,active
+277,2,Curtis,Barton,female,Data Analyst,full_time,2021-07-09,,active
+278,1,Melissa,Burke,male,Sales Executive,full_time,2021-04-14,,active
+279,3,David,Riggs,other,Business Analyst,full_time,2022-08-22,,active
+280,5,Kimberly,Reed,male,Operations Manager,contract,2023-04-10,,active
+281,5,Ross,Wood,male,Product Manager,part_time,2022-09-23,,active
+282,8,William,Peterson,female,Data Engineer,part_time,2021-05-15,,active
+283,3,Melissa,Short,female,Operations Manager,full_time,2023-04-23,,active
+284,10,Daniel,Yu,other,Data Analyst,full_time,2021-10-01,,active
+285,1,Cynthia,Poole,male,Quality Analyst,full_time,2023-07-06,,active
+286,10,Jasmine,Graham,male,Data Engineer,contract,2020-07-07,,active
+287,4,Jessica,Sheppard,female,Financial Analyst,full_time,2022-08-04,,active
+288,8,Joseph,Morton,male,Project Manager,contract,2021-11-04,,active
+289,5,Amanda,Webb,male,Software Engineer,part_time,2022-02-06,,active
+290,8,Ryan,Simon,male,Data Analyst,contract,2022-09-17,,active
+291,9,Joseph,Christian,other,Sales Executive,full_time,2022-12-26,,active
+292,3,Mariah,Miller,female,Accountant,full_time,2022-02-15,,active
+293,9,Nicole,Sanchez,male,Product Manager,full_time,2022-12-09,,active
+294,8,Steven,Bishop,female,Operations Manager,full_time,2022-03-31,,active
+295,8,Nicholas,Johnson,male,Financial Analyst,full_time,2020-10-03,,active
+296,4,Melissa,White,male,Software Engineer,full_time,2021-08-19,,active
+297,8,Jason,Salinas,female,Accountant,full_time,2020-07-10,,active
+298,10,Matthew,Beard,female,Business Analyst,contract,2020-01-29,,active
+299,3,Jacqueline,Hill,female,Business Analyst,full_time,2023-01-02,,active
+300,10,Alejandro,Vaughan,male,Business Analyst,full_time,2020-07-07,,active
+301,11,Christopher,Cortez,male,Department Manager,full_time,2023-08-28,,active
+302,10,Tracy,Chang,female,Department Manager,full_time,2022-03-02,,active
+303,8,Hannah,Brewer,male,Financial Analyst,full_time,2021-03-25,,active
+304,6,Travis,Mcguire,male,Financial Analyst,full_time,2023-11-27,,active
+305,11,Christopher,Walker,female,Marketing Specialist,contract,2022-10-20,,active
+306,11,Heather,Torres,male,IT Support Specialist,full_time,2021-10-10,,active
+307,6,Bonnie,Kennedy,female,IT Support Specialist,full_time,2022-10-26,,active
+308,5,Alyssa,Coleman,female,Product Manager,part_time,2021-05-03,,active
+309,12,Julie,Rivera,female,Department Manager,part_time,2023-09-29,,active
+310,2,Jacqueline,Nelson,male,Operations Manager,full_time,2023-01-22,,active
+311,8,John,Martinez,male,Accountant,full_time,2022-06-04,,active
+312,5,James,Wilson,male,Sales Executive,part_time,2021-01-11,,active
+313,11,Amanda,Gill,male,Marketing Specialist,full_time,2021-02-28,,active
+314,6,Jacob,Robinson,female,Quality Analyst,full_time,2020-01-11,,active
+315,10,Todd,Hardy,male,Software Engineer,contract,2022-10-19,,active
+316,4,Tiffany,Warren,male,Business Analyst,full_time,2021-07-23,,active
+317,8,Justin,Garcia,female,Accountant,full_time,2021-08-08,,active
+318,12,James,Perez,female,Business Analyst,full_time,2023-12-03,,active
+319,11,Harry,Smith,female,Sales Executive,part_time,2021-11-26,,active
+320,7,Amanda,Hill,male,Business Analyst,full_time,2020-06-12,,active
+321,7,Terri,Tran,female,Quality Analyst,contract,2020-12-21,,active
+322,1,Heidi,Martinez,female,Department Manager,full_time,2022-08-11,,active
+323,9,Miranda,Henry,other,Accountant,full_time,2022-09-25,,active
+324,3,Monique,Andrews,male,Sales Executive,full_time,2021-04-10,,active
+325,5,Taylor,Alexander,female,Financial Analyst,part_time,2023-01-19,,active
+326,12,Jack,Williams,male,Sales Executive,full_time,2023-04-30,,active
+327,10,Shelley,Woods,female,HR Specialist,full_time,2022-11-09,,active
+328,7,Lynn,Morales,male,Product Manager,full_time,2023-07-28,,active
+329,7,Charles,Soto,male,Operations Manager,full_time,2021-03-25,,active
+330,2,Brian,Hernandez,female,Sales Executive,full_time,2020-03-18,,active
+331,8,Anna,Torres,female,Marketing Specialist,full_time,2021-05-08,,active
+332,1,Victoria,Wilson,female,IT Support Specialist,full_time,2020-09-02,,active
+333,10,Kathy,Obrien,male,Sales Executive,full_time,2021-10-26,,active
+334,8,Krystal,Perez,female,HR Specialist,full_time,2021-07-30,,active
+335,10,Alexandra,Hayes,male,Accountant,full_time,2022-02-26,,active
+336,8,Scott,Dalton,female,HR Specialist,full_time,2021-06-21,,active
+337,2,Veronica,Torres,male,Business Analyst,part_time,2023-01-14,,active
+338,1,Christine,Lynch,other,Marketing Specialist,full_time,2020-09-13,,active
+339,8,Jody,Meza,male,Product Manager,contract,2023-12-14,,active
+340,12,Jared,Clark,female,Department Manager,full_time,2021-07-28,,active
+341,3,Donna,Moore,female,Department Manager,full_time,2022-06-20,,active
+342,1,Glenn,Jones,female,Project Manager,part_time,2021-02-26,,active
+343,9,Aaron,Hayes,male,Operations Manager,full_time,2021-06-26,,active
+344,5,Brittney,Carter,male,Operations Manager,full_time,2020-03-13,,active
+345,10,Jesse,Mann,female,Marketing Specialist,full_time,2021-01-12,,active
+346,10,Jacqueline,Gibson,female,Accountant,full_time,2022-03-30,,active
+347,7,Grace,Bradshaw,female,IT Support Specialist,full_time,2021-10-20,,active
+348,1,Kristin,Weber,female,HR Specialist,full_time,2020-04-06,,active
+349,3,Donna,Peck,female,Software Engineer,full_time,2023-02-10,,active
+350,11,Ronald,Stephens,male,Department Manager,full_time,2021-11-17,,active
+351,8,Deborah,Kerr,male,Accountant,full_time,2021-11-23,,active
+352,11,Margaret,Jones,male,Software Engineer,full_time,2022-09-19,,active
+353,3,Gabriel,Parker,male,Data Engineer,full_time,2022-01-31,,active
+354,5,Kaitlyn,Carroll,male,Marketing Specialist,full_time,2023-06-10,,active
+355,4,Keith,Martinez,female,Sales Executive,contract,2021-05-15,,active
+356,1,Haley,Lyons,male,Product Manager,full_time,2020-10-27,,active
+357,2,Sherri,Mason,female,Sales Executive,contract,2020-03-15,,active
+358,12,Troy,Miller,female,Quality Analyst,full_time,2020-06-27,,active
+359,12,Bill,Reynolds,male,HR Specialist,full_time,2020-07-28,,active
+360,6,Marcus,Wright,female,Department Manager,part_time,2021-08-09,,active
+361,3,Christopher,Hayden,other,Accountant,full_time,2023-09-13,,active
+362,4,Mary,Johnston,male,Department Manager,full_time,2021-12-29,,active
+363,8,Stephanie,Key,male,Data Engineer,full_time,2023-03-07,,active
+364,12,Emily,Adams,female,Software Engineer,full_time,2021-04-14,,active
+365,5,Billy,Avila,male,Sales Executive,full_time,2022-04-23,,active
+366,5,Thomas,Pearson,female,Product Manager,full_time,2021-09-22,,active
+367,4,Sabrina,White,male,Department Manager,full_time,2023-02-03,,active
+368,4,Brenda,Walters,female,Data Engineer,full_time,2022-04-09,,active
+369,5,Travis,Davis,male,Operations Manager,full_time,2023-11-18,,active
+370,7,Michael,Cook,male,Financial Analyst,full_time,2020-05-18,,active
+371,7,Elizabeth,Hodge,female,Operations Manager,part_time,2023-02-14,,active
+372,12,Mark,Steele,female,Product Manager,full_time,2021-01-11,,active
+373,1,Keith,Landry,female,IT Support Specialist,contract,2023-12-20,,active
+374,12,Lisa,Pierce,male,Project Manager,full_time,2021-07-27,,active
+375,9,Shawn,Edwards,female,Software Engineer,full_time,2023-09-29,,active
+376,2,Marcus,Cordova,female,IT Support Specialist,full_time,2020-02-08,,active
+377,1,Richard,Robertson,female,Department Manager,contract,2021-10-22,,active
+378,12,Vanessa,Sandoval,female,Marketing Specialist,full_time,2021-04-28,,active
+379,2,Amy,Gutierrez,female,Business Analyst,full_time,2022-09-08,,active
+380,3,Jacob,Cox,other,Department Manager,contract,2021-12-26,,active
+381,3,Katherine,Garrett,female,Department Manager,full_time,2023-05-29,,active
+382,2,Kathleen,Harris,female,Software Engineer,full_time,2023-07-06,,active
+383,7,Andrea,Pennington,other,Financial Analyst,full_time,2020-12-23,,active
+384,12,Samuel,Wolfe,male,Marketing Specialist,full_time,2022-06-06,,active
+385,10,David,Dudley,female,Software Engineer,full_time,2023-07-11,,active
+386,9,Chelsea,Allen,male,Product Manager,full_time,2021-02-19,,active
+387,6,Eric,Pierce,female,Project Manager,full_time,2022-01-09,,active
+388,2,Andrea,Davis,female,Marketing Specialist,full_time,2020-08-26,,active
+389,6,Victoria,Durham,female,Product Manager,full_time,2022-04-29,,active
+390,7,Steven,Wilson,male,Business Analyst,full_time,2020-11-09,,active
+391,12,Marilyn,Jimenez,male,HR Specialist,contract,2022-01-18,,active
+392,3,Jennifer,Hicks,female,Software Engineer,contract,2023-03-27,,active
+393,8,Joshua,Davenport,male,Business Analyst,full_time,2023-07-15,,active
+394,3,Tina,Sanchez,other,Project Manager,contract,2021-09-21,,active
+395,1,Andrea,Reyes,female,Project Manager,contract,2022-08-23,,active
+396,5,Sandra,Romero,female,Data Analyst,part_time,2021-03-16,,active
+397,2,Natasha,Shields,male,Data Analyst,full_time,2023-08-24,,active
+398,9,Joshua,Tyler,female,Project Manager,full_time,2023-05-04,,active
+399,5,Robert,Villa,male,Department Manager,contract,2022-10-31,,active
+400,4,William,Hoover,male,Accountant,full_time,2020-04-02,,active
+401,12,Justin,Evans,male,Financial Analyst,full_time,2020-10-16,,active
+402,7,Brenda,Duarte,other,IT Support Specialist,part_time,2023-06-21,,active
+403,12,Tracy,Hernandez,male,Product Manager,full_time,2021-06-12,,active
+404,5,Amanda,Reed,female,Project Manager,contract,2023-03-08,,active
+405,9,Andrea,Daniels,female,Sales Executive,full_time,2021-10-01,,active
+406,4,Stanley,Morris,male,Marketing Specialist,full_time,2021-10-28,,active
+407,1,Jacob,Terry,female,Financial Analyst,contract,2022-11-23,,active
+408,11,Ashley,Hall,male,Data Engineer,full_time,2021-10-13,,active
+409,3,Kimberly,Williams,other,IT Support Specialist,full_time,2023-06-10,,active
+410,8,Julie,Thornton,other,Department Manager,full_time,2020-11-15,,active
+411,1,Lisa,Hughes,male,Product Manager,full_time,2022-04-02,,active
+412,2,Elizabeth,Hoover,female,Project Manager,full_time,2020-04-02,,active
+413,8,Tina,Simpson,male,Operations Manager,full_time,2022-08-22,,active
+414,8,Benjamin,Shaw,female,IT Support Specialist,full_time,2023-03-15,,active
+415,2,Brittany,Kane,male,Sales Executive,contract,2020-06-12,,active
+416,11,Morgan,Alexander,female,Marketing Specialist,full_time,2021-10-01,,active
+417,3,Alicia,Bryant,male,Business Analyst,full_time,2021-09-10,,active
+418,2,Jennifer,Ortiz,male,Sales Executive,full_time,2022-08-12,,active
+419,3,Diana,Moore,female,Quality Analyst,full_time,2023-08-11,,active
+420,8,Terrance,Costa,female,Operations Manager,full_time,2020-10-01,,active
+421,6,Matthew,Schwartz,other,Software Engineer,full_time,2023-09-30,,active
+422,12,Debra,Christian,male,Sales Executive,full_time,2021-12-11,,active
+423,3,Melissa,Villarreal,female,Data Engineer,contract,2020-12-17,,active
+424,1,Norman,Stewart,female,Operations Manager,full_time,2020-03-15,,active
+425,1,Jennifer,Malone,female,Financial Analyst,part_time,2022-11-13,,active
+426,11,Monique,Johnson,female,Sales Executive,contract,2022-08-04,,active
+427,8,Casey,Welch,male,Sales Executive,full_time,2023-01-30,,active
+428,12,Samantha,Bright,male,Department Manager,full_time,2022-08-25,,active
+429,10,Julie,Hamilton,female,Data Analyst,full_time,2022-07-08,,active
+430,7,Corey,Schultz,female,HR Specialist,full_time,2022-12-12,,active
+431,3,Monique,Wallace,female,Software Engineer,contract,2021-07-19,,active
+432,9,Heather,Berger,male,Accountant,contract,2022-12-27,,active
+433,2,Brandon,Flynn,male,Marketing Specialist,full_time,2023-03-18,,active
+434,3,Kelly,Brooks,female,Product Manager,full_time,2021-03-01,,active
+435,3,Dustin,Schmidt,male,Quality Analyst,full_time,2023-05-06,,active
+436,5,Ashlee,Sparks,male,Accountant,full_time,2021-11-29,,active
+437,7,George,Miller,female,Business Analyst,full_time,2022-10-30,,active
+438,3,Monica,Harvey,female,Quality Analyst,part_time,2020-04-12,,active
+439,6,John,Durham,female,Accountant,full_time,2020-10-28,,active
+440,3,Douglas,Murray,male,Business Analyst,full_time,2020-12-17,,active
+441,3,Jonathan,Scott,female,Business Analyst,full_time,2022-11-16,,active
+442,5,Albert,Ballard,male,Software Engineer,full_time,2021-04-03,,active
+443,5,Rachel,Byrd,male,Project Manager,contract,2023-06-11,,active
+444,5,Eric,Alexander,female,Operations Manager,contract,2023-01-19,,active
+445,12,Michael,Matthews,female,Sales Executive,contract,2022-06-30,,active
+446,7,Danielle,Coleman,male,Quality Analyst,full_time,2023-07-23,,active
+447,1,John,Bruce,male,Operations Manager,full_time,2022-11-04,,active
+448,6,James,Cruz,female,Project Manager,part_time,2021-12-23,,active
+449,2,Timothy,Young,male,Business Analyst,part_time,2023-12-16,,active
+450,10,Ashley,Andrews,female,Department Manager,contract,2023-03-04,,active
+451,4,Victoria,Phillips,male,Quality Analyst,full_time,2020-08-22,,active
+452,8,Tiffany,Barrett,male,Department Manager,full_time,2021-01-26,,active
+453,4,Joshua,Knight,male,HR Specialist,full_time,2022-06-16,,active
+454,8,Gina,Garner,male,Department Manager,part_time,2020-10-12,,active
+455,9,Brandon,Obrien,male,Quality Analyst,part_time,2020-01-05,,active
+456,12,Tyler,Strong,female,HR Specialist,full_time,2020-09-13,,active
+457,9,Justin,Lindsey,female,Sales Executive,full_time,2021-03-13,,active
+458,5,Catherine,Gomez,male,Department Manager,full_time,2020-12-09,,active
+459,6,Dana,Oliver,male,Quality Analyst,part_time,2023-12-11,,active
+460,7,Erica,Le,female,Marketing Specialist,full_time,2023-02-07,,active
+461,1,Donna,Massey,female,Marketing Specialist,full_time,2022-09-15,,active
+462,3,Courtney,Berger,female,HR Specialist,part_time,2023-12-23,,active
+463,2,Debbie,Parker,male,Marketing Specialist,full_time,2023-01-26,,active
+464,3,Scott,Riley,male,Business Analyst,full_time,2022-12-27,,active
+465,6,Jessica,Davis,female,Operations Manager,full_time,2021-09-27,,active
+466,2,Kenneth,Burgess,male,Department Manager,full_time,2022-07-27,,active
+467,12,Gregory,Anderson,male,Department Manager,part_time,2020-12-21,,active
+468,12,Amber,Mata,male,Software Engineer,full_time,2022-12-02,,active
+469,3,Alyssa,Mcintyre,male,HR Specialist,part_time,2020-09-10,,active
+470,3,Maria,Scott,female,Product Manager,full_time,2021-02-26,,active
+471,4,Makayla,Olson,male,Accountant,contract,2022-05-28,,active
+472,7,Lindsay,Francis,male,Sales Executive,part_time,2020-07-16,,active
+473,5,Matthew,Wilson,male,Software Engineer,full_time,2022-07-12,,active
+474,6,Sydney,Taylor,male,Quality Analyst,contract,2020-08-24,,active
+475,11,Tammy,Dalton,female,Software Engineer,full_time,2022-06-16,,active
+476,11,Jennifer,Whitney,male,Product Manager,full_time,2020-11-28,,active
+477,10,Tammy,Ballard,male,Software Engineer,contract,2022-02-24,,active
+478,2,Michael,Gibbs,male,Financial Analyst,contract,2023-02-14,,active
+479,7,Alexander,Herrera,female,Data Analyst,full_time,2020-09-30,,active
+480,8,Shawn,Chambers,male,Accountant,full_time,2023-04-13,,active
+481,7,Emily,Richards,female,Operations Manager,full_time,2021-03-26,,active
+482,10,Lynn,Bentley,female,Quality Analyst,full_time,2022-05-01,,active
+483,9,Daniel,Hall,female,HR Specialist,full_time,2023-02-05,,active
+484,5,Angel,Henson,other,Quality Analyst,full_time,2022-02-03,,active
+485,12,Anna,Herman,other,Marketing Specialist,full_time,2023-04-04,,active
+486,8,Jeffrey,Brown,other,Operations Manager,full_time,2021-05-29,,active
+487,5,Madison,Blankenship,female,Software Engineer,part_time,2022-05-22,,active
+488,8,Kevin,Ortiz,other,Marketing Specialist,contract,2021-02-18,,active
+489,4,Donald,Shah,female,HR Specialist,full_time,2023-02-13,,active
+490,4,Kevin,Vasquez,female,Data Engineer,full_time,2021-05-07,,active
+491,3,Colton,Clay,female,Accountant,full_time,2021-10-27,,active
+492,6,Derek,Chavez,male,Data Analyst,contract,2022-04-03,,active
+493,1,Ellen,Paul,male,Sales Executive,full_time,2023-01-01,,active
+494,5,Sonya,Barnes,male,Quality Analyst,contract,2023-10-12,,active
+495,9,Julia,Moore,female,Accountant,full_time,2020-11-22,,active
+496,5,Robert,Garcia,male,Quality Analyst,full_time,2020-11-11,,active
+497,1,Tracy,Russell,female,Sales Executive,full_time,2021-08-18,,active
+498,5,Stephanie,Johnson,female,Quality Analyst,full_time,2022-11-03,,active
+499,6,Mitchell,Ramos,female,Accountant,contract,2020-06-28,,active
+500,11,Stephanie,Foley,male,IT Support Specialist,full_time,2020-10-21,,active
+501,2,Cory,Jennings,other,Business Analyst,contract,2020-07-06,,active
+502,10,Amy,Levine,male,Accountant,full_time,2023-08-12,,active
+503,2,Michael,Sanders,male,Marketing Specialist,contract,2020-07-13,,active
+504,2,James,Martinez,male,Software Engineer,part_time,2020-04-14,,active
+505,7,Melanie,Gibson,female,Data Analyst,contract,2022-12-09,,active
+506,4,Elizabeth,May,female,Data Engineer,full_time,2022-07-10,,active
+507,6,Carla,Smith,male,Business Analyst,full_time,2021-08-28,,active
+508,6,Kristin,Sanchez,male,Quality Analyst,full_time,2021-11-14,,active
+509,3,David,Cunningham,female,Financial Analyst,full_time,2023-01-08,,active
+510,8,Casey,Hubbard,male,IT Support Specialist,part_time,2021-04-27,,active
+511,4,Jamie,Robinson,male,Sales Executive,contract,2020-10-28,,active
+512,2,Molly,Murphy,female,Accountant,full_time,2022-10-03,,active
+513,7,Dylan,Lester,female,Sales Executive,full_time,2021-05-10,,active
+514,12,Aaron,Garrison,female,Business Analyst,full_time,2022-06-10,,active
+515,9,Duane,Anderson,male,Quality Analyst,full_time,2022-03-28,,active
+516,6,John,Thompson,male,Software Engineer,full_time,2021-10-14,,active
+517,9,Donna,Johnson,male,IT Support Specialist,full_time,2023-05-01,,active
+518,1,Alexis,Tyler,male,Quality Analyst,full_time,2023-04-27,,active
+519,8,John,Morris,female,Product Manager,full_time,2020-04-30,,active
+520,8,Grant,Williams,female,Data Engineer,full_time,2021-12-19,,active
+521,7,Judy,Fox,female,Operations Manager,full_time,2021-08-21,,active
+522,7,Julie,Alvarez,other,Operations Manager,full_time,2023-09-08,,active
+523,3,Kimberly,Palmer,male,Business Analyst,full_time,2022-05-10,,active
+524,8,Daniel,Gordon,female,Sales Executive,full_time,2020-05-19,,active
+525,1,Sonia,Williams,female,Department Manager,contract,2022-11-02,,active
+526,12,Krista,Camacho,female,Business Analyst,full_time,2020-08-13,,active
+527,8,Adrienne,Ellis,male,Accountant,full_time,2021-07-31,,active
+528,3,Tamara,Brown,female,Product Manager,part_time,2023-01-14,,active
+529,11,Timothy,Morales,other,IT Support Specialist,full_time,2021-12-19,,active
+530,5,Gina,Henry,male,HR Specialist,full_time,2020-11-23,,active
+531,12,Renee,Jones,other,Software Engineer,full_time,2023-01-01,,active
+532,9,Christopher,Franklin,female,IT Support Specialist,full_time,2022-02-08,,active
+533,7,Cameron,Hill,female,HR Specialist,full_time,2021-07-07,,active
+534,3,Cynthia,Kelley,other,Department Manager,contract,2021-03-18,,active
+535,10,Mark,Vang,male,Data Analyst,full_time,2022-04-30,,active
+536,1,Alyssa,Chavez,female,Project Manager,full_time,2021-04-13,,active
+537,5,Catherine,Garcia,female,IT Support Specialist,full_time,2021-08-25,,active
+538,7,Jacqueline,Farrell,male,Software Engineer,contract,2021-05-02,,active
+539,6,Debra,Mack,male,Software Engineer,full_time,2023-12-10,,active
+540,3,Jennifer,Lewis,male,Data Analyst,full_time,2023-01-14,,active
+541,8,Shannon,Perez,male,Financial Analyst,full_time,2021-01-07,,active
+542,12,Matthew,Chavez,male,Project Manager,part_time,2020-04-04,,active
+543,2,Robert,Davis,female,HR Specialist,full_time,2020-05-29,,active
+544,5,Ronald,Ortega,female,Software Engineer,contract,2021-10-11,,active
+545,1,Nicholas,Hernandez,male,Project Manager,full_time,2020-07-03,,active
+546,9,Sandra,Jones,male,Business Analyst,full_time,2023-08-13,,active
+547,9,Marie,Davis,female,Department Manager,full_time,2020-07-24,,active
+548,7,Colin,Rodgers,male,Accountant,full_time,2023-10-24,,active
+549,3,Lisa,Hawkins,male,Software Engineer,full_time,2022-12-17,,active
+550,5,Brenda,Hoffman,male,Data Analyst,full_time,2021-05-29,,active
+551,8,Mark,Martinez,female,Operations Manager,full_time,2020-12-27,,active
+552,1,Michael,Ortega,male,Software Engineer,full_time,2023-03-30,,active
+553,3,Karen,Parrish,male,IT Support Specialist,full_time,2022-10-12,,active
+554,2,Jennifer,Schmitt,male,Sales Executive,part_time,2020-11-22,,active
+555,12,Caroline,Bell,male,Data Engineer,full_time,2022-04-08,,active
+556,4,Becky,Lewis,female,Product Manager,full_time,2023-09-20,,active
+557,10,Diane,Walker,other,Business Analyst,contract,2023-06-29,,active
+558,3,Daniel,Bruce,male,Project Manager,part_time,2023-08-16,,active
+559,8,Michael,Farmer,female,Operations Manager,full_time,2020-03-29,,active
+560,7,Audrey,Aguirre,female,Business Analyst,full_time,2021-09-01,,active
+561,9,Megan,Villegas,female,Operations Manager,full_time,2022-10-23,,active
+562,7,Loretta,Austin,other,Accountant,full_time,2021-11-21,,active
+563,5,Dawn,Johnson,male,Marketing Specialist,full_time,2020-02-04,,active
+564,8,Sarah,Gallegos,female,Department Manager,full_time,2020-11-16,,active
+565,11,Joseph,White,male,Business Analyst,full_time,2023-10-15,,active
+566,8,Jacqueline,Parker,female,Data Engineer,full_time,2023-05-29,,active
+567,9,Matthew,Smith,other,Project Manager,full_time,2020-05-18,,active
+568,9,Molly,Knight,male,Financial Analyst,full_time,2020-08-08,,active
+569,6,Richard,Thomas,female,Business Analyst,full_time,2021-08-29,,active
+570,1,Cynthia,Johnson,female,IT Support Specialist,part_time,2021-02-20,,active
+571,6,Julie,Lewis,female,HR Specialist,full_time,2020-02-21,,active
+572,5,Robert,Peterson,female,Product Manager,full_time,2022-08-08,,active
+573,2,Mitchell,Griffith,female,Software Engineer,full_time,2021-01-30,,active
+574,6,Kimberly,Bradley,male,Business Analyst,full_time,2020-03-10,,active
+575,7,Christopher,Williams,male,Sales Executive,full_time,2022-03-02,,active
+576,4,Eric,Williamson,female,Marketing Specialist,full_time,2020-02-16,,active
+577,1,Emily,Nelson,male,Marketing Specialist,full_time,2021-08-26,,active
+578,10,Ebony,Tucker,male,IT Support Specialist,full_time,2021-10-29,,active
+579,8,Scott,Nelson,male,Data Engineer,full_time,2020-10-26,,active
+580,11,Kari,Wilson,male,Sales Executive,part_time,2022-01-22,,active
+581,12,Russell,Campbell,male,Department Manager,part_time,2023-05-03,,active
+582,11,Erika,Tucker,female,Accountant,full_time,2022-05-28,,active
+583,12,Elizabeth,Williams,other,Quality Analyst,full_time,2021-01-28,,active
+584,12,Randall,Greene,male,Project Manager,full_time,2020-03-02,,active
+585,12,Adrian,Turner,male,Software Engineer,part_time,2020-05-14,,active
+586,7,Jason,Taylor,male,Accountant,contract,2021-10-23,,active
+587,6,Jonathan,Murphy,male,HR Specialist,contract,2021-03-01,,active
+588,12,Adrian,Burgess,female,HR Specialist,full_time,2020-03-16,,active
+589,6,Gregory,James,female,Financial Analyst,contract,2022-03-11,,active
+590,12,Jane,Mason,female,HR Specialist,contract,2022-01-04,,active
+591,6,Martha,Drake,male,Sales Executive,full_time,2020-08-26,,active
+592,4,Charles,Hensley,other,Operations Manager,full_time,2023-06-03,,active
+593,4,Bobby,Smith,male,Sales Executive,full_time,2022-10-29,,active
+594,9,Samantha,Atkins,male,Financial Analyst,full_time,2021-07-26,,active
+595,4,Barbara,Berry,male,Sales Executive,full_time,2021-06-28,,active
+596,6,Jenna,Butler,male,Sales Executive,contract,2021-05-24,,active
+597,7,Darius,Smith,male,Data Analyst,full_time,2020-03-22,,active
+598,9,Mark,Solis,female,Data Analyst,full_time,2023-08-08,,active
+599,3,Christine,Collier,female,Marketing Specialist,part_time,2023-10-23,,active
+600,11,Samantha,Davis,female,Department Manager,full_time,2020-07-10,,active
+601,9,Megan,Sanchez,other,Operations Manager,full_time,2021-08-30,,active
+602,2,Brianna,Warren,female,Operations Manager,full_time,2021-05-13,,active
+603,8,Randy,Collins,male,Software Engineer,full_time,2021-10-18,,active
+604,4,Matthew,Cook,male,Data Analyst,full_time,2023-09-17,,active
+605,4,Gary,Dixon,male,Marketing Specialist,full_time,2021-05-05,,active
+606,11,Daniel,Hicks,male,Marketing Specialist,full_time,2021-02-12,,active
+607,4,Rebecca,Bailey,male,Data Engineer,full_time,2021-05-14,,active
+608,4,Jessica,Fuentes,other,Quality Analyst,contract,2020-02-06,,active
+609,7,Lisa,Young,female,Product Manager,part_time,2020-03-06,,active
+610,1,Dwayne,Gonzalez,female,Quality Analyst,contract,2021-04-04,,active
+611,6,Carrie,Wolf,female,Financial Analyst,full_time,2020-09-05,,active
+612,1,Diana,Thompson,male,Product Manager,contract,2023-03-24,,active
+613,10,Kendra,Snyder,male,Accountant,full_time,2021-10-12,,active
+614,9,Karen,Wolf,female,Quality Analyst,full_time,2022-08-16,,active
+615,11,Shane,Glass,male,Quality Analyst,full_time,2022-01-28,,active
+616,11,Anne,Reid,male,Data Analyst,full_time,2021-02-07,,active
+617,5,Claudia,Lin,male,Data Analyst,full_time,2023-11-19,,active
+618,11,Courtney,Hernandez,male,Product Manager,full_time,2023-07-08,,active
+619,7,Carlos,Ramos,male,Operations Manager,full_time,2022-12-17,,active
+620,1,Kevin,Hill,male,Business Analyst,full_time,2021-01-11,,active
+621,5,Brian,Romero,female,Department Manager,contract,2022-03-16,,active
+622,1,Lance,Hayes,other,Quality Analyst,part_time,2021-01-10,,active
+623,2,Brian,Decker,female,Project Manager,part_time,2020-08-30,,active
+624,4,Chase,Lin,male,Project Manager,contract,2020-09-05,,active
+625,2,Melissa,Gilbert,female,Marketing Specialist,full_time,2023-10-05,,active
+626,5,William,Ford,female,Project Manager,full_time,2022-11-19,,active
+627,7,Angela,Conner,male,Software Engineer,full_time,2022-01-13,,active
+628,5,Paula,Cole,female,Department Manager,full_time,2022-08-26,,active
+629,4,Lisa,Pearson,female,Marketing Specialist,full_time,2021-01-15,,active
+630,6,Marc,Alvarez,male,Business Analyst,contract,2022-11-15,,active
+631,6,Edward,Brown,female,HR Specialist,contract,2023-01-21,,active
+632,12,Dale,Nolan,male,Software Engineer,contract,2021-12-05,,active
+633,12,Matthew,Klein,male,Accountant,full_time,2022-08-14,,active
+634,9,William,Thompson,male,Sales Executive,contract,2021-06-02,,active
+635,4,John,Kim,female,Data Engineer,full_time,2023-06-08,,active
+636,2,Scott,Mills,male,Data Engineer,full_time,2020-04-08,,active
+637,2,Erik,Watson,female,Product Manager,contract,2021-10-13,,active
+638,6,Justin,Ortiz,male,Business Analyst,full_time,2022-12-29,,active
+639,7,Matthew,Harper,male,IT Support Specialist,full_time,2023-06-24,,active
+640,7,Kristina,Holland,male,HR Specialist,full_time,2020-03-29,,active
+641,4,Cameron,Davis,female,Accountant,full_time,2022-10-14,,active
+642,9,Erika,Mitchell,female,Project Manager,full_time,2021-07-21,,active
+643,8,Jennifer,Douglas,other,Accountant,contract,2021-02-27,,active
+644,11,Rebecca,Marks,male,Quality Analyst,full_time,2022-02-01,,active
+645,9,Mathew,Aguilar,other,IT Support Specialist,full_time,2023-12-17,,active
+646,6,Donald,Bailey,male,Project Manager,part_time,2021-10-31,,active
+647,7,Tammy,Hale,female,IT Support Specialist,full_time,2020-02-13,,active
+648,12,Philip,Larson,female,Data Engineer,part_time,2023-06-24,,active
+649,11,Sharon,Collins,male,Software Engineer,full_time,2022-02-05,,active
+650,2,Nicholas,Conner,female,IT Support Specialist,full_time,2022-03-23,,active
+651,3,Lisa,Santiago,male,Financial Analyst,full_time,2020-01-30,,active
+652,9,Maria,Rodgers,female,Software Engineer,part_time,2022-10-25,,active
+653,3,Gina,Fox,male,Business Analyst,full_time,2020-05-01,,active
+654,8,Debbie,Henderson,male,Data Engineer,full_time,2023-11-21,,active
+655,1,Michael,Cox,female,Data Engineer,full_time,2022-10-11,,active
+656,12,Henry,Lewis,female,Financial Analyst,part_time,2020-03-04,,active
+657,6,Stacey,Tucker,female,Product Manager,full_time,2020-11-04,,active
+658,10,Jeremy,Taylor,male,Operations Manager,full_time,2021-09-29,,active
+659,11,Chris,Richard,other,IT Support Specialist,full_time,2022-07-13,,active
+660,1,Craig,Wise,male,Business Analyst,full_time,2020-04-25,,active
+661,3,Mary,Stephenson,female,IT Support Specialist,contract,2021-02-05,,active
+662,11,Benjamin,Rogers,male,Data Analyst,full_time,2021-12-26,,active
+663,1,Katie,Anderson,male,Marketing Specialist,full_time,2022-12-25,,active
+664,2,Nicholas,Martin,female,Business Analyst,full_time,2023-12-11,,active
+665,7,Marie,Wise,male,Accountant,full_time,2023-04-30,,active
+666,9,Lisa,Martin,female,Sales Executive,contract,2023-04-22,,active
+667,5,Samuel,Jenkins,female,Data Engineer,full_time,2023-05-01,,active
+668,9,Erica,Young,female,Software Engineer,full_time,2020-04-11,,active
+669,9,Sean,Mitchell,male,Department Manager,part_time,2020-01-12,,active
+670,1,Kaitlyn,Cole,male,Software Engineer,full_time,2023-06-14,,active
+671,11,Amanda,Collins,male,Operations Manager,full_time,2022-03-05,,active
+672,4,Lindsey,Harrison,female,Quality Analyst,full_time,2022-03-12,,active
+673,12,Mary,Richardson,male,Project Manager,full_time,2023-07-23,,active
+674,4,Stacey,Joyce,female,Operations Manager,full_time,2023-04-28,,active
+675,9,Steven,Campbell,male,IT Support Specialist,full_time,2023-09-04,,active
+676,5,Patrick,Rose,male,Operations Manager,full_time,2021-09-03,,active
+677,4,Tammy,Montoya,male,IT Support Specialist,full_time,2022-10-14,,active
+678,10,Laurie,Taylor,female,Product Manager,full_time,2021-06-17,,active
+679,9,John,Davidson,female,Software Engineer,full_time,2021-10-22,,active
+680,7,Morgan,Spencer,male,Data Analyst,part_time,2020-12-13,,active
+681,12,Curtis,Singleton,male,Marketing Specialist,full_time,2020-09-15,,active
+682,11,Melissa,Mitchell,female,Project Manager,full_time,2022-12-28,,active
+683,1,Kathryn,Nelson,female,Business Analyst,full_time,2022-03-30,,active
+684,5,Rebecca,Hernandez,male,Business Analyst,full_time,2023-12-19,,active
+685,8,Samuel,Potts,female,Financial Analyst,contract,2022-06-12,,active
+686,5,Jeffrey,Hayes,male,IT Support Specialist,full_time,2023-01-05,,active
+687,4,Michael,Johnson,male,Project Manager,full_time,2022-12-26,,active
+688,11,Brian,Shaw,male,Department Manager,full_time,2023-09-23,,active
+689,6,Joe,Vang,male,Marketing Specialist,full_time,2023-09-03,,active
+690,2,Nicholas,Johnson,female,Software Engineer,full_time,2020-12-11,,active
+691,3,Sarah,Combs,female,IT Support Specialist,contract,2020-05-23,,active
+692,12,Debra,Moody,male,Financial Analyst,full_time,2020-05-21,,active
+693,8,Devin,Mitchell,female,Data Analyst,full_time,2023-05-20,,active
+694,11,Maria,Horton,male,Project Manager,full_time,2023-04-24,,active
+695,12,Dominic,Thornton,female,Business Analyst,full_time,2020-10-05,,active
+696,9,Shane,Smith,other,Quality Analyst,full_time,2022-08-28,,active
+697,3,Christian,Scott,female,Marketing Specialist,full_time,2020-01-10,,active
+698,1,Mary,Dunn,male,Data Analyst,full_time,2021-12-04,,active
+699,8,Jessica,Rose,female,Data Engineer,full_time,2023-01-10,,active
+700,4,Daniel,Roberts,female,Quality Analyst,full_time,2022-11-18,,active
+701,8,Kevin,Williams,male,Software Engineer,full_time,2020-02-06,,active
+702,12,Robert,Bauer,female,Product Manager,full_time,2021-02-03,,active
+703,8,Stephen,Rodriguez,male,Data Analyst,part_time,2021-08-05,,active
+704,5,Rebecca,Carlson,female,Project Manager,full_time,2022-12-08,,active
+705,6,Allen,Robertson,female,Data Analyst,full_time,2022-11-28,,active
+706,4,John,Thomas,male,Marketing Specialist,full_time,2022-11-22,,active
+707,3,Ruben,Mendez,male,Product Manager,full_time,2021-07-03,,active
+708,12,John,Butler,male,HR Specialist,full_time,2023-10-11,,active
+709,10,Elizabeth,Miller,male,IT Support Specialist,part_time,2020-02-24,,active
+710,7,Theresa,Jones,female,Software Engineer,contract,2023-02-02,,active
+711,5,Alicia,Romero,male,Department Manager,contract,2020-09-30,,active
+712,8,Vanessa,Spencer,female,Operations Manager,full_time,2023-09-10,,active
+713,10,Peter,Harrison,female,Business Analyst,full_time,2022-12-26,,active
+714,10,Cynthia,Zavala,female,Department Manager,full_time,2020-02-19,,active
+715,1,Jon,Smith,female,Data Engineer,full_time,2023-05-19,,active
+716,10,Kristina,Cooper,male,Data Engineer,full_time,2023-10-01,,active
+717,2,Jessica,Fuller,male,Financial Analyst,part_time,2023-06-28,,active
+718,5,Kelsey,Moss,male,Business Analyst,full_time,2020-12-06,,active
+719,3,Marvin,Williams,male,Marketing Specialist,full_time,2023-12-24,,active
+720,10,Amy,Li,female,Data Engineer,full_time,2022-04-03,,active
+721,11,Gregory,Maxwell,female,Department Manager,full_time,2023-11-07,,active
+722,7,Steven,Dominguez,female,Data Engineer,full_time,2023-04-26,,active
+723,1,Crystal,Cain,female,Product Manager,part_time,2022-02-08,,active
+724,2,Bryan,Parsons,male,Marketing Specialist,full_time,2022-05-05,,active
+725,7,Stephen,Carter,male,Operations Manager,full_time,2021-04-07,,active
+726,2,Bradley,Gonzalez,male,Operations Manager,contract,2021-05-11,,active
+727,3,Bobby,Mahoney,male,Department Manager,full_time,2021-10-11,,active
+728,3,Zachary,Hays,female,Operations Manager,contract,2021-03-05,,active
+729,4,Amy,King,female,Department Manager,full_time,2021-04-20,,active
+730,4,Karen,Lee,male,Sales Executive,full_time,2020-02-06,,active
+731,9,Michael,Norman,female,HR Specialist,full_time,2022-06-17,,active
+732,4,Michelle,Rivera,male,Marketing Specialist,full_time,2022-01-24,,active
+733,8,David,Richardson,other,Marketing Specialist,full_time,2021-10-31,,active
+734,8,Pamela,Paul,female,Quality Analyst,full_time,2020-01-24,,active
+735,8,Patricia,Hughes,female,IT Support Specialist,full_time,2020-08-19,,active
+736,2,Terri,Crawford,male,Product Manager,part_time,2023-06-08,,active
+737,1,Tyler,Glass,male,Marketing Specialist,full_time,2021-06-02,,active
+738,11,April,Owen,male,Marketing Specialist,full_time,2020-01-06,,active
+739,5,Jessica,Miller,female,Data Engineer,full_time,2020-05-07,,active
+740,11,Carrie,Short,male,Software Engineer,contract,2023-07-28,,active
+741,2,Amy,Morris,male,Department Manager,contract,2021-12-25,,active
+742,6,Christopher,Guerrero,female,Sales Executive,full_time,2023-10-08,,active
+743,10,Kirk,Morrison,male,Software Engineer,full_time,2022-10-27,,active
+744,10,Ronald,Norris,female,HR Specialist,full_time,2020-07-29,,active
+745,11,Michael,Williams,female,Operations Manager,part_time,2021-03-18,,active
+746,2,Molly,Gomez,female,Accountant,full_time,2021-12-21,,active
+747,11,Whitney,Hill,female,Product Manager,contract,2021-07-03,,active
+748,11,Tina,Gould,male,Department Manager,contract,2023-08-11,,active
+749,7,Charles,Walsh,male,Financial Analyst,full_time,2023-08-08,,active
+750,1,Michael,Owen,male,Accountant,full_time,2022-03-29,,active
+751,6,Erin,Cisneros,female,Project Manager,full_time,2022-05-10,,active
+752,3,Douglas,Lawson,male,Sales Executive,full_time,2022-07-09,,active
+753,10,Kimberly,Johnson,male,Financial Analyst,part_time,2020-12-30,,active
+754,12,Carlos,Osborne,female,Project Manager,full_time,2022-11-12,,active
+755,11,Michael,Reyes,female,Product Manager,full_time,2023-04-25,,active
+756,3,Ashley,Jacobs,other,IT Support Specialist,full_time,2023-03-12,,active
+757,10,Erika,Rush,female,Software Engineer,contract,2020-12-07,,active
+758,3,Nathan,Hines,female,Marketing Specialist,full_time,2021-10-23,,active
+759,3,Audrey,Moreno,female,Financial Analyst,full_time,2023-01-19,,active
+760,7,Raymond,Banks,female,HR Specialist,part_time,2021-08-02,,active
+761,11,John,Wilson,male,Quality Analyst,full_time,2021-07-25,,active
+762,4,Jill,Porter,male,Data Engineer,full_time,2022-04-19,,active
+763,6,Paul,Hoffman,female,HR Specialist,full_time,2021-12-28,,active
+764,10,Jose,Green,female,IT Support Specialist,full_time,2022-01-01,,active
+765,10,Sean,Davies,female,Accountant,full_time,2022-08-13,,active
+766,8,Justin,Hendricks,female,Accountant,full_time,2020-08-12,,active
+767,9,Travis,Martinez,male,Operations Manager,contract,2022-12-20,,active
+768,5,Melissa,Hayes,female,Marketing Specialist,contract,2022-01-16,,active
+769,11,Rachel,Wallace,male,IT Support Specialist,full_time,2021-12-25,,active
+770,12,Christopher,Fleming,female,Marketing Specialist,full_time,2023-04-12,,active
+771,7,Megan,Flores,male,Financial Analyst,full_time,2022-09-10,,active
+772,1,Michael,Brown,female,Operations Manager,full_time,2023-04-01,,active
+773,3,Amber,Vance,female,IT Support Specialist,full_time,2021-05-29,,active
+774,4,Melissa,Joseph,male,HR Specialist,contract,2023-11-21,,active
+775,3,Sara,Little,female,Operations Manager,full_time,2023-11-05,,active
+776,6,Laura,Hicks,female,Project Manager,part_time,2023-12-18,,active
+777,5,David,Harris,male,Sales Executive,full_time,2021-01-02,,active
+778,11,Dominic,Tyler,male,Quality Analyst,full_time,2020-09-02,,active
+779,11,Anthony,Spencer,male,Financial Analyst,full_time,2022-01-26,,active
+780,1,Miguel,Lara,male,Marketing Specialist,full_time,2021-03-12,,active
+781,3,Andrea,Salazar,female,HR Specialist,full_time,2023-03-13,,active
+782,12,Christopher,Parker,female,Software Engineer,full_time,2022-10-29,,active
+783,10,Yvonne,Higgins,male,Operations Manager,full_time,2020-11-07,,active
+784,10,Alicia,Hammond,female,Business Analyst,full_time,2023-02-17,,active
+785,3,Madeline,Jones,female,Operations Manager,full_time,2023-10-14,,active
+786,7,Teresa,Day,female,Product Manager,contract,2023-05-08,,active
+787,9,Shannon,Frazier,female,Project Manager,full_time,2022-01-13,,active
+788,10,Melvin,Humphrey,male,Product Manager,full_time,2022-02-06,,active
+789,1,Kimberly,Bowman,female,Operations Manager,full_time,2020-02-09,,active
+790,1,Hunter,Burch,other,IT Support Specialist,full_time,2021-10-12,,active
+791,10,Ryan,Bartlett,female,Business Analyst,part_time,2021-03-13,,active
+792,8,Brian,Martinez,female,Marketing Specialist,full_time,2020-03-12,,active
+793,4,Eric,Martin,male,Operations Manager,full_time,2020-05-28,,active
+794,2,Marcus,Fletcher,male,Data Engineer,full_time,2020-06-19,,active
+795,9,Michael,Everett,female,Financial Analyst,contract,2023-01-17,,active
+796,6,Patty,Singleton,female,Marketing Specialist,full_time,2022-02-26,,active
+797,9,John,Reid,other,IT Support Specialist,full_time,2021-11-02,,active
+798,7,Andrea,Martinez,male,Data Engineer,full_time,2023-05-21,,active
+799,10,Kevin,Ferguson,other,Data Analyst,full_time,2023-01-05,,active
+800,6,Wayne,Jackson,male,Project Manager,full_time,2021-12-20,,active
+801,4,Shelly,Moore,female,Quality Analyst,full_time,2022-07-23,,active
+802,1,Donna,Le,female,Data Analyst,full_time,2020-09-25,,active
+803,1,Cassie,Kirby,male,Operations Manager,full_time,2021-09-03,,active
+804,10,Anne,Bryan,male,Project Manager,contract,2022-03-27,,active
+805,4,Anthony,Williams,female,Data Engineer,contract,2023-01-05,,active
+806,12,Darlene,Ray,female,Department Manager,full_time,2020-03-19,,active
+807,3,Debra,Wang,female,Operations Manager,full_time,2020-12-24,,active
+808,11,Robert,Fowler,male,Sales Executive,part_time,2022-12-11,,active
+809,9,Tyler,Burton,female,Department Manager,full_time,2023-01-12,,active
+810,7,Keith,Frye,male,Marketing Specialist,part_time,2022-08-07,,active
+811,6,Timothy,Ballard,male,Quality Analyst,full_time,2021-07-10,,active
+812,5,Gail,Evans,male,Project Manager,full_time,2020-12-24,,active
+813,10,Charles,Brown,male,Data Engineer,full_time,2020-04-20,,active
+814,4,Scott,Washington,male,IT Support Specialist,part_time,2021-07-09,,active
+815,12,James,Lawson,female,Department Manager,full_time,2021-02-03,,active
+816,1,Larry,Higgins,male,Sales Executive,full_time,2021-09-22,,active
+817,4,Jessica,Valencia,male,Sales Executive,full_time,2020-11-09,,active
+818,11,Theresa,Anderson,female,Sales Executive,contract,2021-08-29,,active
+819,1,Mitchell,Hoffman,female,Product Manager,full_time,2020-11-23,,active
+820,6,Luis,Owens,male,HR Specialist,full_time,2021-10-30,,active
+821,4,Joseph,Wright,male,Accountant,full_time,2020-06-23,,active
+822,2,Colin,Roberts,male,Business Analyst,full_time,2022-02-11,,active
+823,4,Patrick,Gilbert,female,Accountant,full_time,2021-03-27,,active
+824,6,John,Grimes,male,Department Manager,full_time,2020-11-20,,active
+825,2,Erik,Murphy,other,Project Manager,full_time,2020-10-09,,active
+826,7,Becky,Edwards,male,Department Manager,contract,2022-06-21,,active
+827,3,Kathryn,Jimenez,female,Project Manager,full_time,2021-08-12,,active
+828,6,Xavier,Jimenez,male,Product Manager,contract,2021-09-05,,active
+829,5,Kyle,Johnson,female,Accountant,full_time,2021-12-05,,active
+830,5,Sierra,Wagner,female,Product Manager,full_time,2023-11-15,,active
+831,2,Tammy,Lewis,female,Business Analyst,full_time,2023-06-28,,active
+832,4,Michael,Williams,male,Business Analyst,contract,2022-09-11,,active
+833,1,Troy,Khan,female,Quality Analyst,full_time,2023-07-05,,active
+834,11,Destiny,Ruiz,female,Business Analyst,full_time,2023-12-31,,active
+835,8,Amanda,Boone,female,Sales Executive,full_time,2020-09-04,,active
+836,5,Ryan,Khan,female,Financial Analyst,full_time,2022-05-09,,active
+837,7,Jessica,Gallagher,female,Product Manager,full_time,2023-08-27,,active
+838,9,Michael,Morales,male,Accountant,full_time,2022-09-01,,active
+839,1,Ashley,Lee,other,IT Support Specialist,part_time,2022-08-17,,active
+840,12,Angela,Jones,male,Business Analyst,full_time,2020-11-21,,active
+841,4,William,Duran,female,Data Analyst,contract,2020-07-02,,active
+842,12,Joshua,Hays,female,Business Analyst,full_time,2023-10-31,,active
+843,11,Erin,Wilson,female,Business Analyst,full_time,2021-11-15,,active
+844,7,Theresa,Long,male,Data Analyst,contract,2021-05-06,,active
+845,10,Laura,Morgan,other,Product Manager,full_time,2020-08-02,,active
+846,2,Sheila,Fischer,female,HR Specialist,full_time,2020-05-27,,active
+847,4,James,Hicks,female,Department Manager,full_time,2023-05-09,,active
+848,3,Vincent,Williams,male,Data Engineer,contract,2020-09-24,,active
+849,7,Derrick,Cook,female,Business Analyst,full_time,2023-09-27,,active
+850,3,Thomas,Bryant,female,Financial Analyst,full_time,2022-08-13,,active
+851,4,Catherine,Robertson,male,Financial Analyst,full_time,2023-04-27,,active
+852,9,Mark,Austin,male,HR Specialist,full_time,2022-06-04,,active
+853,2,Francisco,Ewing,female,Data Engineer,part_time,2023-09-23,,active
+854,2,Jodi,Evans,female,Accountant,full_time,2023-03-01,,active
+855,6,Matthew,Clayton,female,Software Engineer,contract,2020-03-13,,active
+856,10,Amanda,Erickson,female,Software Engineer,full_time,2020-11-02,,active
+857,3,Kevin,Cabrera,female,Software Engineer,part_time,2021-11-13,,active
+858,8,Micheal,Nunez,male,Project Manager,full_time,2020-05-03,,active
+859,10,Tina,Silva,male,Accountant,part_time,2023-01-12,,active
+860,6,Laura,Swanson,male,Financial Analyst,full_time,2023-07-23,,active
+861,12,Hailey,Johnson,male,Project Manager,full_time,2023-01-29,,active
+862,5,Thomas,Coffey,female,Marketing Specialist,full_time,2021-04-21,,active
+863,7,Krista,Parsons,male,Sales Executive,full_time,2020-06-13,,active
+864,11,Becky,Griffith,female,IT Support Specialist,full_time,2020-07-25,,active
+865,10,Brandy,Jackson,male,Marketing Specialist,full_time,2021-11-16,,active
+866,2,Cristina,Harvey,female,Department Manager,full_time,2021-01-05,,active
+867,1,Maureen,Hernandez,male,Project Manager,full_time,2023-08-24,,active
+868,3,Erin,Johnson,female,Product Manager,full_time,2022-07-17,,active
+869,9,Stacy,Rodriguez,other,Business Analyst,full_time,2021-07-22,,active
+870,9,Andrew,Edwards,male,Product Manager,contract,2021-11-04,,active
+871,2,Edward,Vaughn,female,Data Analyst,full_time,2021-12-13,,active
+872,11,Robert,Hampton,female,Operations Manager,full_time,2023-02-17,,active
+873,3,Samantha,Salas,male,HR Specialist,full_time,2023-05-17,,active
+874,2,Jill,Brown,female,HR Specialist,full_time,2022-05-23,,active
+875,6,Devin,Clark,male,Data Engineer,full_time,2020-04-13,,active
+876,1,Mark,Bates,male,Sales Executive,contract,2020-09-22,,active
+877,10,Alicia,Edwards,female,Software Engineer,contract,2020-04-11,,active
+878,8,Glen,Barr,female,Marketing Specialist,full_time,2023-06-23,,active
+879,4,Matthew,Gomez,male,HR Specialist,full_time,2023-02-03,,active
+880,4,Kelsey,Le,female,Quality Analyst,full_time,2020-06-15,,active
+881,3,Dawn,Steele,male,Quality Analyst,contract,2023-09-20,,active
+882,5,Chelsea,Lee,female,Product Manager,contract,2022-03-09,,active
+883,12,John,Grant,male,Product Manager,full_time,2021-07-24,,active
+884,4,Jeffrey,Dudley,male,Marketing Specialist,full_time,2020-03-10,,active
+885,12,Kenneth,Roberts,male,Data Analyst,part_time,2023-10-03,,active
+886,4,Jared,Bush,female,Data Engineer,full_time,2023-11-02,,active
+887,8,Logan,Bailey,male,Data Analyst,full_time,2022-11-03,,active
+888,9,Sarah,Pope,female,HR Specialist,full_time,2023-10-01,,active
+889,6,Joshua,Martinez,female,Business Analyst,full_time,2020-01-07,,active
+890,10,Erica,James,male,Accountant,full_time,2020-08-21,,active
+891,4,Tina,Cardenas,male,Quality Analyst,full_time,2023-09-03,,active
+892,9,Stephanie,Ballard,female,Business Analyst,full_time,2021-10-25,,active
+893,9,Kelly,Roberts,female,Software Engineer,contract,2022-07-01,,active
+894,7,Jennifer,Reed,male,Software Engineer,full_time,2021-09-15,,active
+895,10,Scott,Scott,female,Project Manager,part_time,2022-01-09,,active
+896,1,Timothy,Harris,male,Marketing Specialist,full_time,2020-03-24,,active
+897,12,Amanda,Fitzpatrick,male,Accountant,full_time,2021-11-11,,active
+898,1,Heather,Taylor,female,Quality Analyst,contract,2023-04-23,,active
+899,3,Christina,Matthews,male,Business Analyst,full_time,2021-03-08,,active
+900,10,John,Santiago,male,Software Engineer,full_time,2022-05-24,,active
+901,1,Amanda,Little,male,Quality Analyst,full_time,2020-03-08,,active
+902,10,Brian,Gutierrez,other,Department Manager,full_time,2023-08-31,,active
+903,9,Jennifer,Garcia,female,Data Analyst,full_time,2020-03-20,,active
+904,1,Kelli,Smith,male,Business Analyst,full_time,2022-10-06,,active
+905,12,Andrea,Hickman,female,Business Analyst,contract,2021-03-10,,active
+906,6,Richard,Donovan,male,Financial Analyst,contract,2022-11-04,,active
+907,5,Natalie,Woods,male,Data Analyst,contract,2022-12-14,,active
+908,10,James,Maynard,female,HR Specialist,full_time,2022-01-11,,active
+909,1,Manuel,Brewer,male,Department Manager,contract,2020-02-08,,active
+910,2,Rebecca,Davis,male,Business Analyst,full_time,2022-11-28,,active
+911,1,Audrey,Nichols,female,Operations Manager,full_time,2022-06-06,,active
+912,10,Jennifer,Zuniga,female,Marketing Specialist,full_time,2022-10-19,,active
+913,2,Robin,Thompson,female,Project Manager,contract,2022-04-05,,active
+914,10,Nicole,Thompson,female,Product Manager,contract,2023-01-17,,active
+915,6,Samantha,Osborn,male,HR Specialist,full_time,2023-05-24,,active
+916,12,Randy,Simpson,male,Software Engineer,full_time,2020-04-01,,active
+917,10,Sharon,Hayden,female,Financial Analyst,full_time,2023-11-18,,active
+918,4,Sara,Mcdowell,male,Marketing Specialist,full_time,2020-08-01,,active
+919,4,Albert,Bradley,male,Project Manager,part_time,2020-04-19,,active
+920,4,Daniel,Bird,male,Financial Analyst,part_time,2023-04-01,,active
+921,9,Justin,Hays,male,Accountant,full_time,2023-12-04,,active
+922,3,Amy,Snyder,male,Sales Executive,full_time,2022-08-04,,active
+923,2,Sheena,Rosales,male,Data Analyst,contract,2021-06-19,,active
+924,3,Taylor,Lee,male,Accountant,full_time,2020-07-12,,active
+925,11,Daniel,Martin,female,Financial Analyst,full_time,2022-08-18,,active
+926,2,Stephen,Scott,female,Software Engineer,full_time,2023-09-04,,active
+927,10,Jacob,Doyle,female,Accountant,contract,2021-02-15,,active
+928,7,Krystal,Bradley,male,Project Manager,full_time,2021-11-21,,active
+929,1,Katherine,Thompson,female,Software Engineer,full_time,2022-09-12,,active
+930,4,Melissa,Prince,male,Project Manager,full_time,2020-05-28,,active
+931,9,Margaret,Robertson,male,Data Analyst,full_time,2020-08-19,,active
+932,1,Christopher,Caldwell,male,HR Specialist,part_time,2021-11-28,,active
+933,12,Jack,Taylor,male,Department Manager,full_time,2021-05-18,,active
+934,3,Marcus,Wright,female,Data Engineer,full_time,2023-11-03,,active
+935,10,Jose,Young,female,Sales Executive,full_time,2022-03-21,,active
+936,12,Karen,Finley,female,Software Engineer,full_time,2022-02-18,,active
+937,4,Kevin,Sharp,male,Business Analyst,full_time,2020-02-20,,active
+938,1,Alexander,Valdez,male,Data Engineer,full_time,2020-10-05,,active
+939,6,Heather,Brown,male,Data Engineer,full_time,2020-07-12,,active
+940,7,David,Parker,female,Operations Manager,contract,2022-11-18,,active
+941,10,Richard,Shaw,female,IT Support Specialist,full_time,2021-06-24,,active
+942,2,Paula,Padilla,male,Department Manager,full_time,2021-12-01,,active
+943,12,Larry,Wilson,female,Marketing Specialist,full_time,2023-06-25,,active
+944,3,Sabrina,Phillips,female,Data Analyst,full_time,2020-03-10,,active
+945,12,Christina,Robinson,female,Operations Manager,full_time,2020-06-18,,active
+946,6,Dennis,Hernandez,male,Accountant,full_time,2022-03-08,,active
+947,2,Julie,Obrien,male,Quality Analyst,full_time,2023-06-22,,active
+948,12,Robert,Dunn,female,Sales Executive,part_time,2021-03-30,,active
+949,8,Thomas,Medina,female,Product Manager,part_time,2022-03-14,,active
+950,11,Elizabeth,Robinson,male,Operations Manager,contract,2021-08-16,,active
+951,4,John,Fischer,male,Software Engineer,full_time,2021-12-06,,active
+952,3,Morgan,Miller,female,Marketing Specialist,contract,2020-12-20,,active
+953,4,Sean,Padilla,female,Business Analyst,part_time,2023-03-24,,active
+954,5,Christian,Elliott,male,Business Analyst,full_time,2021-05-11,,active
+955,9,Bryan,Kelley,female,Business Analyst,part_time,2021-10-21,,active
+956,4,William,Armstrong,male,Marketing Specialist,full_time,2022-05-11,,active
+957,1,Edward,Murphy,male,HR Specialist,full_time,2023-07-30,,active
+958,7,Abigail,Wilson,female,Project Manager,full_time,2021-12-24,,active
+959,9,Jamie,Aguilar,male,Business Analyst,full_time,2020-09-11,,active
+960,11,Christopher,Dixon,male,Project Manager,full_time,2021-05-20,,active
+961,9,Lindsey,Chavez,female,Marketing Specialist,full_time,2022-05-06,,active
+962,1,William,Bryant,male,Product Manager,contract,2020-07-16,,active
+963,2,Brian,Ford,female,Financial Analyst,full_time,2020-01-18,,active
+964,8,Lindsay,Cummings,male,Product Manager,contract,2021-09-11,,active
+965,4,Randy,Velasquez,female,Operations Manager,full_time,2020-02-18,,active
+966,7,Julie,Lane,female,HR Specialist,full_time,2023-09-09,,active
+967,12,Brandon,Cooper,male,Business Analyst,full_time,2023-10-03,,active
+968,5,Bryce,Mcknight,other,Financial Analyst,full_time,2021-01-27,,active
+969,9,Sarah,Jones,female,IT Support Specialist,full_time,2020-12-27,,active
+970,1,Sarah,Johnson,female,Financial Analyst,full_time,2020-04-19,,active
+971,11,Robert,Mack,female,Operations Manager,contract,2022-02-09,,active
+972,10,Katie,Good,female,IT Support Specialist,full_time,2023-08-18,,active
+973,7,Debbie,Fisher,male,Quality Analyst,full_time,2023-07-03,,active
+974,7,Victoria,Reyes,male,Operations Manager,full_time,2022-08-20,,active
+975,3,Molly,Knox,female,Data Analyst,full_time,2022-06-20,,active
+976,1,Nicholas,Vega,female,IT Support Specialist,full_time,2023-02-23,,active
+977,8,Dorothy,Ryan,male,Marketing Specialist,full_time,2021-02-03,,active
+978,9,Desiree,Bailey,female,Software Engineer,contract,2020-08-13,,active
+979,10,Gregory,Medina,female,Business Analyst,contract,2021-09-17,,active
+980,6,Allison,Luna,male,HR Specialist,full_time,2022-03-25,,active
+981,4,Jeffrey,Smith,male,Sales Executive,full_time,2023-12-17,,active
+982,4,Andrew,Evans,male,HR Specialist,full_time,2020-01-11,,active
+983,5,Emily,Stephens,female,Business Analyst,full_time,2023-07-12,,active
+984,9,Amanda,Morrow,male,Quality Analyst,part_time,2021-05-06,,active
+985,9,John,Reed,female,Data Engineer,full_time,2020-02-24,,active
+986,2,Joshua,Pineda,female,Department Manager,contract,2020-01-02,,active
+987,11,Jessica,Rodriguez,male,Software Engineer,full_time,2020-10-17,,active
+988,6,Lisa,Barnes,male,Quality Analyst,full_time,2023-03-02,,active
+989,10,Katie,Stephenson,female,Software Engineer,full_time,2022-12-03,,active
+990,6,Alexis,Harris,other,Accountant,full_time,2022-06-24,,active
+991,6,Craig,Johnson,female,Operations Manager,full_time,2022-01-05,,active
+992,9,Carla,Warner,female,Sales Executive,contract,2021-08-21,,active
+993,12,Brandon,Yang,female,Accountant,full_time,2020-09-09,,active
+994,1,Richard,Young,female,IT Support Specialist,full_time,2021-10-07,,active
+995,9,Jeff,Shields,female,Accountant,full_time,2020-10-17,,active
+996,8,Brian,Gordon,female,Operations Manager,full_time,2022-12-26,,active
+997,11,Keith,Cabrera,female,Marketing Specialist,part_time,2023-10-29,,active
+998,3,Jessica,Flores,female,Financial Analyst,full_time,2020-07-07,,active
+999,11,Carla,Chambers,male,Department Manager,full_time,2021-08-31,,active
+1000,8,Malik,Turner,female,Data Engineer,full_time,2022-04-13,,active
+1001,6,Douglas,Keller,female,Data Engineer,full_time,2022-12-21,,active
+1002,7,Jeffrey,Turner,female,Department Manager,contract,2022-09-22,,active
+1003,12,Bruce,Fry,female,Product Manager,full_time,2020-12-23,,active
+1004,11,Nichole,Buck,female,Business Analyst,part_time,2023-01-08,,active
+1005,7,Connie,Simmons,female,IT Support Specialist,full_time,2022-02-10,,active
+1006,10,Tyler,Compton,male,Operations Manager,full_time,2020-06-09,,active
+1007,2,Shelly,Powers,female,Department Manager,full_time,2023-09-24,,active
+1008,12,Kristi,Flores,male,Data Analyst,full_time,2021-12-08,,active
+1009,9,Robert,Hernandez,female,Data Engineer,full_time,2022-07-06,,active
+1010,10,Nicholas,Webster,male,Business Analyst,contract,2020-11-29,,active
+1011,7,Thomas,Atkinson,female,Sales Executive,full_time,2022-12-06,,active
+1012,8,Kevin,Zimmerman,female,Operations Manager,contract,2020-11-25,,active
+1013,2,Linda,Melendez,female,Sales Executive,full_time,2020-08-23,,active
+1014,4,Anna,Faulkner,female,Marketing Specialist,full_time,2023-06-15,,active
+1015,10,Angela,Anderson,female,Project Manager,full_time,2020-02-27,,active
+1016,6,John,Harris,female,Operations Manager,full_time,2023-09-14,,active
+1017,11,Deborah,Nielsen,male,Accountant,part_time,2020-04-20,,active
+1018,10,Melanie,Davis,female,IT Support Specialist,part_time,2023-11-23,,active
+1019,4,Jenny,Lee,female,Department Manager,full_time,2020-11-23,,active
+1020,11,Joseph,Nunez,male,Sales Executive,full_time,2020-07-24,,active
+1021,10,Carrie,Russo,male,Financial Analyst,full_time,2020-07-24,,active
+1022,1,Jacob,Gill,female,Quality Analyst,full_time,2022-12-24,,active
+1023,9,Jennifer,Hansen,female,Product Manager,full_time,2022-05-11,,active
+1024,2,Timothy,Booth,female,Operations Manager,full_time,2023-03-15,,active
+1025,10,Mason,Krueger,male,HR Specialist,full_time,2021-10-12,,active
+1026,4,Alexis,Giles,other,Data Analyst,contract,2023-03-23,,active
+1027,11,Suzanne,Wilson,female,HR Specialist,full_time,2022-12-20,,active
+1028,4,Yvonne,Mendoza,female,Software Engineer,full_time,2021-10-02,,active
+1029,12,John,Munoz,male,Operations Manager,full_time,2021-10-05,,active
+1030,8,James,Herman,male,Business Analyst,full_time,2020-07-28,,active
+1031,4,Andrea,Rowe,female,Data Analyst,full_time,2021-08-07,,active
+1032,7,Oscar,Ferguson,male,Financial Analyst,full_time,2023-07-24,,active
+1033,4,Michael,Green,other,Operations Manager,full_time,2023-05-13,,active
+1034,9,William,Crawford,female,Sales Executive,full_time,2022-06-27,,active
+1035,7,Corey,Zavala,female,HR Specialist,full_time,2021-05-13,,active
+1036,2,Terrance,Franco,male,Business Analyst,contract,2022-09-09,,active
+1037,8,Robin,Wood,male,Operations Manager,full_time,2022-01-25,,active
+1038,7,Robert,Hart,male,IT Support Specialist,part_time,2022-05-10,,active
+1039,7,Jeffrey,Thomas,male,Financial Analyst,part_time,2022-01-07,,active
+1040,8,Jose,Donovan,male,Business Analyst,part_time,2020-02-14,,active
+1041,5,Beth,Butler,male,Accountant,contract,2021-02-10,,active
+1042,10,Elijah,Rivera,male,Accountant,full_time,2020-12-26,,active
+1043,3,Noah,Whitaker,male,Product Manager,full_time,2022-02-28,,active
+1044,11,Victor,Pena,female,Sales Executive,full_time,2020-05-01,,active
+1045,3,Gail,Scott,female,Operations Manager,full_time,2020-11-18,,active
+1046,5,Lorraine,Levy,male,HR Specialist,full_time,2023-07-24,,active
+1047,2,Darlene,Henry,male,Software Engineer,full_time,2021-05-03,,active
+1048,11,Gary,Norton,male,Data Engineer,full_time,2022-04-21,,active
+1049,10,Gary,Cortez,female,Marketing Specialist,full_time,2023-09-12,,active
+1050,4,Tracy,Stark,male,Accountant,full_time,2021-04-15,,active
+1051,3,Amber,May,male,Financial Analyst,full_time,2020-01-02,,active
+1052,10,Brian,Johnson,male,Software Engineer,contract,2021-12-12,,active
+1053,8,Melanie,Landry,male,Financial Analyst,full_time,2022-06-04,,active
+1054,8,Elizabeth,Duran,female,Software Engineer,part_time,2020-02-26,,active
+1055,6,Robert,Kirby,male,Project Manager,full_time,2023-12-18,,active
+1056,1,Jesse,Mann,female,Sales Executive,full_time,2020-03-10,,active
+1057,7,Albert,Wagner,female,Project Manager,full_time,2021-09-08,,active
+1058,8,Nathaniel,Williamson,female,Accountant,full_time,2020-03-29,,active
+1059,9,Elizabeth,Jensen,female,Business Analyst,contract,2023-07-12,,active
+1060,7,Timothy,Freeman,female,Quality Analyst,part_time,2023-01-12,,active
+1061,9,Adam,Arnold,female,IT Support Specialist,full_time,2021-07-11,,active
+1062,2,Alexander,Moreno,female,Data Engineer,contract,2023-09-27,,active
+1063,6,Joshua,Madden,female,Quality Analyst,contract,2020-08-05,,active
+1064,8,Andre,Li,female,HR Specialist,part_time,2023-03-13,,active
+1065,12,Emily,Drake,female,Sales Executive,full_time,2022-03-06,,active
+1066,11,Renee,Rodriguez,other,Business Analyst,full_time,2022-04-17,,active
+1067,9,Cole,Hernandez,female,Quality Analyst,full_time,2021-11-24,,active
+1068,6,James,Fox,female,Business Analyst,full_time,2021-10-06,,active
+1069,2,Lisa,Adams,female,HR Specialist,contract,2020-01-22,,active
+1070,10,Randy,Watson,male,Accountant,full_time,2020-12-31,,active
+1071,7,Richard,Cunningham,male,Business Analyst,full_time,2022-12-23,,active
+1072,5,Veronica,Perez,male,Marketing Specialist,full_time,2023-01-02,,active
+1073,12,Gabriella,Abbott,male,Business Analyst,full_time,2020-01-19,,active
+1074,5,Desiree,Garrison,male,Software Engineer,full_time,2023-12-14,,active
+1075,10,Katherine,Davis,female,HR Specialist,full_time,2021-09-13,,active
+1076,4,Nicholas,Tran,female,Data Engineer,contract,2021-05-07,,active
+1077,9,Brian,Smith,female,Operations Manager,full_time,2021-08-08,,active
+1078,6,George,Porter,male,Financial Analyst,part_time,2023-03-03,,active
+1079,12,Ryan,Mueller,male,Operations Manager,contract,2020-06-01,,active
+1080,6,Ariel,Hodge,female,HR Specialist,contract,2023-05-06,,active
+1081,12,Cody,Rice,male,Product Manager,full_time,2020-10-11,,active
+1082,1,Brad,Lewis,male,HR Specialist,full_time,2021-05-24,,active
+1083,2,Miranda,Clay,female,Software Engineer,full_time,2023-04-22,,active
+1084,6,Thomas,Williams,male,Quality Analyst,full_time,2022-08-12,,active
+1085,1,Charles,Frost,male,Software Engineer,full_time,2020-07-11,,active
+1086,4,Rachel,Elliott,male,Data Analyst,full_time,2021-04-01,,active
+1087,8,Antonio,Mcfarland,female,HR Specialist,full_time,2023-02-25,,active
+1088,11,Leonard,Ali,female,Business Analyst,full_time,2023-03-12,,active
+1089,6,Brenda,Goodwin,male,Department Manager,full_time,2022-11-17,,active
+1090,2,Jennifer,Sanders,female,Financial Analyst,part_time,2021-09-17,,active
+1091,8,Chase,Martin,female,Project Manager,full_time,2021-09-01,,active
+1092,5,John,Davenport,male,Project Manager,full_time,2020-02-15,,active
+1093,12,Paul,Mosley,female,Data Engineer,full_time,2023-03-19,,active
+1094,10,Martin,Campos,male,Sales Executive,full_time,2021-11-26,,active
+1095,6,Donald,Hinton,female,Department Manager,part_time,2020-04-25,,active
+1096,6,Jennifer,Mason,female,Accountant,full_time,2020-02-28,,active
+1097,8,Terri,Brown,female,Data Analyst,full_time,2022-01-21,,active
+1098,5,Samuel,Roberson,female,Financial Analyst,full_time,2023-11-02,,active
+1099,4,Matthew,Mack,male,Operations Manager,full_time,2020-04-17,,active
+1100,11,Stephanie,Sanders,female,Marketing Specialist,full_time,2021-02-09,,active
+1101,10,Kim,Johnson,male,Financial Analyst,full_time,2021-07-07,,active
+1102,1,Joshua,Riddle,male,Operations Manager,full_time,2022-10-28,,active
+1103,5,Tracy,Kelly,female,Project Manager,full_time,2020-01-12,,active
+1104,1,Shelley,Reynolds,female,HR Specialist,full_time,2021-04-18,,active
+1105,5,Erin,Guerrero,male,Business Analyst,full_time,2020-07-23,,active
+1106,7,Christopher,Montgomery,male,Department Manager,full_time,2020-06-11,,active
+1107,12,Lauren,Marquez,male,IT Support Specialist,full_time,2020-08-15,,active
+1108,7,Christopher,Moore,female,Product Manager,full_time,2021-09-03,,active
+1109,12,Jennifer,Walters,male,Project Manager,part_time,2021-02-19,,active
+1110,10,Jodi,Stewart,male,Product Manager,full_time,2023-12-12,,active
+1111,8,Daniel,Smith,female,Financial Analyst,contract,2023-05-16,,active
+1112,12,Kyle,Ward,male,Data Engineer,full_time,2022-02-03,,active
+1113,2,Joseph,Anderson,male,Sales Executive,part_time,2023-06-27,,active
+1114,10,Jacob,Cole,female,Financial Analyst,full_time,2020-07-28,,active
+1115,9,Angela,Russell,female,Sales Executive,full_time,2022-01-08,,active
+1116,9,Anthony,Gomez,female,IT Support Specialist,full_time,2023-07-11,,active
+1117,11,Christopher,George,male,Project Manager,full_time,2023-04-03,,active
+1118,5,Mark,Cruz,female,Operations Manager,full_time,2021-08-01,,active
+1119,6,Kelly,Hughes,male,IT Support Specialist,full_time,2023-02-03,,active
+1120,4,Christopher,Santana,male,Product Manager,full_time,2023-06-20,,active
+1121,7,Rebecca,Spence,female,Software Engineer,contract,2020-12-29,,active
+1122,8,Ashley,Jackson,female,Operations Manager,full_time,2020-07-21,,active
+1123,1,Oscar,Taylor,female,Software Engineer,full_time,2022-10-24,,active
+1124,4,Kevin,Snyder,female,Data Engineer,full_time,2021-01-20,,active
+1125,1,Bryan,Hamilton,male,IT Support Specialist,full_time,2021-06-09,,active
+1126,10,Robert,Washington,female,Business Analyst,full_time,2020-10-05,,active
+1127,2,Chase,King,female,IT Support Specialist,full_time,2022-12-22,,active
+1128,5,John,Weber,female,Department Manager,full_time,2021-03-07,,active
+1129,1,Brittney,Gonzalez,female,HR Specialist,contract,2020-06-12,,active
+1130,9,Daniel,Torres,male,Software Engineer,full_time,2023-12-16,,active
+1131,2,Stacy,Cook,female,Department Manager,full_time,2022-02-11,,active
+1132,5,Christine,Brock,female,Software Engineer,full_time,2021-02-04,,active
+1133,6,Mark,Cook,male,Data Engineer,full_time,2020-10-02,,active
+1134,12,Lisa,Villarreal,male,Operations Manager,full_time,2023-10-25,,active
+1135,3,Terri,Taylor,male,Data Engineer,full_time,2022-07-03,,active
+1136,12,Malik,Valentine,male,Data Engineer,full_time,2020-07-22,,active
+1137,7,James,Edwards,male,Data Analyst,full_time,2020-03-17,,active
+1138,6,Tamara,Novak,male,HR Specialist,contract,2021-06-27,,active
+1139,12,Kelly,Neal,other,Project Manager,full_time,2021-11-19,,active
+1140,11,Travis,Johnston,male,Accountant,full_time,2021-09-10,,active
+1141,2,John,Bennett,male,Financial Analyst,full_time,2022-09-03,,active
+1142,8,Lisa,Long,male,Financial Analyst,contract,2021-05-11,,active
+1143,3,Daniel,Elliott,female,Project Manager,full_time,2021-08-26,,active
+1144,10,Brittany,Gardner,male,Business Analyst,full_time,2020-09-26,,active
+1145,4,Erin,Pierce,male,Business Analyst,full_time,2021-02-22,,active
+1146,6,Stephanie,Murray,female,Project Manager,full_time,2023-09-20,,active
+1147,6,Jeanette,Gonzales,male,Accountant,full_time,2023-04-01,,active
+1148,12,Kelly,Schwartz,male,Business Analyst,contract,2022-11-19,,active
+1149,10,Lori,Flynn,female,Sales Executive,full_time,2022-12-06,,active
+1150,8,Robert,Porter,female,Operations Manager,full_time,2022-08-10,,active
+1151,5,Cynthia,Allen,female,HR Specialist,full_time,2020-09-20,,active
+1152,1,Donna,Espinoza,male,Marketing Specialist,part_time,2022-03-08,,active
+1153,5,Kristina,Jones,female,Product Manager,part_time,2022-02-17,,active
+1154,9,Vicki,Mendoza,female,Business Analyst,full_time,2021-10-08,,active
+1155,4,Richard,Hunter,male,Marketing Specialist,full_time,2022-02-03,,active
+1156,1,Samantha,Holt,female,Financial Analyst,full_time,2021-01-22,,active
+1157,7,Amy,Gibbs,male,Data Engineer,part_time,2020-09-18,,active
+1158,3,Michael,Woodard,female,Accountant,full_time,2023-04-24,,active
+1159,10,Amanda,Little,other,Quality Analyst,full_time,2021-09-12,,active
+1160,6,Christopher,Mack,male,Project Manager,part_time,2022-10-25,,active
+1161,4,Diane,Kelly,female,IT Support Specialist,full_time,2022-08-17,,active
+1162,10,Deborah,Williams,female,Marketing Specialist,full_time,2023-08-22,,active
+1163,3,Tonya,Byrd,male,IT Support Specialist,full_time,2023-12-31,,active
+1164,6,Reginald,Goodwin,male,Project Manager,full_time,2021-08-17,,active
+1165,5,Tammy,Jordan,male,Accountant,full_time,2020-09-01,,active
+1166,6,Alex,Green,female,Project Manager,full_time,2022-12-01,,active
+1167,8,William,Stone,male,Financial Analyst,full_time,2020-02-02,,active
+1168,9,Beverly,Johnston,female,Quality Analyst,full_time,2020-09-17,,active
+1169,3,Sean,Myers,male,HR Specialist,full_time,2020-08-09,,active
+1170,5,Kelsey,Chapman,female,Financial Analyst,full_time,2022-05-13,,active
+1171,8,Vincent,Cooper,female,Operations Manager,contract,2022-05-10,,active
+1172,9,Angel,Garcia,female,Software Engineer,full_time,2021-03-22,,active
+1173,11,Robert,Nixon,female,Accountant,part_time,2022-05-11,,active
+1174,11,Darren,Shepard,female,Quality Analyst,part_time,2021-04-14,,active
+1175,4,Donald,Collins,female,Marketing Specialist,full_time,2021-04-09,,active
+1176,7,Stanley,Clark,female,Operations Manager,part_time,2023-06-18,,active
+1177,11,Timothy,Alvarez,male,Sales Executive,full_time,2022-05-20,,active
+1178,1,Samuel,Horton,male,Operations Manager,part_time,2023-12-26,,active
+1179,11,Luis,Evans,female,Quality Analyst,full_time,2022-01-24,,active
+1180,2,Lisa,Wilson,female,Operations Manager,full_time,2022-07-04,,active
+1181,7,Melinda,Wong,female,Quality Analyst,part_time,2020-07-01,,active
+1182,8,Erica,Martin,female,Marketing Specialist,full_time,2022-11-02,,active
+1183,5,Tonya,Sanchez,male,Sales Executive,full_time,2020-03-17,,active
+1184,2,Greg,Moore,male,Financial Analyst,full_time,2021-01-07,,active
+1185,3,Anita,Mullen,female,Accountant,full_time,2023-12-11,,active
+1186,9,Jesse,Sullivan,male,Project Manager,contract,2021-10-01,,active
+1187,1,Jack,Davidson,male,HR Specialist,full_time,2020-02-23,,active
+1188,8,Ryan,Johnson,female,Accountant,full_time,2020-10-29,,active
+1189,8,Christina,Gonzalez,male,Financial Analyst,full_time,2020-08-27,,active
+1190,5,Brittany,Price,male,Project Manager,contract,2020-01-29,,active
+1191,9,Janet,Harris,other,HR Specialist,part_time,2020-10-19,,active
+1192,2,Karen,Stokes,female,Project Manager,contract,2021-03-07,,active
+1193,8,Bryan,Garcia,female,Business Analyst,full_time,2023-09-26,,active
+1194,11,Monica,Lopez,female,Financial Analyst,contract,2022-11-26,,active
+1195,10,Mark,Ellis,male,Product Manager,full_time,2023-11-17,,active
+1196,12,Jose,Huffman,male,Operations Manager,full_time,2020-07-14,,active
+1197,7,Allison,Fowler,female,Product Manager,full_time,2023-12-24,,active
+1198,12,Candice,Carr,female,Software Engineer,full_time,2021-02-12,,active
+1199,2,Brenda,Bailey,male,Software Engineer,full_time,2023-07-31,,active
+1200,2,Megan,Williamson,female,Data Engineer,part_time,2023-03-23,,active
+1201,3,Lisa,Mccarthy,male,Project Manager,full_time,2020-12-03,,active
+1202,10,Kenneth,Mendez,male,Financial Analyst,full_time,2021-10-17,,active
+1203,2,Christopher,Anderson,female,Software Engineer,full_time,2021-01-15,,active
+1204,5,David,Torres,other,Software Engineer,full_time,2020-09-28,,active
+1205,3,Isaac,Steele,male,Quality Analyst,full_time,2021-11-15,,active
+1206,10,William,Barnes,female,HR Specialist,full_time,2021-05-03,,active
+1207,3,Devin,Reyes,female,Sales Executive,contract,2023-07-21,,active
+1208,9,Jacob,Reid,female,Data Analyst,part_time,2021-01-08,,active
+1209,1,Heather,Brewer,male,Operations Manager,contract,2022-10-30,,active
+1210,6,Zoe,Peters,female,Project Manager,part_time,2021-07-15,,active
+1211,10,Tracy,Taylor,male,Sales Executive,full_time,2023-12-05,,active
+1212,6,Leonard,Hayes,female,HR Specialist,full_time,2022-01-13,,active
+1213,3,Brian,Howard,female,Accountant,full_time,2023-11-27,,active
+1214,2,Albert,Taylor,female,Business Analyst,part_time,2021-05-12,,active
+1215,1,Lisa,Maynard,male,Project Manager,contract,2022-09-14,,active
+1216,12,William,Simpson,female,Accountant,contract,2021-11-10,,active
+1217,4,Gail,Perry,female,Product Manager,full_time,2021-09-27,,active
+1218,4,Mary,Burns,female,Sales Executive,part_time,2022-09-29,,active
+1219,10,Christopher,Johnson,other,Operations Manager,part_time,2020-02-09,,active
+1220,9,Kathleen,Carter,male,IT Support Specialist,full_time,2021-11-30,,active
+1221,5,Joshua,Medina,female,Product Manager,full_time,2022-01-12,,active
+1222,12,Gary,Ellis,male,Data Analyst,full_time,2021-02-26,,active
+1223,2,Julia,Cannon,female,Department Manager,contract,2023-02-15,,active
+1224,12,Andrea,Wilson,other,HR Specialist,full_time,2020-08-16,,active
+1225,2,Danny,Hampton,male,Business Analyst,full_time,2020-10-14,,active
+1226,7,Madeline,Richardson,male,IT Support Specialist,full_time,2020-04-19,,active
+1227,8,Lynn,Williams,female,Accountant,full_time,2020-09-11,,active
+1228,4,Jennifer,Payne,other,Financial Analyst,full_time,2022-10-02,,active
+1229,1,Veronica,Garcia,male,Marketing Specialist,full_time,2022-11-28,,active
+1230,10,Maria,Potter,female,Department Manager,full_time,2022-03-19,,active
+1231,10,Kenneth,Kidd,male,Quality Analyst,full_time,2023-07-08,,active
+1232,6,Shannon,Bailey,female,Data Engineer,part_time,2023-04-12,,active
+1233,11,Lisa,Gonzales,male,Project Manager,full_time,2020-01-30,,active
+1234,1,Victoria,Rowe,male,Data Engineer,full_time,2023-04-19,,active
+1235,7,Joel,Cochran,male,Data Analyst,part_time,2023-07-24,,active
+1236,3,Brianna,Bell,male,Product Manager,contract,2022-12-19,,active
+1237,1,Jennifer,Chen,male,Data Analyst,full_time,2021-04-17,,active
+1238,4,Gabriel,Taylor,male,Data Analyst,full_time,2023-05-12,,active
+1239,10,Jamie,Clark,male,Data Analyst,full_time,2022-05-01,,active
+1240,2,Brian,Bell,female,HR Specialist,contract,2020-07-01,,active
+1241,10,Juan,Ryan,female,Financial Analyst,part_time,2023-12-20,,active
+1242,7,Mario,Padilla,male,Business Analyst,full_time,2022-01-29,,active
+1243,1,Keith,Adams,female,HR Specialist,contract,2022-05-06,,active
+1244,7,Michele,Duke,female,Accountant,full_time,2022-10-07,,active
+1245,3,Erin,Davis,female,Product Manager,contract,2022-11-03,,active
+1246,12,Sydney,Floyd,male,Quality Analyst,full_time,2022-08-21,,active
+1247,8,Samantha,Riddle,male,Financial Analyst,full_time,2023-02-14,,active
+1248,11,Michelle,Martinez,female,Software Engineer,full_time,2021-09-23,,active
+1249,8,Michelle,Wright,male,Sales Executive,full_time,2023-10-05,,active
+1250,9,Jennifer,Poole,male,Product Manager,full_time,2022-11-23,,active
+1251,4,Kathleen,Lowe,male,HR Specialist,part_time,2023-02-08,,active
+1252,7,Tracy,Ray,male,Product Manager,full_time,2021-11-20,,active
+1253,9,Joseph,Perry,female,Project Manager,part_time,2023-04-18,,active
+1254,4,Shannon,Schultz,female,Operations Manager,full_time,2020-10-20,,active
+1255,6,Nicole,Davis,male,Sales Executive,full_time,2022-03-10,,active
+1256,11,Zachary,Ramirez,female,Quality Analyst,full_time,2023-01-10,,active
+1257,1,Sharon,Wood,male,Quality Analyst,full_time,2022-01-14,,active
+1258,7,Stephanie,Murphy,male,Product Manager,contract,2021-11-15,,active
+1259,2,Aaron,Schroeder,male,Data Engineer,full_time,2023-01-09,,active
+1260,3,Jessica,Simon,male,Business Analyst,part_time,2020-03-17,,active
+1261,7,Stephen,Beck,male,Accountant,full_time,2023-10-27,,active
+1262,4,Michael,Brown,male,Accountant,full_time,2020-01-04,,active
+1263,3,Amanda,Robinson,female,HR Specialist,full_time,2020-12-16,,active
+1264,7,Russell,Lewis,male,Business Analyst,full_time,2021-07-08,,active
+1265,4,Joseph,Clayton,female,IT Support Specialist,full_time,2023-11-05,,active
+1266,9,Matthew,Lane,female,Project Manager,part_time,2023-04-29,,active
+1267,3,Ashlee,Washington,male,Marketing Specialist,full_time,2021-07-14,,active
+1268,4,Matthew,Fleming,female,Accountant,contract,2021-03-16,,active
+1269,2,Brandon,Garcia,male,Financial Analyst,full_time,2022-03-31,,active
+1270,4,Kristen,Stevens,male,Project Manager,part_time,2021-07-11,,active
+1271,12,David,Mathews,female,Product Manager,full_time,2022-04-12,,active
+1272,3,Scott,Smith,male,Marketing Specialist,full_time,2022-08-22,,active
+1273,1,Susan,Harris,female,Financial Analyst,full_time,2021-03-26,,active
+1274,5,Haley,Anderson,other,Accountant,full_time,2021-09-06,,active
+1275,2,Debra,Moore,male,Marketing Specialist,contract,2023-06-17,,active
+1276,11,Sarah,Hill,female,HR Specialist,full_time,2022-08-20,,active
+1277,8,Diamond,Wright,male,Department Manager,full_time,2020-01-29,,active
+1278,5,Nathan,Mckee,male,Project Manager,part_time,2021-12-25,,active
+1279,12,Gabriel,Sanders,male,Product Manager,part_time,2021-09-11,,active
+1280,9,Kevin,Lyons,female,HR Specialist,full_time,2022-07-18,,active
+1281,10,Jim,Rios,male,Quality Analyst,full_time,2021-04-23,,active
+1282,12,Jane,Smith,female,Operations Manager,contract,2021-02-25,,active
+1283,2,Thomas,Anderson,male,Data Analyst,full_time,2022-12-25,,active
+1284,1,Jeremy,Frazier,female,Operations Manager,part_time,2021-06-06,,active
+1285,1,Albert,Dominguez,male,Quality Analyst,full_time,2021-10-13,,active
+1286,1,Lisa,Mcneil,male,Software Engineer,full_time,2022-06-22,,active
+1287,3,Robert,Anderson,female,Software Engineer,full_time,2023-06-10,,active
+1288,10,Chad,Reyes,female,Operations Manager,full_time,2021-04-14,,active
+1289,2,Jessica,Garcia,male,Data Engineer,full_time,2022-05-13,,active
+1290,8,Lawrence,Ibarra,male,Quality Analyst,full_time,2021-09-22,,active
+1291,5,Derrick,Ayala,female,Product Manager,full_time,2022-03-04,,active
+1292,1,Karen,Anderson,female,Project Manager,full_time,2023-05-27,,active
+1293,3,Victoria,Thomas,female,Financial Analyst,full_time,2023-05-12,,active
+1294,8,Alyssa,Smith,female,Data Engineer,full_time,2023-01-30,,active
+1295,2,Debra,Alexander,female,Sales Executive,full_time,2020-06-16,,active
+1296,2,Jennifer,Fuller,male,Marketing Specialist,full_time,2023-06-18,,active
+1297,12,Edward,Jenkins,female,Business Analyst,full_time,2021-08-27,,active
+1298,9,Glenda,Heath,male,Department Manager,full_time,2021-06-03,,active
+1299,4,Christopher,Garcia,male,Operations Manager,full_time,2021-11-05,,active
+1300,6,Karen,Lawrence,male,Financial Analyst,full_time,2022-09-25,,active
+1301,10,Patrick,Richmond,female,Marketing Specialist,full_time,2023-06-12,,active
+1302,8,Leonard,Taylor,male,Department Manager,full_time,2020-02-05,,active
+1303,10,Joshua,Miller,male,Project Manager,part_time,2023-07-04,,active
+1304,3,Angela,Greene,female,Data Analyst,full_time,2022-08-23,,active
+1305,4,Cathy,Maxwell,female,IT Support Specialist,full_time,2022-01-02,,active
+1306,6,Hannah,Abbott,male,IT Support Specialist,part_time,2020-08-25,,active
+1307,1,Dominique,Turner,female,Project Manager,full_time,2023-09-01,,active
+1308,8,April,Hicks,female,Quality Analyst,contract,2020-04-20,,active
+1309,9,Julie,Phillips,female,Software Engineer,contract,2022-09-12,,active
+1310,1,Brian,Hurst,female,Data Engineer,full_time,2022-01-08,,active
+1311,6,Stephanie,Simpson,female,Data Analyst,full_time,2023-06-27,,active
+1312,2,Daniel,Porter,male,Department Manager,full_time,2020-10-23,,active
+1313,4,Brittney,Rice,male,Sales Executive,contract,2023-08-30,,active
+1314,8,Tiffany,Hatfield,female,Department Manager,full_time,2022-06-29,,active
+1315,4,Sarah,Anderson,female,Product Manager,full_time,2022-12-25,,active
+1316,2,Michelle,Carroll,female,Department Manager,full_time,2020-11-14,,active
+1317,9,Michael,Vega,male,IT Support Specialist,full_time,2020-04-17,,active
+1318,7,Kathryn,Best,female,Business Analyst,full_time,2021-04-17,,active
+1319,7,Kaylee,Smith,male,Data Engineer,full_time,2022-07-29,,active
+1320,12,Carlos,Baker,male,Product Manager,full_time,2023-10-03,,active
+1321,11,Bill,Brown,male,Operations Manager,full_time,2021-02-09,,active
+1322,5,Kristina,Hunter,male,Accountant,full_time,2020-10-12,,active
+1323,4,Courtney,Mason,female,Department Manager,full_time,2022-02-18,,active
+1324,1,Robert,Miles,male,Financial Analyst,full_time,2020-03-18,,active
+1325,3,Christopher,Herrera,male,Data Analyst,full_time,2022-03-10,,active
+1326,5,Christina,Ramirez,other,Accountant,contract,2021-11-23,,active
+1327,3,Kyle,Dixon,male,IT Support Specialist,part_time,2020-10-07,,active
+1328,7,James,Morton,male,IT Support Specialist,full_time,2021-11-08,,active
+1329,6,Amanda,Myers,female,Sales Executive,full_time,2022-08-27,,active
+1330,12,Cynthia,Davenport,male,Project Manager,full_time,2023-07-12,,active
+1331,11,Erin,Jones,male,Business Analyst,full_time,2023-04-15,,active
+1332,2,Holly,Blair,female,Sales Executive,full_time,2020-05-01,,active
+1333,11,Meghan,Brown,male,Financial Analyst,full_time,2021-07-26,,active
+1334,12,Christopher,Hamilton,male,Data Analyst,full_time,2020-08-18,,active
+1335,2,Shawn,Lynch,male,Sales Executive,full_time,2022-09-17,,active
+1336,10,Kyle,Harmon,female,Product Manager,full_time,2020-07-12,,active
+1337,10,Joy,Wilson,female,Quality Analyst,full_time,2021-05-14,,active
+1338,1,Jean,Miles,male,Accountant,contract,2023-12-27,,active
+1339,9,Frank,Benton,male,Financial Analyst,full_time,2023-02-04,,active
+1340,10,Alexandra,Logan,male,IT Support Specialist,full_time,2020-12-23,,active
+1341,5,Jennifer,Jackson,male,HR Specialist,part_time,2021-09-04,,active
+1342,6,David,Norman,male,Department Manager,full_time,2022-02-05,,active
+1343,5,Joseph,Tanner,male,IT Support Specialist,full_time,2023-07-07,,active
+1344,7,Kelsey,Johnson,male,Sales Executive,full_time,2021-03-09,,active
+1345,10,Lindsay,Nelson,male,HR Specialist,contract,2021-11-18,,active
+1346,6,Caleb,Joseph,male,Project Manager,full_time,2022-06-12,,active
+1347,8,Barbara,Jones,female,Marketing Specialist,full_time,2021-09-07,,active
+1348,3,Spencer,Ward,male,Project Manager,full_time,2020-08-05,,active
+1349,1,Victor,Bradley,male,Financial Analyst,full_time,2023-02-03,,active
+1350,1,Michael,Scott,male,Data Engineer,full_time,2023-03-21,,active
+1351,11,Dakota,Berry,male,Data Engineer,contract,2021-08-11,,active
+1352,5,Jennifer,Perez,female,Quality Analyst,full_time,2020-12-11,,active
+1353,2,William,Williams,female,Project Manager,full_time,2021-05-22,,active
+1354,6,Michelle,Sanchez,male,Quality Analyst,full_time,2020-11-01,,active
+1355,1,Thomas,Reyes,male,Project Manager,contract,2020-11-25,,active
+1356,12,Edward,Velazquez,male,Software Engineer,full_time,2022-06-20,,active
+1357,5,Meredith,Tran,female,IT Support Specialist,full_time,2020-02-12,,active
+1358,6,Robin,Yang,other,Sales Executive,full_time,2023-09-12,,active
+1359,12,Robert,Morris,female,IT Support Specialist,contract,2023-08-31,,active
+1360,10,Robert,Cortez,male,Operations Manager,full_time,2022-01-05,,active
+1361,8,Joseph,Miller,female,Quality Analyst,full_time,2022-02-23,,active
+1362,1,Nathan,Shaw,male,Data Engineer,full_time,2020-11-09,,active
+1363,6,Rachel,White,male,Quality Analyst,full_time,2020-01-25,,active
+1364,6,Linda,Jarvis,male,Software Engineer,full_time,2020-04-19,,active
+1365,4,Stephanie,Jones,other,Product Manager,full_time,2022-03-16,,active
+1366,5,Steven,Campbell,female,Department Manager,full_time,2023-08-31,,active
+1367,9,Megan,Murphy,male,Business Analyst,full_time,2022-11-05,,active
+1368,10,Angela,Smith,male,Data Analyst,contract,2022-09-27,,active
+1369,4,James,Elliott,male,Department Manager,full_time,2022-01-03,,active
+1370,9,Kevin,Dean,female,IT Support Specialist,full_time,2020-09-30,,active
+1371,3,Steven,Vargas,male,Accountant,part_time,2020-08-18,,active
+1372,12,Trevor,Barton,male,Financial Analyst,full_time,2021-11-06,,active
+1373,6,James,Mccullough,female,Business Analyst,full_time,2021-10-30,,active
+1374,11,Kathleen,Sanchez,female,Operations Manager,full_time,2022-01-26,,active
+1375,1,Adam,Ortiz,male,Financial Analyst,full_time,2020-02-12,,active
+1376,11,Jesse,Reed,female,Project Manager,full_time,2022-01-01,,active
+1377,8,Mary,Wiley,female,Department Manager,full_time,2021-11-22,,active
+1378,11,Stephanie,Smith,male,Business Analyst,part_time,2021-08-23,,active
+1379,11,Diane,Sweeney,female,Software Engineer,full_time,2023-02-18,,active
+1380,8,Jessica,Garcia,male,Quality Analyst,part_time,2021-03-13,,active
+1381,1,Alyssa,Allen,male,IT Support Specialist,full_time,2023-07-17,,active
+1382,1,Travis,Brown,male,Product Manager,full_time,2020-06-28,,active
+1383,6,Wendy,Dawson,male,Data Analyst,full_time,2022-10-06,,active
+1384,2,Christopher,Morse,male,Data Engineer,part_time,2021-03-16,,active
+1385,3,Phyllis,Meyer,female,Software Engineer,full_time,2020-02-20,,active
+1386,11,Jaclyn,Watson,female,Software Engineer,full_time,2023-03-22,,active
+1387,8,Terri,Miller,male,Project Manager,full_time,2022-10-01,,active
+1388,2,Cody,Anderson,male,Product Manager,part_time,2021-02-11,,active
+1389,8,Lori,Jones,male,Project Manager,full_time,2023-06-09,,active
+1390,3,Ashley,Graham,female,Sales Executive,full_time,2021-03-04,,active
+1391,3,Tamara,Young,female,HR Specialist,full_time,2022-02-13,,active
+1392,4,Jose,Edwards,male,Project Manager,full_time,2022-05-03,,active
+1393,5,Lauren,Haynes,male,Project Manager,full_time,2021-04-14,,active
+1394,10,Jill,Stewart,male,Data Engineer,contract,2020-08-06,,active
+1395,11,Joseph,Jones,male,Software Engineer,full_time,2020-07-05,,active
+1396,8,James,Chan,male,Department Manager,full_time,2022-10-12,,active
+1397,6,Brenda,Moore,male,Financial Analyst,full_time,2021-11-21,,active
+1398,1,Frank,Owens,female,HR Specialist,contract,2022-10-08,,active
+1399,10,Richard,Herrera,female,Data Engineer,full_time,2022-11-08,,active
+1400,11,Tami,Clark,female,Product Manager,full_time,2021-02-25,,active
+1401,11,Kyle,Baker,male,HR Specialist,full_time,2021-05-12,,active
+1402,10,David,Moore,male,Software Engineer,full_time,2022-09-24,,active
+1403,12,Gina,Mckenzie,male,Data Analyst,full_time,2023-08-22,,active
+1404,2,Heidi,Williams,female,Financial Analyst,full_time,2023-04-05,,active
+1405,5,Mary,Murphy,male,Financial Analyst,contract,2023-12-17,,active
+1406,8,Christopher,Wright,male,Operations Manager,full_time,2021-02-06,,active
+1407,6,Michael,Palmer,female,Marketing Specialist,part_time,2022-08-16,,active
+1408,11,Erica,Green,female,Data Engineer,full_time,2021-02-22,,active
+1409,8,Vicki,Johnson,male,Quality Analyst,full_time,2021-12-08,,active
+1410,12,Richard,Chavez,male,Data Engineer,contract,2021-06-15,,active
+1411,1,Kaitlin,Wright,female,Data Engineer,full_time,2021-07-12,,active
+1412,7,Steven,Lara,female,IT Support Specialist,part_time,2023-12-08,,active
+1413,8,Donald,Smith,female,Project Manager,full_time,2023-03-15,,active
+1414,8,Maria,Haas,other,HR Specialist,full_time,2020-11-28,,active
+1415,3,David,Colon,female,Operations Manager,full_time,2023-10-02,,active
+1416,9,Nathan,Mccoy,male,Financial Analyst,full_time,2020-12-21,,active
+1417,6,Deanna,Aguilar,male,HR Specialist,full_time,2020-04-03,,active
+1418,1,Jonathan,Hess,male,Marketing Specialist,full_time,2020-12-10,,active
+1419,8,Andrew,Brown,female,IT Support Specialist,full_time,2022-06-21,,active
+1420,9,Rachel,Ramos,female,Product Manager,full_time,2020-04-13,,active
+1421,6,David,Stein,male,Quality Analyst,contract,2020-03-28,,active
+1422,2,Maria,Rivera,male,Product Manager,full_time,2023-04-01,,active
+1423,2,Brad,Murray,male,Business Analyst,full_time,2023-03-14,,active
+1424,7,Gary,Berry,female,Business Analyst,full_time,2021-05-01,,active
+1425,1,Lorraine,Foster,female,Accountant,full_time,2021-10-25,,active
+1426,8,Anthony,Vega,male,Project Manager,full_time,2022-10-25,,active
+1427,6,Gerald,Lewis,male,Project Manager,full_time,2023-11-02,,active
+1428,7,Jacob,Ramirez,female,Data Engineer,full_time,2022-06-17,,active
+1429,1,Nicole,Johnson,male,Data Engineer,full_time,2023-10-03,,active
+1430,11,Christine,Sanchez,male,Financial Analyst,full_time,2023-02-04,,active
+1431,7,Kenneth,Jenkins,male,Department Manager,full_time,2022-06-13,,active
+1432,1,Andrea,Brown,female,Accountant,full_time,2022-11-27,,active
+1433,8,Joshua,Taylor,male,Project Manager,part_time,2021-12-17,,active
+1434,7,James,Wilkerson,female,Product Manager,full_time,2023-09-05,,active
+1435,8,Alicia,Mccoy,male,Sales Executive,full_time,2021-04-21,,active
+1436,7,Leah,Norton,male,Data Analyst,contract,2021-04-15,,active
+1437,1,Veronica,Casey,female,Accountant,full_time,2020-04-09,,active
+1438,5,Michael,Stephens,male,Product Manager,contract,2022-06-17,,active
+1439,10,Todd,Durham,male,HR Specialist,full_time,2023-10-22,,active
+1440,7,Wayne,Price,male,Marketing Specialist,contract,2020-08-08,,active
+1441,3,Hector,Flores,female,Department Manager,contract,2022-05-25,,active
+1442,10,Jeffery,Huang,male,HR Specialist,full_time,2020-08-20,,active
+1443,2,Kimberly,Brown,female,Project Manager,full_time,2023-02-01,,active
+1444,9,Victoria,Moreno,female,Project Manager,full_time,2021-02-05,,active
+1445,3,Katie,Key,male,Product Manager,full_time,2022-03-27,,active
+1446,3,Terri,Garcia,female,Product Manager,full_time,2021-03-17,,active
+1447,5,Diane,Adams,male,HR Specialist,full_time,2020-03-01,,active
+1448,5,Lisa,Stark,male,Marketing Specialist,full_time,2022-01-05,,active
+1449,12,Brian,Davies,male,Marketing Specialist,full_time,2022-05-23,,active
+1450,2,Jeffrey,Bradford,female,Marketing Specialist,full_time,2021-12-13,,active
+1451,7,Laura,Kelly,male,Marketing Specialist,contract,2021-08-28,,active
+1452,1,Mary,Bruce,female,Sales Executive,full_time,2020-03-16,,active
+1453,12,Gregory,Watkins,male,IT Support Specialist,part_time,2022-12-30,,active
+1454,11,Linda,Wolfe,male,Marketing Specialist,contract,2021-08-25,,active
+1455,7,Robin,Johnson,female,Product Manager,part_time,2020-02-03,,active
+1456,12,Jackie,Meza,female,IT Support Specialist,full_time,2022-07-29,,active
+1457,1,Anne,Hart,female,Quality Analyst,full_time,2022-09-13,,active
+1458,11,Jacob,Travis,male,Business Analyst,full_time,2023-04-21,,active
+1459,11,Nicole,Vasquez,male,Sales Executive,part_time,2022-09-29,,active
+1460,5,Kyle,Henry,male,Department Manager,contract,2022-06-13,,active
+1461,8,Christopher,Hall,female,Department Manager,full_time,2020-09-20,,active
+1462,9,Jeffery,Fox,male,Data Engineer,full_time,2020-03-19,,active
+1463,7,Aaron,Hardin,female,Project Manager,full_time,2021-01-14,,active
+1464,2,James,Anderson,female,HR Specialist,contract,2020-03-02,,active
+1465,4,Jennifer,Sellers,male,Data Engineer,full_time,2020-09-20,,active
+1466,5,Megan,Morris,female,Product Manager,full_time,2020-11-16,,active
+1467,1,Andrew,Willis,male,Marketing Specialist,full_time,2020-12-08,,active
+1468,1,Samantha,Schroeder,male,Project Manager,contract,2023-05-16,,active
+1469,4,Meghan,Valencia,female,Software Engineer,full_time,2021-01-13,,active
+1470,8,Susan,Brooks,male,Product Manager,full_time,2023-08-01,,active
+1471,2,Sheri,Foster,male,Data Engineer,full_time,2020-08-01,,active
+1472,5,Craig,Turner,male,Data Analyst,full_time,2020-11-13,,active
+1473,6,Derek,Moore,male,Department Manager,contract,2021-03-26,,active
+1474,7,Stacy,Conner,male,Software Engineer,full_time,2023-12-19,,active
+1475,9,Susan,Banks,male,Accountant,full_time,2021-03-26,,active
+1476,11,Grant,Novak,female,Accountant,full_time,2022-12-26,,active
+1477,11,Heather,Mcfarland,male,Quality Analyst,full_time,2022-10-31,,active
+1478,3,Kristin,Walker,male,Business Analyst,full_time,2020-09-11,,active
+1479,7,Brianna,Thompson,female,Project Manager,full_time,2023-11-20,,active
+1480,3,Kurt,Barker,male,Financial Analyst,contract,2021-07-16,,active
+1481,1,David,Daniel,female,Sales Executive,full_time,2021-04-26,,active
+1482,9,Stacy,Fry,female,Data Engineer,full_time,2023-07-31,,active
+1483,9,Peter,Gamble,female,Software Engineer,full_time,2020-08-29,,active
+1484,4,Tammy,Johnson,female,Marketing Specialist,full_time,2023-11-24,,active
+1485,4,Carrie,Mccall,male,IT Support Specialist,full_time,2023-12-21,,active
+1486,5,Tammy,Walker,male,Business Analyst,full_time,2020-09-05,,active
+1487,12,Ariana,Zuniga,male,Quality Analyst,full_time,2021-05-02,,active
+1488,11,Donald,Mcgee,other,HR Specialist,contract,2020-04-16,,active
+1489,5,John,Haas,male,HR Specialist,full_time,2021-04-12,,active
+1490,5,Gary,Mcclure,male,Accountant,full_time,2021-07-02,,active
+1491,7,Christopher,Fletcher,male,Sales Executive,full_time,2021-05-18,,active
+1492,10,Danielle,Tanner,male,Sales Executive,full_time,2020-05-30,,active
+1493,3,Sean,Baker,male,Department Manager,contract,2021-06-05,,active
+1494,3,John,Jones,male,Sales Executive,full_time,2023-03-15,,active
+1495,8,Jonathan,Rodriguez,male,Marketing Specialist,full_time,2022-05-17,,active
+1496,8,Aaron,Cruz,male,Project Manager,full_time,2020-06-06,,active
+1497,4,Jessica,Costa,male,Department Manager,full_time,2020-06-09,,active
+1498,1,Nicole,Snyder,male,Operations Manager,full_time,2021-11-04,,active
+1499,10,Nicholas,Payne,male,Data Engineer,full_time,2022-10-17,,active
+1500,1,Craig,Mendoza,female,IT Support Specialist,contract,2020-03-31,,active
+1501,8,Michelle,Curtis,male,IT Support Specialist,full_time,2023-12-27,,active
+1502,12,Gloria,Martin,female,Data Engineer,full_time,2021-09-15,,active
+1503,11,Charles,Singleton,male,HR Specialist,full_time,2023-07-02,,active
+1504,11,Kenneth,Flores,female,Product Manager,full_time,2020-03-13,,active
+1505,12,Stephanie,Jones,female,Project Manager,contract,2021-11-23,,active
+1506,5,George,Bennett,female,Marketing Specialist,full_time,2023-04-20,,active
+1507,9,Jessica,Payne,male,Project Manager,contract,2023-09-19,,active
+1508,4,Rachael,Davis,other,Accountant,full_time,2022-12-04,,active
+1509,3,Brooke,Austin,male,Business Analyst,full_time,2023-10-17,,active
+1510,11,Timothy,Johnson,female,Accountant,full_time,2023-02-20,,active
+1511,6,Sherri,Martin,female,Marketing Specialist,part_time,2022-07-14,,active
+1512,12,Pamela,Moore,other,Project Manager,full_time,2022-09-03,,active
+1513,4,Craig,Harris,male,Quality Analyst,full_time,2021-04-08,,active
+1514,10,James,Terry,male,Financial Analyst,full_time,2022-03-20,,active
+1515,8,Jennifer,Blair,other,Project Manager,full_time,2021-06-09,,active
+1516,12,Joseph,Campbell,male,Accountant,full_time,2021-03-06,,active
+1517,5,John,Williams,female,Financial Analyst,full_time,2023-11-22,,active
+1518,7,Ashley,Larsen,female,Data Analyst,full_time,2021-05-19,,active
+1519,4,Eric,Ward,male,Quality Analyst,contract,2023-01-21,,active
+1520,5,Ronald,Phillips,male,Data Analyst,full_time,2022-07-15,,active
+1521,8,Ebony,Greene,female,Quality Analyst,full_time,2023-09-08,,active
+1522,8,James,Johnson,female,Quality Analyst,full_time,2021-10-01,,active
+1523,2,George,Carter,male,Accountant,full_time,2021-10-15,,active
+1524,9,Christopher,Anthony,female,Data Engineer,full_time,2023-02-07,,active
+1525,5,Kyle,Sanders,male,Data Engineer,full_time,2023-07-02,,active
+1526,11,Tracy,Guerrero,male,Accountant,full_time,2023-06-23,,active
+1527,9,Christopher,Stephens,female,Quality Analyst,contract,2023-01-02,,active
+1528,5,Jackson,Mcclure,female,Quality Analyst,full_time,2020-10-24,,active
+1529,11,Mike,Griffin,female,Data Engineer,full_time,2023-02-12,,active
+1530,8,Jose,Marshall,female,Marketing Specialist,full_time,2022-05-20,,active
+1531,1,Jeremy,Adams,male,Quality Analyst,contract,2020-02-15,,active
+1532,6,Bryan,Goodwin,male,Department Manager,part_time,2023-08-08,,active
+1533,10,Elizabeth,Miller,male,Project Manager,contract,2020-03-04,,active
+1534,10,Maurice,Weaver,female,Data Analyst,full_time,2020-07-31,,active
+1535,9,Tara,Lawrence,male,Quality Analyst,full_time,2022-01-31,,active
+1536,8,Angela,Randall,male,IT Support Specialist,full_time,2022-11-20,,active
+1537,10,Loretta,Barnes,male,Accountant,part_time,2023-08-11,,active
+1538,8,Amanda,Camacho,male,Software Engineer,full_time,2020-12-13,,active
+1539,12,Thomas,Keith,female,Sales Executive,contract,2021-02-26,,active
+1540,1,Thomas,Miller,male,Sales Executive,full_time,2021-07-20,,active
+1541,4,Raven,Klein,male,Marketing Specialist,full_time,2021-03-27,,active
+1542,7,Wayne,Lester,male,Financial Analyst,full_time,2022-10-01,,active
+1543,2,Lauren,Byrd,female,Marketing Specialist,full_time,2022-12-11,,active
+1544,2,Christine,Martinez,male,Business Analyst,part_time,2022-12-01,,active
+1545,4,Katherine,Thompson,female,Financial Analyst,full_time,2023-08-04,,active
+1546,9,Tracey,Stanton,male,Financial Analyst,full_time,2021-04-28,,active
+1547,12,Lindsey,Martinez,male,Data Analyst,full_time,2020-07-05,,active
+1548,12,Rodney,Mcneil,female,Operations Manager,full_time,2021-05-31,,active
+1549,12,Ryan,Osborn,female,Product Manager,part_time,2023-09-09,,active
+1550,8,Courtney,Flowers,female,Product Manager,full_time,2023-10-20,,active
+1551,6,Jonathan,Bartlett,female,Accountant,full_time,2020-01-17,,active
+1552,4,Robin,Jones,female,Software Engineer,full_time,2021-09-15,,active
+1553,12,Paul,Sanders,male,Software Engineer,part_time,2020-03-08,,active
+1554,2,Mark,Hill,female,IT Support Specialist,contract,2020-07-07,,active
+1555,4,Stephen,Marks,female,Sales Executive,full_time,2021-11-26,,active
+1556,8,Kristin,Dean,male,Sales Executive,full_time,2021-05-29,,active
+1557,9,Alexandra,Barnes,male,Department Manager,full_time,2022-01-20,,active
+1558,3,Robert,Hernandez,female,Business Analyst,full_time,2023-09-23,,active
+1559,1,Brianna,Chang,female,Data Engineer,full_time,2020-07-14,,active
+1560,10,Sheila,Buckley,male,Quality Analyst,part_time,2020-06-10,,active
+1561,10,Anna,Garcia,male,Department Manager,full_time,2020-07-28,,active
+1562,5,Justin,Nichols,male,Data Engineer,contract,2022-01-27,,active
+1563,3,Maurice,Jenkins,female,Data Analyst,full_time,2023-02-22,,active
+1564,2,Patrick,Washington,female,Sales Executive,contract,2020-07-06,,active
+1565,1,Chelsea,Johnson,male,Marketing Specialist,full_time,2023-01-14,,active
+1566,1,Joshua,Thomas,female,Product Manager,contract,2021-05-26,,active
+1567,2,Charlotte,Steele,male,Data Engineer,full_time,2023-04-12,,active
+1568,11,Benjamin,Preston,male,Data Engineer,full_time,2022-12-25,,active
+1569,11,Martin,Young,male,Product Manager,full_time,2021-11-03,,active
+1570,3,Julie,Mccall,male,Data Analyst,full_time,2023-11-09,,active
+1571,7,Penny,Smith,male,Sales Executive,contract,2022-07-17,,active
+1572,7,Lisa,Turner,male,Marketing Specialist,full_time,2022-07-03,,active
+1573,10,Juan,Vasquez,female,Sales Executive,full_time,2023-06-27,,active
+1574,2,Heather,Garcia,male,Operations Manager,full_time,2020-05-27,,active
+1575,12,Misty,Taylor,male,Operations Manager,full_time,2020-10-25,,active
+1576,8,Terri,Ramos,male,Project Manager,full_time,2020-10-08,,active
+1577,6,Margaret,Adams,female,Data Analyst,contract,2020-11-10,,active
+1578,12,Robert,Brewer,male,Accountant,contract,2021-02-15,,active
+1579,10,Jacob,Lewis,male,Operations Manager,full_time,2023-07-14,,active
+1580,11,Madison,Figueroa,female,Marketing Specialist,part_time,2023-05-14,,active
+1581,4,Katherine,Camacho,female,Operations Manager,full_time,2021-10-24,,active
+1582,2,Lori,Robertson,female,Department Manager,full_time,2021-06-23,,active
+1583,8,Erik,Collins,female,Project Manager,contract,2021-09-27,,active
+1584,9,William,Taylor,female,Data Engineer,full_time,2021-02-27,,active
+1585,4,Melissa,Suarez,male,Accountant,full_time,2023-07-22,,active
+1586,3,Anthony,Lee,female,Data Engineer,full_time,2021-05-26,,active
+1587,4,Marissa,Hood,female,Accountant,contract,2022-03-29,,active
+1588,4,John,Bryant,male,Marketing Specialist,full_time,2020-08-06,,active
+1589,12,Samantha,Bush,male,Data Engineer,full_time,2023-09-12,,active
+1590,9,Joshua,Colon,female,Business Analyst,full_time,2022-08-25,,active
+1591,1,William,Reid,female,Marketing Specialist,full_time,2023-04-02,,active
+1592,1,David,Johnson,other,Software Engineer,full_time,2023-06-14,,active
+1593,11,Nathan,Wheeler,female,Operations Manager,full_time,2020-12-03,,active
+1594,8,Gregory,Harrell,female,Accountant,full_time,2022-10-17,,active
+1595,12,Brenda,Bailey,female,Software Engineer,full_time,2021-10-17,,active
+1596,12,Frank,Kline,male,Data Engineer,part_time,2021-03-06,,active
+1597,8,Kaitlyn,Barker,male,Product Manager,full_time,2021-02-08,,active
+1598,9,Justin,Hughes,male,Product Manager,full_time,2022-04-12,,active
+1599,6,Frank,Armstrong,female,Sales Executive,contract,2022-01-02,,active
+1600,6,Tammie,Vincent,female,Product Manager,full_time,2020-04-08,,active
+1601,1,Deborah,Byrd,female,Project Manager,full_time,2020-04-07,,active
+1602,8,Joseph,Ortiz,female,Data Analyst,full_time,2021-09-18,,active
+1603,8,Andrew,Deleon,female,Product Manager,full_time,2023-09-13,,active
+1604,2,Katrina,Smith,female,IT Support Specialist,full_time,2020-11-27,,active
+1605,6,Rhonda,Holland,male,Project Manager,full_time,2022-07-13,,active
+1606,12,Carolyn,Smith,female,Data Analyst,full_time,2022-07-26,,active
+1607,10,Johnny,Trujillo,male,Data Engineer,full_time,2022-06-21,,active
+1608,9,Kevin,Rasmussen,male,Business Analyst,full_time,2021-03-19,,active
+1609,2,Dawn,Coleman,female,Operations Manager,full_time,2023-06-06,,active
+1610,6,Nicholas,Bailey,female,Data Analyst,full_time,2021-01-18,,active
+1611,10,Johnathan,Owens,female,Data Analyst,full_time,2020-06-30,,active
+1612,10,Erica,Holloway,female,HR Specialist,full_time,2021-07-02,,active
+1613,6,Randy,Garcia,male,Department Manager,full_time,2023-12-18,,active
+1614,9,William,Bates,male,Project Manager,full_time,2023-07-14,,active
+1615,3,Megan,Brooks,female,Quality Analyst,full_time,2023-11-04,,active
+1616,10,Deborah,Lynch,male,Quality Analyst,full_time,2023-03-14,,active
+1617,7,Kenneth,Rodriguez,male,Data Analyst,full_time,2021-03-01,,active
+1618,12,Caleb,Mcneil,female,HR Specialist,full_time,2020-11-02,,active
+1619,10,Danielle,Hensley,female,Project Manager,full_time,2022-10-09,,active
+1620,8,Jose,Dawson,female,Project Manager,contract,2023-06-23,,active
+1621,2,Patricia,Evans,female,Accountant,full_time,2022-04-28,,active
+1622,11,Edward,Cannon,male,Product Manager,full_time,2023-01-07,,active
+1623,8,Rachel,Trujillo,male,IT Support Specialist,full_time,2022-12-27,,active
+1624,8,Leah,Greene,female,Business Analyst,contract,2020-01-23,,active
+1625,7,Donna,Becker,male,HR Specialist,contract,2021-01-03,,active
+1626,2,Jennifer,Rios,male,Quality Analyst,full_time,2022-02-19,,active
+1627,11,Whitney,Green,female,Project Manager,part_time,2022-05-03,,active
+1628,1,Robert,Price,male,Software Engineer,part_time,2020-03-19,,active
+1629,7,Austin,Erickson,male,IT Support Specialist,part_time,2022-08-29,,active
+1630,10,Ashley,Lee,female,Data Analyst,part_time,2023-08-13,,active
+1631,7,Jessica,Walker,other,Department Manager,full_time,2023-07-23,,active
+1632,5,Amanda,Glover,female,Business Analyst,contract,2022-09-29,,active
+1633,2,Rebecca,Powers,male,Quality Analyst,full_time,2020-07-08,,active
+1634,4,William,Bruce,female,Software Engineer,part_time,2023-01-20,,active
+1635,11,Mary,Walter,female,Department Manager,contract,2023-02-05,,active
+1636,4,Howard,Davis,male,Accountant,contract,2021-04-16,,active
+1637,9,David,Green,female,Quality Analyst,contract,2020-07-18,,active
+1638,11,Lindsey,Hines,female,Data Engineer,contract,2020-08-15,,active
+1639,5,Isaac,Frazier,female,Data Analyst,part_time,2020-09-02,,active
+1640,4,Matthew,Davis,female,Product Manager,full_time,2022-07-24,,active
+1641,3,Michael,Garner,female,Sales Executive,contract,2020-01-05,,active
+1642,3,Kurt,French,male,Data Analyst,part_time,2023-11-16,,active
+1643,10,Mark,Green,male,Accountant,full_time,2021-05-01,,active
+1644,9,Kelly,York,male,Operations Manager,full_time,2022-06-09,,active
+1645,1,Thomas,Delacruz,female,Marketing Specialist,contract,2022-09-22,,active
+1646,10,Brandy,Blackburn,male,Operations Manager,full_time,2022-12-23,,active
+1647,8,Charles,Preston,male,IT Support Specialist,part_time,2023-05-07,,active
+1648,2,Vincent,Dillon,male,Product Manager,full_time,2022-12-26,,active
+1649,3,Patrick,Evans,male,Financial Analyst,full_time,2021-04-15,,active
+1650,5,Brian,Dickerson,male,Financial Analyst,contract,2022-10-31,,active
+1651,12,Derrick,Gonzalez,male,Software Engineer,full_time,2023-06-13,,active
+1652,2,Robert,Hudson,female,Quality Analyst,part_time,2023-06-19,,active
+1653,10,Rebecca,Ellis,male,Quality Analyst,full_time,2023-02-22,,active
+1654,5,Leslie,Baldwin,male,Software Engineer,part_time,2023-04-13,,active
+1655,8,Kimberly,Freeman,female,Data Engineer,full_time,2020-05-29,,active
+1656,7,Crystal,Thompson,male,Marketing Specialist,full_time,2023-08-18,,active
+1657,10,Cynthia,Smith,female,Data Engineer,full_time,2022-09-27,,active
+1658,11,Joshua,Juarez,female,Financial Analyst,full_time,2022-01-13,,active
+1659,10,Gary,Duran,female,Quality Analyst,full_time,2021-05-08,,active
+1660,7,Tracy,Gallagher,female,Financial Analyst,part_time,2020-04-19,,active
+1661,4,Christopher,Mendez,male,Marketing Specialist,full_time,2020-12-29,,active
+1662,7,Cynthia,Powell,female,Financial Analyst,full_time,2021-05-27,,active
+1663,3,Tammy,Reyes,male,Operations Manager,full_time,2020-06-16,,active
+1664,9,Benjamin,Gonzalez,female,HR Specialist,part_time,2020-08-19,,active
+1665,9,Nathan,Smith,male,IT Support Specialist,full_time,2021-07-24,,active
+1666,8,Marco,Whitaker,male,Project Manager,contract,2021-05-01,,active
+1667,7,James,Rhodes,male,Software Engineer,full_time,2023-07-19,,active
+1668,12,Courtney,Wright,male,Accountant,full_time,2020-10-16,,active
+1669,6,Heather,Cooper,female,Financial Analyst,full_time,2020-08-07,,active
+1670,9,David,Reyes,female,Software Engineer,contract,2023-10-07,,active
+1671,11,Brianna,Jackson,male,Department Manager,full_time,2023-05-22,,active
+1672,8,Madison,Evans,female,IT Support Specialist,full_time,2021-01-02,,active
+1673,7,Kelly,Luna,male,Operations Manager,full_time,2021-10-13,,active
+1674,4,Caitlyn,Morgan,female,Data Engineer,full_time,2022-05-28,,active
+1675,4,Pamela,Cowan,female,Operations Manager,full_time,2022-04-26,,active
+1676,3,Matthew,Valenzuela,female,Business Analyst,full_time,2022-11-11,,active
+1677,2,Michael,Lopez,male,Software Engineer,full_time,2022-04-22,,active
+1678,7,Stacy,Hull,male,Data Engineer,full_time,2020-08-29,,active
+1679,4,Richard,Perez,male,HR Specialist,part_time,2023-12-06,,active
+1680,9,Jessica,Anderson,female,Department Manager,full_time,2020-11-22,,active
+1681,4,Jessica,Lawrence,male,Quality Analyst,full_time,2021-07-21,,active
+1682,2,Gary,Richardson,female,Department Manager,full_time,2023-05-16,,active
+1683,11,Debra,Johnson,male,Financial Analyst,full_time,2022-02-21,,active
+1684,2,Nancy,Scott,female,IT Support Specialist,full_time,2023-02-09,,active
+1685,10,Amanda,Williams,male,Financial Analyst,part_time,2020-10-27,,active
+1686,10,Virginia,Stanley,female,Sales Executive,full_time,2020-07-21,,active
+1687,8,Desiree,Smith,male,Quality Analyst,contract,2020-07-18,,active
+1688,7,Hannah,Butler,female,Software Engineer,full_time,2020-07-14,,active
+1689,4,Omar,Kelley,female,Data Engineer,part_time,2022-07-03,,active
+1690,10,Thomas,Hernandez,male,Product Manager,full_time,2023-03-11,,active
+1691,1,Heather,Mccoy,female,IT Support Specialist,full_time,2022-10-22,,active
+1692,6,Kevin,Stanley,female,Business Analyst,part_time,2021-03-17,,active
+1693,11,Elaine,Nelson,male,Software Engineer,full_time,2022-07-29,,active
+1694,11,Catherine,Taylor,male,Accountant,full_time,2023-12-20,,active
+1695,7,Maria,Garcia,male,Project Manager,full_time,2020-11-29,,active
+1696,12,Jennifer,Wilson,female,IT Support Specialist,full_time,2021-07-29,,active
+1697,2,Daniel,Rodriguez,female,Product Manager,full_time,2023-03-13,,active
+1698,3,James,Gonzalez,female,Data Analyst,full_time,2020-02-24,,active
+1699,8,Jose,Mills,male,HR Specialist,full_time,2023-01-31,,active
+1700,10,James,Warner,male,Data Analyst,full_time,2021-10-27,,active
+1701,7,Kenneth,Williams,male,Sales Executive,full_time,2023-03-16,,active
+1702,11,Tyler,Clark,male,Data Analyst,full_time,2022-09-03,,active
+1703,4,Sarah,Rivera,female,HR Specialist,part_time,2020-08-19,,active
+1704,2,Aaron,Powers,female,Accountant,part_time,2020-12-17,,active
+1705,5,Rebecca,Conley,male,Quality Analyst,contract,2021-03-10,,active
+1706,3,Elizabeth,Hernandez,male,Department Manager,part_time,2022-02-21,,active
+1707,5,Christopher,Hunt,male,Data Analyst,full_time,2021-06-13,,active
+1708,2,Jennifer,Garcia,female,Project Manager,full_time,2022-08-30,,active
+1709,9,Jonathan,Hall,male,Project Manager,full_time,2022-07-01,,active
+1710,7,Vanessa,Phillips,female,Department Manager,full_time,2020-03-03,,active
+1711,9,Steven,Garcia,other,Sales Executive,full_time,2021-12-05,,active
+1712,2,Gregg,Williams,female,Marketing Specialist,part_time,2023-08-19,,active
+1713,11,Kelly,Solis,female,Operations Manager,full_time,2020-04-02,,active
+1714,8,Larry,Rodgers,male,Project Manager,full_time,2021-10-27,,active
+1715,6,Cody,Chang,female,Department Manager,part_time,2020-07-29,,active
+1716,2,Brandon,Christian,female,IT Support Specialist,full_time,2023-06-01,,active
+1717,1,Elizabeth,Jackson,female,Project Manager,full_time,2023-09-06,,active
+1718,12,Michael,Kim,female,Business Analyst,full_time,2020-06-25,,active
+1719,12,Christy,Johns,other,Operations Manager,full_time,2022-10-25,,active
+1720,8,Christopher,Briggs,female,Product Manager,contract,2023-07-29,,active
+1721,2,Ian,Morales,male,Project Manager,full_time,2023-02-26,,active
+1722,6,Suzanne,Nelson,male,Marketing Specialist,full_time,2023-09-11,,active
+1723,1,Paul,Jefferson,other,Marketing Specialist,contract,2021-02-07,,active
+1724,3,Lauren,Banks,male,Accountant,full_time,2023-07-04,,active
+1725,6,Laura,Wilson,male,Quality Analyst,contract,2021-08-13,,active
+1726,10,Heather,Brown,male,Operations Manager,full_time,2023-02-12,,active
+1727,2,Sherri,Moore,male,Sales Executive,full_time,2022-04-16,,active
+1728,2,Robert,Garza,female,Project Manager,full_time,2022-01-03,,active
+1729,1,Leah,Gregory,male,Department Manager,full_time,2021-01-19,,active
+1730,3,Howard,James,female,IT Support Specialist,full_time,2020-07-15,,active
+1731,5,Michael,Johnson,male,Product Manager,full_time,2023-07-09,,active
+1732,12,Gabrielle,Roberson,female,Product Manager,full_time,2021-08-09,,active
+1733,4,Teresa,Anderson,male,Marketing Specialist,full_time,2020-02-04,,active
+1734,6,Samantha,Rodriguez,male,Data Analyst,part_time,2023-09-04,,active
+1735,7,Robert,Williams,female,Data Engineer,full_time,2020-06-28,,active
+1736,2,Jose,Edwards,male,IT Support Specialist,full_time,2021-06-06,,active
+1737,7,Janet,Gregory,male,Department Manager,part_time,2020-06-19,,active
+1738,7,Katrina,Ray,male,Operations Manager,full_time,2020-05-19,,active
+1739,9,Annette,Levine,male,Data Analyst,full_time,2020-02-20,,active
+1740,2,Elizabeth,Morgan,other,Data Engineer,full_time,2020-06-19,,active
+1741,1,Alexandra,Haynes,female,Data Analyst,full_time,2021-09-18,,active
+1742,7,Cody,Stanley,male,Project Manager,part_time,2022-07-21,,active
+1743,11,John,Reed,male,Product Manager,contract,2021-01-29,,active
+1744,1,Erica,Cruz,male,Software Engineer,full_time,2023-11-13,,active
+1745,2,Mary,Grant,male,Operations Manager,contract,2022-06-19,,active
+1746,7,Vanessa,Brown,female,Sales Executive,full_time,2021-01-16,,active
+1747,2,Dawn,Moore,female,Sales Executive,full_time,2022-09-01,,active
+1748,7,Melinda,Christian,female,Marketing Specialist,full_time,2020-01-01,,active
+1749,1,Molly,Jones,male,Operations Manager,full_time,2023-12-14,,active
+1750,12,Travis,Allen,male,Project Manager,full_time,2020-12-23,,active
+1751,8,Tara,Williams,female,Accountant,full_time,2021-05-01,,active
+1752,11,Jeffrey,Schneider,female,HR Specialist,full_time,2021-01-19,,active
+1753,3,Richard,Young,male,Financial Analyst,full_time,2023-06-22,,active
+1754,10,Stephen,Solis,female,Software Engineer,full_time,2020-10-03,,active
+1755,8,Shane,Gates,female,Financial Analyst,contract,2022-10-03,,active
+1756,10,Sergio,Wilson,female,Financial Analyst,full_time,2021-04-21,,active
+1757,5,Tyler,Valdez,male,IT Support Specialist,full_time,2020-10-18,,active
+1758,7,Curtis,Gutierrez,male,Sales Executive,full_time,2021-09-09,,active
+1759,12,Angela,Smith,female,Data Analyst,full_time,2021-03-17,,active
+1760,3,Christopher,Munoz,female,Project Manager,full_time,2022-03-31,,active
+1761,8,Christine,Torres,male,Department Manager,full_time,2022-07-22,,active
+1762,8,William,Clark,male,Department Manager,full_time,2021-05-20,,active
+1763,6,Emily,Clements,male,HR Specialist,full_time,2023-02-20,,active
+1764,8,Michael,Brown,male,Marketing Specialist,full_time,2023-12-18,,active
+1765,1,Jeffrey,Gibson,female,Marketing Specialist,full_time,2020-02-03,,active
+1766,9,Ann,Harvey,female,Business Analyst,full_time,2023-03-31,,active
+1767,4,Thomas,Sandoval,female,Quality Analyst,part_time,2020-07-08,,active
+1768,3,Jennifer,Wilson,male,Business Analyst,full_time,2022-06-11,,active
+1769,1,Katherine,Walker,male,Operations Manager,full_time,2023-01-29,,active
+1770,12,Matthew,Gallegos,other,Sales Executive,full_time,2023-02-25,,active
+1771,6,Tamara,Carter,female,Operations Manager,full_time,2021-09-08,,active
+1772,11,Alejandra,Park,male,Financial Analyst,full_time,2020-09-28,,active
+1773,1,Brandon,Martin,female,Operations Manager,full_time,2023-09-12,,active
+1774,5,Donald,Love,female,Marketing Specialist,full_time,2020-02-17,,active
+1775,2,Jennifer,Rodriguez,female,Marketing Specialist,full_time,2021-02-07,,active
+1776,7,Cheryl,Lopez,male,Sales Executive,full_time,2022-10-13,,active
+1777,7,Sarah,Long,male,Project Manager,full_time,2021-02-06,,active
+1778,11,Stephen,Harrington,male,Operations Manager,full_time,2022-01-14,,active
+1779,6,Jennifer,Rodriguez,female,Department Manager,part_time,2021-11-16,,active
+1780,10,Robert,House,male,HR Specialist,full_time,2021-12-16,,active
+1781,6,Mary,Chapman,female,Software Engineer,full_time,2022-06-28,,active
+1782,12,Kelsey,Hayes,male,Data Engineer,full_time,2023-05-09,,active
+1783,10,Dominique,Blanchard,male,Operations Manager,contract,2020-09-01,,active
+1784,8,Dennis,Porter,female,Department Manager,full_time,2020-05-13,,active
+1785,10,Alyssa,Williams,male,Sales Executive,full_time,2020-09-12,,active
+1786,4,Savannah,Roberson,female,Product Manager,full_time,2021-09-19,,active
+1787,2,Timothy,Romero,female,Financial Analyst,contract,2023-04-21,,active
+1788,6,Samantha,Thompson,male,Business Analyst,full_time,2020-12-24,,active
+1789,6,Beth,Cross,female,Business Analyst,part_time,2022-11-18,,active
+1790,6,David,Hughes,male,Data Analyst,full_time,2020-04-19,,active
+1791,3,Caroline,Andrade,female,IT Support Specialist,full_time,2020-04-09,,active
+1792,5,William,Cruz,male,Financial Analyst,full_time,2020-02-07,,active
+1793,9,Tiffany,Moon,male,Marketing Specialist,full_time,2020-10-06,,active
+1794,10,Kathryn,Hill,male,Marketing Specialist,part_time,2023-01-29,,active
+1795,7,Tamara,Waller,female,HR Specialist,full_time,2020-10-11,,active
+1796,5,Shawn,Anderson,female,Product Manager,contract,2023-11-16,,active
+1797,11,Robert,Graves,other,Data Engineer,part_time,2023-06-05,,active
+1798,4,Kaitlyn,Evans,female,IT Support Specialist,full_time,2020-07-11,,active
+1799,12,Jacqueline,Valencia,male,Department Manager,full_time,2021-09-26,,active
+1800,8,Jennifer,Walls,female,Business Analyst,full_time,2021-12-30,,active
+1801,6,Cynthia,Harris,male,IT Support Specialist,full_time,2020-04-22,2026-08-21,terminated
+1802,4,Claudia,Roberts,female,IT Support Specialist,full_time,2023-06-07,2026-02-22,terminated
+1803,1,Michael,Chambers,female,Operations Manager,full_time,2020-07-21,2026-08-20,terminated
+1804,8,Tina,Santos,male,Data Engineer,full_time,2023-07-10,2026-06-13,terminated
+1805,4,Susan,Gordon,female,Software Engineer,full_time,2022-12-12,2026-10-17,terminated
+1806,9,Heather,Morris,male,Project Manager,full_time,2023-05-26,2026-10-11,terminated
+1807,1,Darrell,Bell,female,Department Manager,full_time,2021-10-20,2026-05-27,terminated
+1808,11,Timothy,Duncan,male,Marketing Specialist,full_time,2023-05-19,2026-09-08,terminated
+1809,8,Elizabeth,Butler,female,Financial Analyst,contract,2021-11-03,2026-02-20,terminated
+1810,5,Julie,Skinner,male,Sales Executive,full_time,2020-05-15,2026-10-23,terminated
+1811,6,Justin,Boone,female,Financial Analyst,full_time,2023-11-13,2026-11-16,terminated
+1812,8,Lindsey,Mills,female,Product Manager,full_time,2023-08-25,2026-09-16,terminated
+1813,11,Anthony,Thomas,male,Operations Manager,contract,2023-02-16,2026-04-02,terminated
+1814,11,Ellen,Gonzalez,male,Operations Manager,full_time,2020-05-29,2026-06-20,terminated
+1815,6,Karen,Martin,female,Software Engineer,full_time,2023-09-06,2026-06-24,terminated
+1816,3,Justin,King,female,HR Specialist,full_time,2022-07-02,2026-05-25,terminated
+1817,4,Mary,Vaughn,other,Data Analyst,full_time,2021-10-30,2026-10-23,terminated
+1818,8,Kenneth,Molina,male,HR Specialist,contract,2023-05-17,2026-04-06,terminated
+1819,10,Antonio,Cervantes,female,Sales Executive,contract,2021-01-03,2026-04-08,terminated
+1820,6,Curtis,Parrish,male,Quality Analyst,contract,2021-06-17,2026-08-09,terminated
+1821,2,Jodi,Hancock,other,Software Engineer,full_time,2022-01-29,2026-04-03,terminated
+1822,7,Julia,Hoffman,male,Data Engineer,full_time,2021-09-03,2026-02-15,terminated
+1823,1,John,Mueller,female,Quality Analyst,full_time,2021-07-05,2026-07-21,terminated
+1824,7,Lauren,Roberts,male,IT Support Specialist,full_time,2020-02-01,2026-07-06,terminated
+1825,1,Elizabeth,House,male,Operations Manager,full_time,2020-06-04,2026-01-01,terminated
+1826,2,Paul,Frye,female,HR Specialist,full_time,2022-07-17,2026-11-19,terminated
+1827,5,Theresa,Edwards,male,Quality Analyst,contract,2021-09-07,2026-01-07,terminated
+1828,12,Andrea,Smith,male,Business Analyst,full_time,2022-01-30,2026-06-28,terminated
+1829,8,John,Oliver,male,Financial Analyst,full_time,2020-06-23,2026-10-22,terminated
+1830,5,Kimberly,Berg,male,Quality Analyst,full_time,2022-10-12,2026-08-13,terminated
+1831,3,Maria,Pruitt,male,Marketing Specialist,full_time,2021-02-18,2026-02-08,terminated
+1832,8,Janet,Holland,male,Sales Executive,contract,2023-09-15,2026-05-18,terminated
+1833,8,Kari,Payne,female,Marketing Specialist,full_time,2022-01-30,2026-07-20,terminated
+1834,3,Carrie,Parsons,female,Project Manager,contract,2023-06-27,2026-10-14,terminated
+1835,10,Tamara,Phillips,male,IT Support Specialist,full_time,2022-07-05,2026-10-08,terminated
+1836,7,Gregory,Fleming,female,Operations Manager,part_time,2020-12-30,2026-08-20,terminated
+1837,1,Jacob,Thompson,female,Accountant,full_time,2020-06-13,2026-04-09,terminated
+1838,12,Willie,Bennett,male,Quality Analyst,full_time,2021-01-21,2026-08-12,terminated
+1839,2,Roy,Hawkins,male,Financial Analyst,full_time,2023-03-27,2026-06-20,terminated
+1840,9,David,Silva,female,HR Specialist,contract,2021-04-29,2026-08-28,terminated
+1841,11,Jonathan,Rivera,female,Quality Analyst,contract,2021-06-07,2026-03-25,terminated
+1842,1,Jenna,Moore,other,Data Engineer,full_time,2023-03-13,2026-05-15,terminated
+1843,1,Eric,Morris,female,Data Analyst,full_time,2022-04-21,2026-02-08,terminated
+1844,6,Brent,Randolph,female,Marketing Specialist,full_time,2021-12-07,2026-03-24,terminated
+1845,10,Christina,Stanley,other,Quality Analyst,contract,2023-12-19,2026-10-18,terminated
+1846,1,Tracy,Armstrong,male,Data Engineer,contract,2023-08-20,2026-03-27,terminated
+1847,8,Michael,Bowers,female,Data Engineer,full_time,2021-06-14,2026-03-29,terminated
+1848,2,Louis,Robinson,male,Data Analyst,full_time,2021-04-19,2026-10-12,terminated
+1849,3,Ivan,Jones,female,Project Manager,full_time,2020-09-25,2026-05-06,terminated
+1850,7,William,Perry,female,Product Manager,full_time,2021-01-21,2026-07-14,terminated
+1851,4,Amanda,Davis,female,Data Analyst,full_time,2023-08-06,2026-11-12,terminated
+1852,1,Jeffrey,Lewis,male,Business Analyst,part_time,2023-01-15,2026-09-21,terminated
+1853,1,Martin,Ward,female,Operations Manager,full_time,2020-10-25,2026-02-20,terminated
+1854,5,Jeffery,Goodwin,other,Accountant,full_time,2023-01-10,2026-03-12,terminated
+1855,11,Alyssa,Barajas,male,HR Specialist,contract,2021-06-05,2026-01-15,terminated
+1856,4,Madison,Zavala,female,Data Analyst,full_time,2020-10-03,2026-04-12,terminated
+1857,6,Alan,Caldwell,female,Department Manager,full_time,2021-03-01,2026-04-02,terminated
+1858,7,Sean,Conway,male,Business Analyst,full_time,2022-01-02,2026-05-31,terminated
+1859,12,Christina,Oliver,female,Quality Analyst,full_time,2020-02-20,2026-06-19,terminated
+1860,9,Susan,Fleming,male,Operations Manager,part_time,2020-08-14,2026-11-06,terminated
+1861,1,Manuel,Moon,female,Project Manager,full_time,2023-11-09,2026-01-12,terminated
+1862,5,Sierra,Cruz,female,HR Specialist,full_time,2021-03-06,2026-10-17,terminated
+1863,2,Amber,Campbell,female,Marketing Specialist,full_time,2023-03-19,2026-02-23,terminated
+1864,8,Rhonda,Short,male,HR Specialist,full_time,2022-05-03,2026-10-21,terminated
+1865,7,Nicholas,Lang,male,Department Manager,full_time,2020-06-08,2026-02-09,terminated
+1866,10,Sean,Williams,female,Operations Manager,contract,2022-11-14,2026-07-12,terminated
+1867,1,Rachel,Lee,female,Operations Manager,full_time,2021-03-05,2026-08-23,terminated
+1868,3,Willie,Vaughan,male,Data Engineer,part_time,2021-06-06,2026-05-26,terminated
+1869,1,Gary,Huber,female,Department Manager,full_time,2021-08-28,2026-11-21,terminated
+1870,3,Amanda,Smith,male,Business Analyst,full_time,2022-06-10,2026-09-09,terminated
+1871,1,Cameron,Santiago,female,Department Manager,full_time,2022-04-05,2026-01-02,terminated
+1872,9,Kim,Hancock,male,Financial Analyst,part_time,2022-09-12,2026-03-27,terminated
+1873,10,Roger,Garcia,male,Marketing Specialist,full_time,2023-12-12,2026-12-01,terminated
+1874,1,Amanda,Park,male,Marketing Specialist,full_time,2021-08-11,2026-02-01,terminated
+1875,5,Theresa,Rowe,female,Business Analyst,full_time,2023-12-29,2026-04-02,terminated
+1876,2,Deborah,Case,male,HR Specialist,full_time,2022-06-08,2026-10-18,terminated
+1877,5,Julie,Hernandez,female,HR Specialist,full_time,2021-12-30,2026-08-28,terminated
+1878,9,Stephen,Rivera,male,Software Engineer,contract,2020-09-22,2026-11-27,terminated
+1879,1,Christopher,Brown,female,Accountant,full_time,2023-10-06,2026-03-24,terminated
+1880,1,Laura,Grant,male,Sales Executive,contract,2020-12-29,2026-01-01,terminated
+1881,7,Bailey,Perez,male,Project Manager,full_time,2023-12-17,2026-08-04,terminated
+1882,8,Jonathan,Hughes,female,Data Analyst,full_time,2022-08-26,2026-08-15,terminated
+1883,6,Crystal,Hamilton,male,HR Specialist,full_time,2020-11-23,2026-09-23,terminated
+1884,1,Andre,Nunez,male,Marketing Specialist,part_time,2021-04-22,2026-09-23,terminated
+1885,9,Amanda,May,female,Marketing Specialist,full_time,2022-05-18,2026-03-11,terminated
+1886,4,Christine,Avila,female,Data Analyst,full_time,2020-01-23,2026-01-25,terminated
+1887,7,Brenda,Haynes,female,Department Manager,full_time,2022-12-20,2026-08-10,terminated
+1888,12,Charles,Reilly,female,Marketing Specialist,contract,2021-03-01,2026-06-24,terminated
+1889,4,Daniel,Buchanan,male,Sales Executive,contract,2022-03-03,2026-09-21,terminated
+1890,10,Kevin,Miller,male,IT Support Specialist,full_time,2021-04-22,2026-02-15,terminated
+1891,12,Kathy,Kim,male,Operations Manager,part_time,2023-02-28,2026-09-28,terminated
+1892,3,Randall,Guerrero,female,Accountant,full_time,2020-01-17,2026-05-04,terminated
+1893,1,Thomas,Ferguson,male,Business Analyst,contract,2022-07-26,2026-08-17,terminated
+1894,2,Derek,Myers,female,Sales Executive,contract,2022-08-05,2026-01-13,terminated
+1895,1,Lauren,Gardner,male,IT Support Specialist,full_time,2021-12-21,2026-07-18,terminated
+1896,10,Susan,Thomas,female,Product Manager,full_time,2020-02-09,2026-11-12,terminated
+1897,10,Erica,Sloan,female,Data Analyst,part_time,2022-05-10,2026-06-01,terminated
+1898,1,Laura,Daniel,male,Accountant,full_time,2021-06-22,2026-06-02,terminated
+1899,7,Nathan,Herring,male,Project Manager,full_time,2021-12-26,2026-08-30,terminated
+1900,1,Angela,Peters,male,Software Engineer,full_time,2021-12-02,2026-11-25,terminated
+1901,6,David,Smith,female,Operations Manager,full_time,2021-09-30,2026-02-25,terminated
+1902,8,Candice,Medina,male,IT Support Specialist,full_time,2020-08-11,2026-02-21,terminated
+1903,5,Stacey,Torres,female,IT Support Specialist,part_time,2020-02-26,2026-07-29,terminated
+1904,5,Kaitlin,Berger,male,Sales Executive,full_time,2022-02-06,2026-07-29,terminated
+1905,1,Maurice,Gutierrez,male,Software Engineer,full_time,2021-07-26,2026-05-21,terminated
+1906,4,Debbie,Hunt,female,Accountant,full_time,2021-04-12,2026-01-12,terminated
+1907,7,Eugene,Walker,female,Project Manager,part_time,2022-08-30,2026-09-28,terminated
+1908,8,Mary,Lee,male,Department Manager,full_time,2021-11-06,2026-02-02,terminated
+1909,5,Howard,Marsh,female,Accountant,full_time,2020-11-16,2026-09-23,terminated
+1910,10,Melissa,York,male,Data Analyst,full_time,2021-03-21,2026-01-21,terminated
+1911,2,Sarah,Gamble,male,Operations Manager,full_time,2021-06-20,2026-07-24,terminated
+1912,6,Steven,Dunn,female,Accountant,contract,2020-09-29,2026-01-06,terminated
+1913,11,Kelly,Jones,female,Software Engineer,contract,2021-12-02,2026-05-27,terminated
+1914,11,Corey,Swanson,male,HR Specialist,full_time,2021-02-18,2026-05-19,terminated
+1915,12,Tony,Rivera,male,Financial Analyst,full_time,2022-05-18,2026-11-01,terminated
+1916,5,David,Rios,female,Operations Manager,full_time,2020-02-05,2026-10-06,terminated
+1917,2,Craig,Harvey,male,Project Manager,contract,2020-02-27,2026-04-27,terminated
+1918,7,Rachel,Stewart,male,Marketing Specialist,full_time,2020-03-19,2026-06-22,terminated
+1919,7,Shannon,Jensen,male,Financial Analyst,full_time,2020-10-21,2026-04-29,terminated
+1920,4,Kevin,Silva,female,Data Analyst,full_time,2022-04-27,2026-07-26,terminated
+1921,8,Ariana,Diaz,female,Financial Analyst,part_time,2020-05-18,2026-06-01,terminated
+1922,10,Leslie,Patterson,female,Accountant,full_time,2021-05-25,2026-05-06,terminated
+1923,3,Adam,Sanchez,female,Project Manager,full_time,2020-07-28,2026-07-31,terminated
+1924,12,Jeffrey,Singh,male,Business Analyst,full_time,2020-06-16,2026-07-06,terminated
+1925,11,Ryan,Larsen,female,Marketing Specialist,part_time,2021-03-07,2026-06-15,terminated
+1926,2,Dennis,Quinn,male,Department Manager,part_time,2023-01-19,2026-06-26,terminated
+1927,8,Natalie,Ford,male,Accountant,full_time,2023-01-15,2026-02-26,terminated
+1928,5,Michael,Torres,female,Business Analyst,full_time,2022-11-28,2026-06-18,terminated
+1929,1,Andrea,Thompson,female,Department Manager,contract,2020-06-29,2026-02-11,terminated
+1930,6,Catherine,Wilkinson,female,Data Analyst,full_time,2021-04-13,2026-06-14,terminated
+1931,8,Michele,Taylor,female,IT Support Specialist,full_time,2022-12-10,2026-01-06,terminated
+1932,7,Amanda,Baker,male,Data Engineer,contract,2023-01-01,2026-06-15,terminated
+1933,11,Olivia,Jones,male,Business Analyst,full_time,2021-01-29,2026-05-15,terminated
+1934,11,Charles,Smith,female,Product Manager,contract,2021-05-23,2026-11-26,terminated
+1935,2,William,Johnson,female,Marketing Specialist,full_time,2020-05-19,2026-08-31,terminated
+1936,1,Bonnie,Sullivan,male,Sales Executive,contract,2022-05-29,2026-03-16,terminated
+1937,11,Brittany,Escobar,female,Marketing Specialist,full_time,2021-05-21,2026-11-30,terminated
+1938,1,Andrea,Stephens,male,Marketing Specialist,full_time,2021-04-26,2026-02-16,terminated
+1939,3,Yolanda,Kennedy,male,Software Engineer,contract,2022-05-24,2026-03-14,terminated
+1940,2,Kimberly,Diaz,female,Accountant,full_time,2021-06-25,2026-01-29,terminated
+1941,9,Jeffrey,Barton,female,Data Analyst,full_time,2021-02-18,2026-06-23,terminated
+1942,5,Jessica,Carter,male,Project Manager,full_time,2022-02-06,2026-08-17,terminated
+1943,6,Steven,Dixon,male,Operations Manager,full_time,2020-07-26,2026-03-17,terminated
+1944,12,Randy,Shaw,male,Software Engineer,full_time,2022-11-24,2026-08-16,terminated
+1945,2,Elaine,Charles,female,IT Support Specialist,contract,2021-12-05,2026-05-14,terminated
+1946,9,Lindsay,Mendez,female,HR Specialist,full_time,2023-07-19,2026-05-23,terminated
+1947,6,Gabriel,Palmer,male,Accountant,full_time,2021-02-08,2026-07-28,terminated
+1948,2,Sean,White,female,Software Engineer,full_time,2020-11-21,2026-02-21,terminated
+1949,7,Stacy,Hopkins,male,Department Manager,full_time,2023-06-17,2026-07-21,terminated
+1950,11,Tammy,Fitzgerald,male,Accountant,part_time,2022-11-13,2026-08-22,terminated
+1951,10,Timothy,Howard,other,IT Support Specialist,full_time,2021-01-25,2026-09-07,terminated
+1952,3,Jeffery,Freeman,female,Data Engineer,full_time,2021-09-29,2026-09-08,terminated
+1953,10,Bryan,Wood,male,Product Manager,full_time,2020-04-14,2026-09-09,terminated
+1954,9,Brad,Clark,female,Project Manager,part_time,2020-05-11,2026-04-04,terminated
+1955,6,Rebecca,Ward,male,Operations Manager,full_time,2022-05-06,2026-05-21,terminated
+1956,7,Terry,Gibson,male,Product Manager,contract,2021-05-12,2026-03-29,terminated
+1957,5,Brandon,Hooper,female,Financial Analyst,full_time,2022-10-20,2026-03-22,terminated
+1958,1,Mario,Padilla,female,Financial Analyst,full_time,2022-09-28,2026-08-04,terminated
+1959,11,Adrienne,Gallegos,female,Accountant,full_time,2022-08-01,2026-01-23,terminated
+1960,4,Mary,Baker,male,Project Manager,part_time,2022-01-11,2026-07-03,terminated
+1961,12,Amy,Thompson,female,Financial Analyst,contract,2023-05-28,2026-08-31,terminated
+1962,9,Desiree,Diaz,male,Department Manager,full_time,2023-12-07,2026-07-19,terminated
+1963,1,Denise,Houston,male,Operations Manager,full_time,2021-09-18,2026-08-29,terminated
+1964,3,Zachary,Bennett,male,Product Manager,full_time,2020-07-24,2026-05-03,terminated
+1965,6,Rebecca,Black,male,Marketing Specialist,full_time,2023-02-13,2026-07-13,terminated
+1966,11,Michael,Parrish,female,Business Analyst,full_time,2020-11-28,2026-06-30,terminated
+1967,11,Tommy,Olson,male,Marketing Specialist,contract,2022-12-11,2026-09-17,terminated
+1968,10,Cassandra,Shaw,female,Data Analyst,full_time,2021-03-05,2026-07-08,terminated
+1969,1,Don,Martin,other,Financial Analyst,contract,2023-01-11,2026-09-21,terminated
+1970,5,Chris,Schneider,male,Quality Analyst,full_time,2022-04-14,2026-04-02,terminated
+1971,10,Jason,Lopez,male,Data Analyst,full_time,2020-10-07,2026-07-20,terminated
+1972,1,Michael,Love,female,HR Specialist,full_time,2023-09-23,2026-02-12,terminated
+1973,2,David,Hall,female,IT Support Specialist,full_time,2023-02-04,2026-09-24,terminated
+1974,7,Lisa,Cortez,female,Quality Analyst,contract,2023-07-23,2026-10-17,terminated
+1975,3,Timothy,Mendoza,female,Operations Manager,full_time,2022-01-23,2026-07-20,terminated
+1976,2,Jason,Martin,male,Data Analyst,full_time,2023-05-06,2026-09-29,terminated
+1977,12,Martha,Johnson,male,Department Manager,full_time,2022-02-24,2026-01-25,terminated
+1978,10,Bradley,Berry,male,Department Manager,full_time,2022-12-29,2026-03-23,terminated
+1979,1,Evan,Soto,other,Project Manager,contract,2022-02-03,2026-01-10,terminated
+1980,12,Benjamin,Armstrong,male,Operations Manager,full_time,2023-03-25,2026-04-23,terminated
+1981,1,Brian,Scott,female,HR Specialist,contract,2021-01-31,2026-07-20,terminated
+1982,8,Hector,Mullen,male,HR Specialist,full_time,2023-03-30,2026-01-01,terminated
+1983,7,Carol,Elliott,male,Data Engineer,full_time,2022-02-15,2026-02-25,terminated
+1984,3,Andrew,Ball,female,Product Manager,full_time,2021-01-16,2026-10-25,terminated
+1985,6,Dorothy,Campbell,other,HR Specialist,contract,2021-08-14,2026-01-29,terminated
+1986,4,Christopher,Cole,female,Accountant,full_time,2020-08-13,2026-05-08,terminated
+1987,4,Victoria,Dillon,male,HR Specialist,full_time,2023-12-02,2026-11-25,terminated
+1988,1,George,Greer,female,Marketing Specialist,full_time,2020-02-28,2026-02-11,terminated
+1989,4,Carolyn,Norton,male,Sales Executive,full_time,2023-10-12,2026-07-15,terminated
+1990,2,Lori,White,male,Data Analyst,part_time,2020-04-11,2026-04-02,terminated
+1991,7,Donna,Baker,male,Department Manager,full_time,2023-07-13,2026-08-30,terminated
+1992,10,Jennifer,Cooper,male,HR Specialist,full_time,2020-05-15,2026-08-11,terminated
+1993,5,Shawn,Garza,male,Sales Executive,contract,2020-12-30,2026-09-24,terminated
+1994,4,Jerry,Cruz,female,Department Manager,part_time,2021-08-06,2026-02-08,terminated
+1995,11,Daniel,Harris,female,HR Specialist,part_time,2021-07-28,2026-09-24,terminated
+1996,3,Michele,Gordon,male,Accountant,full_time,2020-09-03,2026-09-07,terminated
+1997,9,Robert,Hernandez,female,Project Manager,part_time,2021-07-19,2026-06-10,terminated
+1998,1,Cole,Alvarez,male,HR Specialist,full_time,2023-08-23,2026-08-15,terminated
+1999,10,Christina,Williams,male,Data Analyst,full_time,2020-04-24,2026-03-20,terminated
+2000,11,Kristen,Gordon,male,Data Analyst,full_time,2023-04-25,2026-07-11,terminated

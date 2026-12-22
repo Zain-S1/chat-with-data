@@ -1,0 +1,501 @@
+product_id,product_name,category,brand,unit_price,cost_price,stock_quantity,is_active
+1,Nova Jeans 1,Clothing,HomeWorks,1292.01,627.82,404,True
+2,PrimeTech Football 2,Sports,HomeWorks,1353.07,1054.19,216,True
+3,PrimeTech Skincare 3,Beauty,UrbanEdge,265.69,190.39,393,True
+4,PrimeTech Fitness Equipment 4,Sports,EverFit,1196.81,884.38,15,True
+5,Vertex Fitness Equipment 5,Sports,UrbanEdge,160.99,111.14,335,True
+6,UrbanEdge Desk 6,Home,UrbanEdge,581.84,325.71,331,True
+7,EverFit Shoes 7,Clothing,Vertex,1276.65,549.07,107,True
+8,Vertex Phone 8,Electronics,HomeWorks,1106.87,415.09,196,True
+9,PureLife Perfume 9,Beauty,Nova,486.45,192.21,256,True
+10,Nova Tablet 10,Electronics,UrbanEdge,651.38,327.23,330,False
+11,PureLife Cookware 11,Home,EverFit,317.97,185.29,282,True
+12,PureLife Haircare 12,Beauty,Vertex,177.41,127.44,440,True
+13,Vertex Jeans 13,Clothing,PureLife,773.02,460.06,88,True
+14,PureLife Jacket 14,Clothing,EverFit,1261.51,902.58,24,True
+15,Vertex Skincare 15,Beauty,PureLife,1333.57,571.11,313,True
+16,EverFit Desk 16,Home,PureLife,130.07,87.40,313,True
+17,EverFit Perfume 17,Beauty,PrimeTech,823.66,408.81,380,True
+18,UrbanEdge Shoes 18,Clothing,Nova,1254.61,873.49,91,True
+19,HomeWorks Chair 19,Home,HomeWorks,208.30,92.84,398,True
+20,HomeWorks Tablet 20,Electronics,HomeWorks,1434.97,894.45,415,True
+21,PrimeTech Jacket 21,Clothing,EverFit,367.37,251.54,12,True
+22,EverFit Headphones 22,Electronics,Vertex,408.97,186.93,232,True
+23,PrimeTech Football 23,Sports,HomeWorks,1187.36,944.72,457,True
+24,Nova Training Shoes 24,Sports,HomeWorks,70.82,54.23,221,True
+25,EverFit Jeans 25,Clothing,UrbanEdge,196.90,81.76,400,True
+26,PureLife Desk 26,Home,PureLife,749.05,324.57,87,True
+27,Nova Shoes 27,Clothing,PureLife,1044.39,739.24,250,True
+28,Nova Jacket 28,Clothing,Nova,1014.30,469.00,378,True
+29,Vertex Perfume 29,Beauty,UrbanEdge,932.80,345.90,225,True
+30,Vertex Phone 30,Electronics,PrimeTech,221.70,173.51,156,False
+31,Vertex Lamp 31,Home,Vertex,410.92,298.39,107,True
+32,PrimeTech Haircare 32,Beauty,UrbanEdge,94.83,48.28,315,True
+33,UrbanEdge Skincare 33,Beauty,UrbanEdge,1337.21,914.07,183,True
+34,UrbanEdge Lamp 34,Home,EverFit,355.82,228.68,54,True
+35,HomeWorks Jeans 35,Clothing,EverFit,1116.89,582.76,423,True
+36,UrbanEdge Fitness Equipment 36,Sports,Nova,1414.00,521.96,281,True
+37,PureLife Jeans 37,Clothing,Vertex,233.64,164.99,300,False
+38,Nova Chair 38,Home,HomeWorks,626.92,450.59,110,True
+39,PrimeTech T-Shirt 39,Clothing,Vertex,435.85,216.51,151,True
+40,Vertex Fitness Equipment 40,Sports,EverFit,1301.99,510.80,75,True
+41,PrimeTech T-Shirt 41,Clothing,HomeWorks,1447.03,913.14,391,True
+42,HomeWorks Fitness Equipment 42,Sports,EverFit,441.88,325.58,157,True
+43,UrbanEdge Shoes 43,Clothing,Nova,355.05,223.51,338,True
+44,EverFit Chair 44,Home,EverFit,1338.30,934.23,0,True
+45,HomeWorks Lamp 45,Home,Vertex,720.15,472.53,251,True
+46,PrimeTech Jeans 46,Clothing,Vertex,1036.83,710.54,65,True
+47,Vertex Desk 47,Home,EverFit,1104.23,515.74,253,True
+48,HomeWorks Shoes 48,Clothing,PrimeTech,923.90,582.32,367,True
+49,PureLife Perfume 49,Beauty,PrimeTech,1261.35,492.72,480,True
+50,PureLife Tablet 50,Electronics,PrimeTech,96.34,46.47,291,True
+51,UrbanEdge Shoes 51,Clothing,Vertex,1212.21,897.12,120,True
+52,HomeWorks Phone 52,Electronics,UrbanEdge,742.16,321.94,99,True
+53,Vertex Jeans 53,Clothing,EverFit,308.05,175.27,130,True
+54,PrimeTech Lamp 54,Home,Vertex,661.33,264.21,13,True
+55,PureLife Football 55,Sports,UrbanEdge,649.28,246.81,340,True
+56,UrbanEdge Fitness Equipment 56,Sports,HomeWorks,418.17,295.82,433,False
+57,Nova Fitness Equipment 57,Sports,PrimeTech,1205.71,935.88,408,True
+58,Vertex Skincare 58,Beauty,Vertex,724.48,304.32,389,True
+59,Nova Fitness Equipment 59,Sports,Nova,1362.78,921.61,256,False
+60,Nova Skincare 60,Beauty,HomeWorks,784.57,343.87,39,False
+61,UrbanEdge T-Shirt 61,Clothing,HomeWorks,1051.32,751.01,123,True
+62,PrimeTech Haircare 62,Beauty,HomeWorks,783.84,569.04,319,True
+63,Vertex Jacket 63,Clothing,PrimeTech,1182.05,607.59,368,True
+64,PureLife Perfume 64,Beauty,PureLife,704.23,265.66,227,True
+65,HomeWorks Fitness Equipment 65,Sports,PrimeTech,414.74,206.17,38,False
+66,UrbanEdge Football 66,Sports,PrimeTech,1495.32,591.32,289,True
+67,HomeWorks Cookware 67,Home,UrbanEdge,711.06,250.12,283,True
+68,HomeWorks Football 68,Sports,Nova,374.83,165.75,450,True
+69,Vertex Phone 69,Electronics,HomeWorks,114.00,67.93,82,True
+70,PrimeTech Cookware 70,Home,UrbanEdge,148.43,80.36,231,True
+71,HomeWorks Phone 71,Electronics,UrbanEdge,1075.09,808.88,368,True
+72,Nova Perfume 72,Beauty,Vertex,1496.52,731.15,335,True
+73,EverFit Fitness Equipment 73,Sports,Nova,1177.13,766.45,442,True
+74,PureLife Shoes 74,Clothing,Vertex,1096.02,663.28,148,True
+75,Nova Tablet 75,Electronics,HomeWorks,748.03,578.71,163,True
+76,Vertex Jeans 76,Clothing,UrbanEdge,1481.74,542.92,177,True
+77,UrbanEdge Football 77,Sports,Nova,167.59,126.43,416,True
+78,UrbanEdge Perfume 78,Beauty,HomeWorks,10.59,4.73,308,True
+79,UrbanEdge Perfume 79,Beauty,PureLife,401.28,294.64,277,True
+80,PureLife Shoes 80,Clothing,PureLife,137.85,64.70,481,True
+81,PrimeTech Chair 81,Home,HomeWorks,294.25,124.80,344,True
+82,UrbanEdge Haircare 82,Beauty,Nova,854.87,364.69,179,True
+83,PureLife Tablet 83,Electronics,PrimeTech,1017.61,720.75,374,True
+84,EverFit T-Shirt 84,Clothing,UrbanEdge,1245.37,900.47,165,True
+85,UrbanEdge Training Shoes 85,Sports,UrbanEdge,680.24,404.25,7,True
+86,Vertex Perfume 86,Beauty,Nova,150.12,101.30,18,True
+87,HomeWorks Shoes 87,Clothing,PureLife,1417.56,1088.94,402,True
+88,PrimeTech Laptop 88,Electronics,EverFit,715.35,412.90,477,True
+89,Vertex Football 89,Sports,EverFit,1454.16,967.19,133,False
+90,EverFit Training Shoes 90,Sports,PrimeTech,695.39,393.34,462,True
+91,HomeWorks Jeans 91,Clothing,UrbanEdge,834.89,625.31,57,True
+92,PureLife Haircare 92,Beauty,HomeWorks,1040.32,526.12,179,True
+93,EverFit Desk 93,Home,UrbanEdge,288.04,201.41,27,True
+94,Vertex T-Shirt 94,Clothing,Nova,897.89,331.73,64,True
+95,PrimeTech Skincare 95,Beauty,HomeWorks,824.73,531.92,447,True
+96,PrimeTech Jacket 96,Clothing,PrimeTech,214.25,152.18,55,True
+97,UrbanEdge T-Shirt 97,Clothing,Vertex,437.18,268.41,63,True
+98,Nova Cookware 98,Home,PrimeTech,467.90,291.79,176,True
+99,Nova Jacket 99,Clothing,Vertex,1114.74,839.35,207,True
+100,PureLife Fitness Equipment 100,Sports,EverFit,117.79,57.30,176,True
+101,Vertex Training Shoes 101,Sports,Nova,461.92,248.27,499,True
+102,Vertex Fitness Equipment 102,Sports,UrbanEdge,634.25,418.36,54,True
+103,HomeWorks Football 103,Sports,Vertex,1145.41,915.37,187,True
+104,EverFit Chair 104,Home,PrimeTech,378.99,229.68,115,True
+105,HomeWorks Skincare 105,Beauty,Nova,845.29,457.77,63,True
+106,EverFit Haircare 106,Beauty,PrimeTech,471.76,334.52,255,True
+107,Vertex Tablet 107,Electronics,Vertex,183.62,72.16,473,True
+108,EverFit Lamp 108,Home,Nova,889.39,325.27,295,False
+109,EverFit Chair 109,Home,PrimeTech,710.68,321.51,271,True
+110,EverFit Skincare 110,Beauty,Vertex,612.77,312.26,374,True
+111,PrimeTech Haircare 111,Beauty,PureLife,1010.52,626.19,326,True
+112,Vertex Desk 112,Home,UrbanEdge,936.85,432.78,27,False
+113,Vertex Skincare 113,Beauty,EverFit,550.19,344.15,460,True
+114,PureLife Haircare 114,Beauty,PureLife,775.75,454.82,182,True
+115,Vertex Skincare 115,Beauty,HomeWorks,1221.75,579.05,376,True
+116,Vertex Chair 116,Home,Nova,862.03,319.93,291,True
+117,UrbanEdge Football 117,Sports,UrbanEdge,266.07,176.24,54,True
+118,Nova Headphones 118,Electronics,EverFit,869.57,416.58,68,True
+119,Nova Headphones 119,Electronics,PrimeTech,972.99,578.25,241,True
+120,Nova Skincare 120,Beauty,Nova,1182.07,599.56,344,True
+121,UrbanEdge Jeans 121,Clothing,Vertex,938.86,617.21,13,True
+122,UrbanEdge Training Shoes 122,Sports,Vertex,1404.96,820.68,108,True
+123,PrimeTech Lamp 123,Home,HomeWorks,978.81,567.40,15,True
+124,Vertex Shoes 124,Clothing,UrbanEdge,1266.20,558.90,104,True
+125,PrimeTech Shoes 125,Clothing,HomeWorks,310.28,150.73,371,True
+126,EverFit Perfume 126,Beauty,PureLife,990.31,625.07,366,True
+127,EverFit Desk 127,Home,PrimeTech,859.49,352.63,441,True
+128,PureLife Haircare 128,Beauty,Nova,343.04,157.85,215,True
+129,PrimeTech Phone 129,Electronics,PrimeTech,718.89,363.40,1,True
+130,EverFit Phone 130,Electronics,PrimeTech,1171.14,823.43,302,True
+131,PureLife Perfume 131,Beauty,PureLife,316.68,232.64,159,True
+132,UrbanEdge Jacket 132,Clothing,Vertex,804.41,564.21,340,True
+133,HomeWorks Shoes 133,Clothing,UrbanEdge,191.83,145.20,321,True
+134,HomeWorks Cookware 134,Home,PrimeTech,420.76,332.43,121,True
+135,Nova Shoes 135,Clothing,UrbanEdge,1220.15,774.72,268,True
+136,PureLife Phone 136,Electronics,EverFit,876.34,312.80,374,True
+137,PrimeTech Jacket 137,Clothing,Nova,107.23,38.89,401,True
+138,Vertex Chair 138,Home,Vertex,1469.17,713.77,127,False
+139,UrbanEdge Skincare 139,Beauty,Nova,1330.40,728.05,394,True
+140,Vertex Haircare 140,Beauty,PrimeTech,1359.50,486.13,310,True
+141,Vertex Shoes 141,Clothing,UrbanEdge,485.91,236.32,414,True
+142,HomeWorks Football 142,Sports,HomeWorks,581.74,459.12,154,True
+143,PrimeTech Cookware 143,Home,HomeWorks,59.15,32.17,357,True
+144,Nova Skincare 144,Beauty,Nova,230.49,166.48,242,True
+145,Nova Tablet 145,Electronics,Vertex,658.82,485.36,376,False
+146,PrimeTech T-Shirt 146,Clothing,UrbanEdge,1148.58,743.89,463,False
+147,EverFit Jeans 147,Clothing,EverFit,383.65,163.72,347,True
+148,PrimeTech Fitness Equipment 148,Sports,EverFit,1165.90,913.44,60,True
+149,EverFit Perfume 149,Beauty,Vertex,1344.91,929.40,305,True
+150,EverFit Skincare 150,Beauty,UrbanEdge,556.26,368.54,257,True
+151,PureLife T-Shirt 151,Clothing,Nova,297.07,170.44,269,True
+152,UrbanEdge Skincare 152,Beauty,UrbanEdge,839.05,317.64,354,True
+153,Vertex Jeans 153,Clothing,EverFit,422.46,221.20,255,True
+154,Nova Football 154,Sports,Vertex,643.83,473.02,237,True
+155,Nova Haircare 155,Beauty,PureLife,760.21,497.00,59,True
+156,Nova Shoes 156,Clothing,Nova,286.12,227.55,290,True
+157,HomeWorks Lamp 157,Home,HomeWorks,365.59,209.37,107,True
+158,Vertex Skincare 158,Beauty,PureLife,509.98,254.71,240,True
+159,Vertex Headphones 159,Electronics,Nova,574.08,444.10,94,True
+160,Nova Fitness Equipment 160,Sports,Nova,752.09,505.87,2,False
+161,EverFit Haircare 161,Beauty,EverFit,979.98,532.13,495,True
+162,PureLife Fitness Equipment 162,Sports,EverFit,1003.26,361.01,27,True
+163,HomeWorks Training Shoes 163,Sports,Vertex,67.74,33.62,487,True
+164,EverFit Cookware 164,Home,HomeWorks,666.98,359.15,12,True
+165,PrimeTech Tablet 165,Electronics,UrbanEdge,784.49,457.06,303,True
+166,EverFit Desk 166,Home,PrimeTech,757.85,564.69,359,True
+167,PrimeTech Cookware 167,Home,Vertex,90.80,70.00,302,True
+168,Nova Fitness Equipment 168,Sports,PureLife,294.79,219.55,475,True
+169,HomeWorks Training Shoes 169,Sports,UrbanEdge,1162.19,631.05,41,False
+170,PrimeTech Laptop 170,Electronics,Nova,1006.11,438.76,497,False
+171,UrbanEdge Perfume 171,Beauty,EverFit,1413.89,1007.27,211,False
+172,PureLife Shoes 172,Clothing,Nova,1366.69,533.64,351,False
+173,Vertex Laptop 173,Electronics,Vertex,399.87,213.39,486,True
+174,EverFit Phone 174,Electronics,HomeWorks,619.54,230.70,197,False
+175,Vertex T-Shirt 175,Clothing,HomeWorks,741.12,292.71,333,False
+176,Vertex Perfume 176,Beauty,Vertex,533.68,424.78,321,True
+177,PrimeTech T-Shirt 177,Clothing,PrimeTech,1471.10,705.71,412,True
+178,Vertex Jacket 178,Clothing,PureLife,732.95,285.84,477,True
+179,HomeWorks Training Shoes 179,Sports,HomeWorks,1251.77,630.47,341,True
+180,UrbanEdge Tablet 180,Electronics,Nova,193.79,83.70,26,True
+181,PrimeTech Phone 181,Electronics,Nova,919.39,669.49,475,True
+182,EverFit Lamp 182,Home,UrbanEdge,1328.43,564.57,188,True
+183,HomeWorks Fitness Equipment 183,Sports,EverFit,1019.72,479.72,322,False
+184,PureLife T-Shirt 184,Clothing,Vertex,488.45,218.63,76,True
+185,PureLife T-Shirt 185,Clothing,UrbanEdge,653.11,254.22,309,True
+186,PureLife Shoes 186,Clothing,EverFit,121.64,80.07,190,True
+187,EverFit Jacket 187,Clothing,Vertex,827.53,318.66,478,True
+188,Vertex Skincare 188,Beauty,Vertex,157.66,96.12,367,True
+189,HomeWorks Perfume 189,Beauty,PureLife,1451.53,671.96,351,True
+190,Nova T-Shirt 190,Clothing,EverFit,1045.19,498.40,123,True
+191,UrbanEdge Headphones 191,Electronics,HomeWorks,90.61,54.87,112,True
+192,PureLife Tablet 192,Electronics,UrbanEdge,405.56,260.77,141,True
+193,EverFit Tablet 193,Electronics,HomeWorks,521.70,328.79,488,True
+194,EverFit Shoes 194,Clothing,UrbanEdge,635.44,289.67,26,True
+195,HomeWorks Chair 195,Home,Vertex,321.21,213.70,228,True
+196,EverFit Headphones 196,Electronics,PrimeTech,551.03,410.41,38,False
+197,UrbanEdge Lamp 197,Home,PrimeTech,1487.66,994.85,42,True
+198,PureLife Football 198,Sports,Vertex,1359.78,830.17,32,True
+199,Vertex Football 199,Sports,PrimeTech,1080.60,430.68,299,True
+200,Vertex Training Shoes 200,Sports,PrimeTech,962.86,484.87,375,True
+201,PrimeTech Perfume 201,Beauty,Vertex,1371.08,620.00,41,True
+202,PureLife Fitness Equipment 202,Sports,Vertex,1227.84,565.09,265,True
+203,EverFit Perfume 203,Beauty,UrbanEdge,643.09,432.97,113,True
+204,Nova Skincare 204,Beauty,HomeWorks,1069.17,706.31,354,False
+205,PureLife Skincare 205,Beauty,UrbanEdge,1383.99,1074.78,322,False
+206,PureLife Cookware 206,Home,PureLife,430.06,343.90,313,True
+207,PureLife Tablet 207,Electronics,PureLife,571.79,228.45,151,True
+208,UrbanEdge Cookware 208,Home,PureLife,1039.02,505.81,259,True
+209,EverFit Tablet 209,Electronics,Nova,759.48,330.90,135,True
+210,EverFit Training Shoes 210,Sports,Nova,1365.43,681.65,451,True
+211,EverFit Jacket 211,Clothing,EverFit,499.11,395.05,355,True
+212,Vertex Fitness Equipment 212,Sports,EverFit,469.09,320.38,384,True
+213,UrbanEdge Perfume 213,Beauty,EverFit,1199.60,741.26,185,True
+214,UrbanEdge Tablet 214,Electronics,PrimeTech,674.56,488.03,141,True
+215,EverFit Lamp 215,Home,UrbanEdge,1254.22,695.47,160,True
+216,Nova Training Shoes 216,Sports,PrimeTech,152.40,77.21,51,True
+217,HomeWorks Football 217,Sports,Nova,108.22,71.77,431,True
+218,PrimeTech Training Shoes 218,Sports,UrbanEdge,504.40,177.85,324,True
+219,Vertex Skincare 219,Beauty,Vertex,1396.44,598.24,16,False
+220,PrimeTech Chair 220,Home,EverFit,14.50,5.60,202,False
+221,EverFit Fitness Equipment 221,Sports,Nova,888.34,433.83,183,True
+222,UrbanEdge Jeans 222,Clothing,HomeWorks,1066.46,707.38,435,False
+223,EverFit Haircare 223,Beauty,PrimeTech,257.89,181.80,464,True
+224,UrbanEdge Perfume 224,Beauty,PureLife,56.28,44.94,465,True
+225,Vertex Chair 225,Home,PureLife,1004.97,364.96,94,True
+226,Vertex Haircare 226,Beauty,PureLife,1302.59,632.05,195,True
+227,Vertex Lamp 227,Home,HomeWorks,914.44,459.11,99,True
+228,Vertex Fitness Equipment 228,Sports,UrbanEdge,114.59,51.21,86,False
+229,PrimeTech Training Shoes 229,Sports,PureLife,546.49,240.28,498,True
+230,Nova Football 230,Sports,HomeWorks,1475.68,648.82,124,True
+231,Nova Skincare 231,Beauty,HomeWorks,787.58,409.52,243,True
+232,UrbanEdge Tablet 232,Electronics,PrimeTech,965.49,723.33,454,False
+233,UrbanEdge Skincare 233,Beauty,Vertex,57.97,36.56,70,True
+234,HomeWorks Lamp 234,Home,EverFit,563.96,401.59,129,False
+235,Nova Fitness Equipment 235,Sports,UrbanEdge,1167.93,622.84,34,False
+236,HomeWorks Fitness Equipment 236,Sports,Nova,156.84,103.07,142,False
+237,PureLife Cookware 237,Home,Vertex,35.34,19.82,23,True
+238,HomeWorks T-Shirt 238,Clothing,PureLife,787.09,558.16,475,True
+239,Nova Laptop 239,Electronics,UrbanEdge,906.37,720.62,391,True
+240,EverFit Perfume 240,Beauty,Vertex,488.90,227.07,92,True
+241,EverFit Lamp 241,Home,HomeWorks,855.32,417.98,365,True
+242,Vertex Jacket 242,Clothing,PureLife,807.74,399.89,318,True
+243,EverFit Haircare 243,Beauty,EverFit,1395.85,619.44,0,True
+244,HomeWorks Perfume 244,Beauty,HomeWorks,1209.07,661.18,320,True
+245,EverFit Skincare 245,Beauty,UrbanEdge,478.72,278.40,412,True
+246,Vertex Training Shoes 246,Sports,EverFit,246.45,185.45,121,False
+247,PureLife Football 247,Sports,HomeWorks,1480.73,640.40,213,False
+248,PureLife Skincare 248,Beauty,Nova,515.86,295.39,55,False
+249,Vertex Headphones 249,Electronics,Nova,1023.15,758.25,7,True
+250,EverFit Perfume 250,Beauty,EverFit,613.49,234.56,194,True
+251,HomeWorks Football 251,Sports,PrimeTech,1140.81,635.60,35,True
+252,HomeWorks Lamp 252,Home,EverFit,1031.46,401.54,412,True
+253,Vertex T-Shirt 253,Clothing,Nova,976.72,763.42,21,False
+254,HomeWorks Football 254,Sports,Vertex,565.91,242.58,409,True
+255,Vertex Haircare 255,Beauty,EverFit,318.02,122.16,329,True
+256,UrbanEdge T-Shirt 256,Clothing,HomeWorks,268.07,206.78,342,True
+257,PureLife Shoes 257,Clothing,PureLife,719.44,351.90,235,True
+258,EverFit Haircare 258,Beauty,PrimeTech,1215.09,705.45,21,True
+259,UrbanEdge Chair 259,Home,Vertex,1089.58,513.55,325,True
+260,UrbanEdge Perfume 260,Beauty,UrbanEdge,1205.83,943.97,112,True
+261,HomeWorks Skincare 261,Beauty,Nova,644.18,351.88,207,True
+262,EverFit Fitness Equipment 262,Sports,Vertex,252.12,141.40,480,False
+263,PureLife Fitness Equipment 263,Sports,HomeWorks,575.25,434.07,483,True
+264,HomeWorks Cookware 264,Home,Nova,984.29,607.04,206,True
+265,HomeWorks Haircare 265,Beauty,Vertex,339.29,149.39,305,True
+266,HomeWorks Laptop 266,Electronics,UrbanEdge,156.33,99.43,72,True
+267,HomeWorks Laptop 267,Electronics,PureLife,1201.64,924.37,390,True
+268,Nova Football 268,Sports,Nova,1284.95,965.47,250,True
+269,HomeWorks Jacket 269,Clothing,Nova,947.89,468.21,4,True
+270,EverFit T-Shirt 270,Clothing,HomeWorks,333.84,240.74,500,True
+271,EverFit Phone 271,Electronics,Nova,1386.35,657.57,447,True
+272,PureLife Chair 272,Home,PrimeTech,636.30,320.40,261,False
+273,PrimeTech Lamp 273,Home,UrbanEdge,1410.91,1056.09,231,True
+274,PrimeTech Skincare 274,Beauty,EverFit,1493.42,859.12,203,True
+275,HomeWorks Jeans 275,Clothing,Vertex,413.93,310.89,325,True
+276,UrbanEdge Tablet 276,Electronics,PrimeTech,804.78,390.71,25,True
+277,PrimeTech Shoes 277,Clothing,Nova,397.54,292.94,42,True
+278,UrbanEdge Chair 278,Home,Nova,24.39,12.62,326,True
+279,Vertex Fitness Equipment 279,Sports,Vertex,64.46,36.53,491,True
+280,PrimeTech Jeans 280,Clothing,PureLife,422.77,258.82,273,True
+281,UrbanEdge Haircare 281,Beauty,Nova,1421.38,1019.95,279,True
+282,PrimeTech Laptop 282,Electronics,EverFit,884.18,464.03,382,True
+283,PureLife Phone 283,Electronics,PrimeTech,187.35,121.50,475,True
+284,EverFit Perfume 284,Beauty,HomeWorks,740.78,486.21,218,True
+285,PureLife Cookware 285,Home,HomeWorks,1101.82,687.40,241,True
+286,PrimeTech Lamp 286,Home,UrbanEdge,1209.97,491.38,63,True
+287,UrbanEdge Shoes 287,Clothing,HomeWorks,1296.50,939.18,453,True
+288,EverFit Headphones 288,Electronics,Vertex,44.26,33.79,242,True
+289,Vertex Skincare 289,Beauty,PrimeTech,1117.81,505.00,414,True
+290,EverFit Jacket 290,Clothing,Nova,1447.28,574.67,63,True
+291,PureLife Shoes 291,Clothing,Vertex,718.32,317.71,238,True
+292,PureLife Fitness Equipment 292,Sports,UrbanEdge,378.72,284.82,443,True
+293,Vertex Jeans 293,Clothing,Nova,717.72,298.35,29,True
+294,HomeWorks Haircare 294,Beauty,PureLife,300.58,238.71,180,True
+295,PureLife Training Shoes 295,Sports,UrbanEdge,1402.86,626.28,474,True
+296,PureLife Fitness Equipment 296,Sports,Nova,584.63,330.58,371,True
+297,PureLife Haircare 297,Beauty,Vertex,136.36,82.46,109,False
+298,HomeWorks Shoes 298,Clothing,EverFit,538.95,427.25,251,True
+299,Nova Chair 299,Home,PureLife,1146.64,684.66,333,True
+300,PureLife Jeans 300,Clothing,Nova,310.15,219.31,493,True
+301,UrbanEdge Shoes 301,Clothing,UrbanEdge,1066.41,436.05,365,True
+302,UrbanEdge Fitness Equipment 302,Sports,PureLife,1443.43,643.67,274,True
+303,UrbanEdge Football 303,Sports,PureLife,899.19,444.21,383,True
+304,HomeWorks Jacket 304,Clothing,Nova,806.15,477.36,242,True
+305,UrbanEdge Cookware 305,Home,Vertex,695.76,498.41,30,True
+306,UrbanEdge Jacket 306,Clothing,PureLife,1404.00,548.05,37,True
+307,UrbanEdge Training Shoes 307,Sports,EverFit,1037.10,740.40,450,True
+308,PrimeTech Phone 308,Electronics,PureLife,1263.00,943.09,200,True
+309,EverFit Fitness Equipment 309,Sports,PrimeTech,752.74,379.43,447,False
+310,PrimeTech Laptop 310,Electronics,Vertex,737.16,418.10,109,True
+311,HomeWorks Lamp 311,Home,EverFit,473.09,327.35,485,True
+312,UrbanEdge Lamp 312,Home,PureLife,1059.21,624.15,129,True
+313,PrimeTech Tablet 313,Electronics,Vertex,24.25,9.20,254,False
+314,UrbanEdge Desk 314,Home,PureLife,140.05,81.42,451,True
+315,PureLife Perfume 315,Beauty,EverFit,897.66,598.56,75,False
+316,Nova Chair 316,Home,UrbanEdge,443.38,171.78,229,True
+317,Vertex Shoes 317,Clothing,Nova,379.61,135.14,405,False
+318,PureLife Skincare 318,Beauty,UrbanEdge,472.16,377.53,399,True
+319,HomeWorks Fitness Equipment 319,Sports,Vertex,1102.87,531.14,112,True
+320,PrimeTech Jeans 320,Clothing,PrimeTech,900.79,387.39,423,True
+321,UrbanEdge Skincare 321,Beauty,HomeWorks,1117.49,455.55,56,True
+322,Vertex Phone 322,Electronics,UrbanEdge,285.19,135.63,12,True
+323,PrimeTech Chair 323,Home,HomeWorks,36.71,14.80,330,True
+324,HomeWorks Shoes 324,Clothing,PrimeTech,528.85,394.50,311,True
+325,EverFit Headphones 325,Electronics,EverFit,317.46,209.49,332,True
+326,UrbanEdge Desk 326,Home,UrbanEdge,998.83,593.12,55,True
+327,UrbanEdge Skincare 327,Beauty,HomeWorks,77.39,27.77,66,True
+328,Vertex Laptop 328,Electronics,PrimeTech,214.68,153.26,73,True
+329,PrimeTech Perfume 329,Beauty,Nova,1393.30,798.38,335,True
+330,HomeWorks Jeans 330,Clothing,PureLife,918.21,440.98,418,False
+331,PureLife Skincare 331,Beauty,HomeWorks,1043.38,747.10,245,True
+332,PrimeTech Haircare 332,Beauty,Vertex,65.35,28.99,313,True
+333,Vertex Phone 333,Electronics,HomeWorks,1120.92,515.73,255,True
+334,PureLife T-Shirt 334,Clothing,UrbanEdge,699.05,448.60,247,True
+335,Vertex Shoes 335,Clothing,UrbanEdge,105.65,42.30,184,True
+336,PureLife Shoes 336,Clothing,Nova,181.41,95.04,443,True
+337,HomeWorks Laptop 337,Electronics,HomeWorks,208.96,106.60,311,True
+338,Vertex Fitness Equipment 338,Sports,EverFit,1283.05,605.13,255,True
+339,PureLife Skincare 339,Beauty,Nova,1018.05,623.39,75,True
+340,UrbanEdge Training Shoes 340,Sports,PureLife,882.98,386.68,393,False
+341,Nova Perfume 341,Beauty,Vertex,679.52,268.66,327,True
+342,PrimeTech Training Shoes 342,Sports,EverFit,528.38,295.62,322,True
+343,EverFit T-Shirt 343,Clothing,HomeWorks,1491.87,831.38,273,True
+344,EverFit Lamp 344,Home,UrbanEdge,1302.70,617.40,315,True
+345,HomeWorks T-Shirt 345,Clothing,UrbanEdge,200.42,105.67,78,True
+346,Vertex Chair 346,Home,EverFit,974.30,425.79,439,True
+347,EverFit Football 347,Sports,Nova,920.48,592.93,248,True
+348,HomeWorks Haircare 348,Beauty,Vertex,1421.41,1115.29,423,True
+349,HomeWorks Haircare 349,Beauty,HomeWorks,959.38,718.65,307,True
+350,Nova Training Shoes 350,Sports,HomeWorks,1416.87,1101.17,323,True
+351,EverFit Lamp 351,Home,PureLife,852.04,429.54,338,True
+352,UrbanEdge Jeans 352,Clothing,Vertex,844.85,495.57,231,True
+353,PureLife Haircare 353,Beauty,EverFit,619.86,306.11,19,False
+354,Nova Tablet 354,Electronics,Vertex,136.80,90.08,212,True
+355,Vertex Haircare 355,Beauty,EverFit,897.31,710.82,72,True
+356,HomeWorks Tablet 356,Electronics,HomeWorks,362.55,197.79,258,True
+357,Vertex Jacket 357,Clothing,Nova,141.59,49.73,80,True
+358,PrimeTech Desk 358,Home,HomeWorks,744.58,269.96,372,True
+359,EverFit Desk 359,Home,PureLife,892.24,485.26,295,True
+360,EverFit Training Shoes 360,Sports,UrbanEdge,856.08,467.62,215,True
+361,EverFit Training Shoes 361,Sports,PureLife,1109.23,493.23,363,True
+362,HomeWorks Fitness Equipment 362,Sports,EverFit,447.43,166.44,330,True
+363,Vertex Cookware 363,Home,Nova,95.57,69.82,284,False
+364,Vertex Perfume 364,Beauty,Vertex,46.54,19.64,452,True
+365,Vertex Skincare 365,Beauty,PrimeTech,1123.81,740.70,455,True
+366,HomeWorks Jacket 366,Clothing,UrbanEdge,868.86,309.47,382,True
+367,HomeWorks Chair 367,Home,PrimeTech,465.54,190.36,412,True
+368,EverFit Chair 368,Home,HomeWorks,1424.32,756.20,173,True
+369,PrimeTech Chair 369,Home,EverFit,166.19,80.59,329,True
+370,UrbanEdge T-Shirt 370,Clothing,PureLife,1007.81,399.94,80,True
+371,EverFit Tablet 371,Electronics,Nova,929.72,347.69,313,True
+372,UrbanEdge Training Shoes 372,Sports,EverFit,7.00,4.85,11,True
+373,Vertex Shoes 373,Clothing,HomeWorks,961.41,375.20,53,True
+374,PrimeTech Training Shoes 374,Sports,PrimeTech,440.22,267.64,29,True
+375,HomeWorks Haircare 375,Beauty,EverFit,1057.58,591.23,481,True
+376,HomeWorks Lamp 376,Home,Vertex,1403.75,529.02,153,True
+377,Nova Phone 377,Electronics,PrimeTech,1340.66,842.04,143,True
+378,HomeWorks Football 378,Sports,Vertex,887.40,668.27,43,True
+379,PrimeTech Football 379,Sports,HomeWorks,1376.60,703.18,103,True
+380,PureLife Tablet 380,Electronics,Nova,578.59,462.04,468,True
+381,Nova Phone 381,Electronics,EverFit,768.64,452.86,431,True
+382,EverFit T-Shirt 382,Clothing,Vertex,340.79,256.30,226,True
+383,PrimeTech Jeans 383,Clothing,Nova,827.52,453.82,384,True
+384,UrbanEdge Training Shoes 384,Sports,EverFit,88.47,36.50,0,True
+385,HomeWorks Phone 385,Electronics,PrimeTech,809.69,581.40,369,True
+386,Vertex Fitness Equipment 386,Sports,Vertex,882.84,415.80,72,True
+387,Nova Haircare 387,Beauty,Nova,1229.07,618.30,265,True
+388,PureLife Desk 388,Home,PureLife,1369.68,831.75,426,True
+389,HomeWorks Cookware 389,Home,PrimeTech,115.42,51.97,489,False
+390,Vertex Cookware 390,Home,Nova,931.66,486.29,114,True
+391,PureLife Shoes 391,Clothing,EverFit,570.90,451.82,424,True
+392,UrbanEdge Football 392,Sports,UrbanEdge,91.00,51.24,384,True
+393,HomeWorks Cookware 393,Home,EverFit,1124.74,551.72,443,True
+394,PrimeTech Headphones 394,Electronics,HomeWorks,551.73,290.81,6,True
+395,Vertex Fitness Equipment 395,Sports,PrimeTech,629.26,472.89,43,False
+396,Nova Skincare 396,Beauty,Nova,1488.01,1022.29,453,False
+397,UrbanEdge Fitness Equipment 397,Sports,HomeWorks,345.11,144.70,29,True
+398,Nova Chair 398,Home,HomeWorks,338.51,189.28,284,True
+399,PrimeTech Jeans 399,Clothing,Nova,1206.18,783.48,342,True
+400,Vertex Football 400,Sports,HomeWorks,273.69,188.81,100,True
+401,Nova Headphones 401,Electronics,Nova,138.38,60.36,479,True
+402,PureLife T-Shirt 402,Clothing,Nova,1423.76,799.80,319,True
+403,UrbanEdge T-Shirt 403,Clothing,Nova,1308.16,1030.65,312,True
+404,PureLife Lamp 404,Home,Vertex,1159.69,658.96,333,True
+405,Nova Jacket 405,Clothing,PrimeTech,1110.60,411.49,400,True
+406,Vertex Skincare 406,Beauty,Nova,23.52,11.04,291,True
+407,Nova Fitness Equipment 407,Sports,UrbanEdge,702.72,423.33,271,True
+408,Vertex Cookware 408,Home,HomeWorks,249.90,104.01,72,True
+409,PureLife Chair 409,Home,HomeWorks,1499.96,620.21,19,True
+410,Nova Cookware 410,Home,Nova,1409.35,1041.44,193,True
+411,UrbanEdge Headphones 411,Electronics,UrbanEdge,1429.90,946.63,144,True
+412,PureLife T-Shirt 412,Clothing,HomeWorks,838.00,642.28,202,True
+413,Nova Haircare 413,Beauty,PureLife,1182.87,844.42,284,True
+414,PrimeTech Chair 414,Home,HomeWorks,552.53,274.39,8,True
+415,UrbanEdge Haircare 415,Beauty,PrimeTech,1182.81,424.58,139,True
+416,Nova Perfume 416,Beauty,HomeWorks,1408.64,994.06,413,True
+417,PrimeTech Tablet 417,Electronics,HomeWorks,535.15,289.19,469,True
+418,EverFit Chair 418,Home,PureLife,1379.11,660.50,258,True
+419,Vertex Phone 419,Electronics,Vertex,663.39,446.78,48,True
+420,PrimeTech Headphones 420,Electronics,EverFit,1196.87,699.74,430,False
+421,HomeWorks Jeans 421,Clothing,PureLife,365.39,269.33,495,True
+422,Vertex Perfume 422,Beauty,Vertex,1104.57,388.16,219,True
+423,PureLife Training Shoes 423,Sports,EverFit,315.45,119.70,393,True
+424,PrimeTech Cookware 424,Home,HomeWorks,877.72,324.15,482,True
+425,UrbanEdge Perfume 425,Beauty,HomeWorks,786.61,483.79,494,True
+426,PrimeTech Tablet 426,Electronics,EverFit,1173.31,782.41,191,True
+427,UrbanEdge Tablet 427,Electronics,PureLife,313.92,243.32,51,True
+428,HomeWorks Tablet 428,Electronics,Vertex,405.13,176.33,296,True
+429,Nova Fitness Equipment 429,Sports,Nova,1386.64,815.89,31,True
+430,PureLife Fitness Equipment 430,Sports,PrimeTech,218.15,112.84,118,True
+431,Nova Fitness Equipment 431,Sports,PrimeTech,1000.19,633.09,184,False
+432,EverFit Headphones 432,Electronics,EverFit,478.81,365.35,485,True
+433,HomeWorks Haircare 433,Beauty,Nova,18.47,10.01,28,True
+434,Nova Fitness Equipment 434,Sports,Nova,895.77,406.25,366,True
+435,PureLife Desk 435,Home,UrbanEdge,750.83,382.17,129,True
+436,HomeWorks Perfume 436,Beauty,Vertex,790.55,541.31,431,True
+437,PureLife Haircare 437,Beauty,Nova,474.70,345.29,291,True
+438,EverFit Cookware 438,Home,Nova,493.13,387.91,148,True
+439,Vertex Phone 439,Electronics,PrimeTech,773.87,362.95,307,True
+440,Vertex Headphones 440,Electronics,PrimeTech,856.43,394.10,5,True
+441,EverFit Football 441,Sports,UrbanEdge,108.31,69.78,150,True
+442,PrimeTech Jeans 442,Clothing,Vertex,1343.30,520.14,405,True
+443,Vertex Haircare 443,Beauty,Vertex,1188.76,687.40,268,True
+444,Vertex Jacket 444,Clothing,Nova,481.23,346.53,159,True
+445,EverFit Chair 445,Home,UrbanEdge,471.94,216.24,30,True
+446,EverFit Perfume 446,Beauty,Vertex,607.01,361.50,186,True
+447,HomeWorks Perfume 447,Beauty,PureLife,1325.21,967.59,377,True
+448,EverFit Desk 448,Home,PrimeTech,1068.70,623.32,33,True
+449,Nova Phone 449,Electronics,HomeWorks,910.50,364.68,468,True
+450,UrbanEdge Fitness Equipment 450,Sports,PrimeTech,127.56,52.66,21,True
+451,PureLife Football 451,Sports,UrbanEdge,1302.49,1038.72,98,True
+452,Vertex Skincare 452,Beauty,PrimeTech,742.74,368.77,122,True
+453,UrbanEdge Perfume 453,Beauty,HomeWorks,481.16,194.08,203,True
+454,Nova Skincare 454,Beauty,PureLife,10.45,4.98,183,True
+455,Vertex Skincare 455,Beauty,HomeWorks,708.09,387.17,366,True
+456,Vertex Headphones 456,Electronics,PrimeTech,1420.64,734.87,285,True
+457,Vertex Laptop 457,Electronics,Nova,1397.70,1102.75,7,True
+458,UrbanEdge Fitness Equipment 458,Sports,PrimeTech,844.23,553.10,64,True
+459,Nova Desk 459,Home,UrbanEdge,294.91,235.16,360,False
+460,UrbanEdge Phone 460,Electronics,UrbanEdge,646.54,342.26,381,True
+461,HomeWorks Tablet 461,Electronics,EverFit,592.98,346.38,44,False
+462,EverFit Fitness Equipment 462,Sports,Vertex,479.14,374.59,324,True
+463,Vertex Fitness Equipment 463,Sports,Vertex,301.41,131.97,1,True
+464,Vertex Chair 464,Home,PrimeTech,1082.21,482.26,383,True
+465,PureLife Football 465,Sports,Nova,1073.30,848.39,372,True
+466,PureLife T-Shirt 466,Clothing,Nova,1266.42,731.90,135,True
+467,PrimeTech Laptop 467,Electronics,PureLife,487.19,218.67,281,True
+468,EverFit Phone 468,Electronics,HomeWorks,1382.91,876.14,399,True
+469,UrbanEdge Laptop 469,Electronics,HomeWorks,565.88,256.38,49,True
+470,EverFit Phone 470,Electronics,UrbanEdge,985.78,546.87,430,True
+471,UrbanEdge Headphones 471,Electronics,Nova,825.84,487.69,453,False
+472,UrbanEdge Haircare 472,Beauty,HomeWorks,879.37,516.57,457,False
+473,Vertex Football 473,Sports,Nova,66.34,29.33,267,True
+474,Vertex Perfume 474,Beauty,HomeWorks,1354.43,486.57,351,True
+475,Vertex T-Shirt 475,Clothing,EverFit,665.61,457.27,394,True
+476,HomeWorks Cookware 476,Home,PureLife,1389.08,982.44,7,False
+477,PrimeTech Lamp 477,Home,PureLife,732.03,562.65,418,True
+478,Nova Phone 478,Electronics,HomeWorks,1112.57,732.76,373,True
+479,PureLife Training Shoes 479,Sports,Nova,525.11,317.28,111,False
+480,Vertex Desk 480,Home,PureLife,11.47,8.37,239,True
+481,Vertex Laptop 481,Electronics,UrbanEdge,1146.50,654.61,15,True
+482,HomeWorks T-Shirt 482,Clothing,Vertex,373.22,185.27,466,True
+483,HomeWorks Skincare 483,Beauty,UrbanEdge,1434.12,505.68,267,True
+484,PrimeTech Skincare 484,Beauty,Nova,173.64,121.81,374,True
+485,PureLife Lamp 485,Home,Nova,955.76,470.26,203,False
+486,PrimeTech Football 486,Sports,HomeWorks,725.57,260.68,361,True
+487,HomeWorks Jacket 487,Clothing,PrimeTech,257.58,110.93,499,True
+488,EverFit Jeans 488,Clothing,UrbanEdge,745.49,404.38,161,True
+489,Vertex Fitness Equipment 489,Sports,HomeWorks,363.09,228.62,412,True
+490,PrimeTech Training Shoes 490,Sports,EverFit,523.37,251.13,135,True
+491,HomeWorks T-Shirt 491,Clothing,Nova,30.25,23.49,282,False
+492,Vertex Shoes 492,Clothing,HomeWorks,1104.34,673.82,290,True
+493,PrimeTech Laptop 493,Electronics,UrbanEdge,378.90,295.65,399,True
+494,UrbanEdge Perfume 494,Beauty,PureLife,218.93,112.38,173,False
+495,HomeWorks Jeans 495,Clothing,HomeWorks,446.74,282.35,384,True
+496,Vertex Cookware 496,Home,EverFit,1116.64,701.86,265,True
+497,UrbanEdge Haircare 497,Beauty,HomeWorks,110.95,46.80,319,True
+498,Vertex Football 498,Sports,EverFit,818.33,379.23,336,True
+499,UrbanEdge Haircare 499,Beauty,Nova,1088.70,762.65,222,True
+500,UrbanEdge Chair 500,Home,Nova,1382.29,970.77,31,True
