@@ -43,6 +43,17 @@ users to query relational datasets using natural language.
 - [x] Load data into PostgreSQL
 - [x] Verify relationships and queries
 
+**Dataset summary**
+
+| Dataset              | Tables |     Records |
+| -------------------- | -----: | ----------: |
+| Retail Analytics     |      5 |      49,500 |
+| E-commerce Analytics |      5 |      43,550 |
+| HR Analytics         |      6 |      31,012 |
+| **Total**            | **16** | **124,062** |
+
+**Database audit:** Pending independent verification of row counts, foreign-key integrity, and runtime-role permissions.
+
 ## Phase 3 — Metadata Layer
 
 - [ ] Extract metadata from all three schemas
