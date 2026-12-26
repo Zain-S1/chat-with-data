@@ -1,0 +1,16 @@
+
+# API
+fastapi
+uvicorn[standard]
+
+# Database
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]>=3.2,<4.0
+
+# Configuration
+pydantic-settings>=2.0,<3.0
+python-dotenv
+
+# Data processing
+pandas
+numpy
